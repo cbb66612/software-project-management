@@ -1,0 +1,12 @@
+{
+  "csv_count": 5477,
+  "total_records": 17690167,
+  "missing_date_count": 0,
+  "missing_code_count": 0,
+  "invalid_close_count": 1059,
+  "duplicate_key_count": 0,
+  "extreme_return_count": 5216,
+  "price_logic_error_count": 433,
+  "bad_file_count": 0,
+  "generated_at": "2026-06-24T15:46:37+08:00"
+}

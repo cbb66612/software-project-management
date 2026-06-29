@@ -1,0 +1,263 @@
+{"kind":"deck","id":"pr/txbt7o","name":"Deck"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/2x4nap4r","slide":1,"title":"大数据技术与应用 · 期末汇报","textShapes":8}
+{"kind":"textbox","id":"sh/nap4r65w","slide":1,"text":"大数据技术与应用 · 期末汇报","textPreview":"大数据技术与应用 · 期末汇报","textChars":15,"textLines":1,"bbox":[80,72,500,25]}
+{"kind":"textbox","id":"sh/cvixczed","slide":1,"text":"面向全量 A 股历史数据的\n分布式分析与价格预测平台","textPreview":"面向全量 A 股历史数据的 | 分布式分析与价格预测平台","textChars":26,"textLines":2,"bbox":[80,156,760,150]}
+{"kind":"textbox","id":"sh/5gbq1ory","slide":1,"text":"从单机原型到 Spark 全市场处理、模型回测与可视化平台","textPreview":"从单机原型到 Spark 全市场处理、模型回测与可视化平台","textChars":29,"textLines":1,"bbox":[82,335,720,35]}
+{"kind":"textbox","id":"sh/udg7adsj","slide":1,"text":"小组成员：崔冰冰、唐琳  ｜  指导教师：孙娜","textPreview":"小组成员：崔冰冰、唐琳  ｜  指导教师：孙娜","textChars":23,"textLines":1,"bbox":[82,586,600,24]}
+{"kind":"textbox","id":"sh/nyd0z610","slide":1,"text":"5477","textPreview":"5477","textChars":4,"textLines":1,"bbox":[930,175,200,56]}
+{"kind":"textbox","id":"sh/cj6tovah","slide":1,"text":"只股票覆盖","textPreview":"只股票覆盖","textChars":5,"textLines":1,"bbox":[934,240,170,24]}
+{"kind":"textbox","id":"sh/54zidony","slide":1,"text":"1768.9 万","textPreview":"1768.9 万","textChars":8,"textLines":1,"bbox":[930,320,260,56]}
+{"kind":"textbox","id":"sh/u9knih4b","slide":1,"text":"有效交易记录","textPreview":"有效交易记录","textChars":6,"textLines":1,"bbox":[934,385,170,24]}
+{"kind":"notes","id":"nt/2x4nap4r","slide":1,"text":""}
+{"kind":"slide","id":"sl/pg3ex0nu","slide":2,"title":"01  项目升级","textShapes":8}
+{"kind":"textbox","id":"sh/yxobm58z","slide":2,"text":"01  项目升级","textPreview":"01  项目升级","textChars":8,"textLines":1,"bbox":[70,55,500,24]}
+{"kind":"textbox","id":"sh/5o7qpg3e","slide":2,"text":"从“单股原型”升级为“全市场 Spark 平台”","textPreview":"从“单股原型”升级为“全市场 Spark 平台”","textChars":24,"textLines":1,"bbox":[70,88,1100,62]}
+{"kind":"shape","id":"sh/g3ex0nux","slide":2,"bbox":[75,210,1120,88]}
+{"kind":"textbox","id":"sh/r65wjudg","slide":2,"text":"中期工作","textPreview":"中期工作","textChars":4,"textLines":1,"bbox":[100,235,150,25]}
+{"kind":"textbox","id":"sh/ylc7u54z","slide":2,"text":"Python 爬取、清洗、单股可视化、线性回归/ARIMA","textPreview":"Python 爬取、清洗、单股可视化、线性回归/ARIMA","textChars":29,"textLines":1,"bbox":[285,232,850,35]}
+{"kind":"shape","id":"sh/9cvixcze","slide":2,"bbox":[75,325,1120,88]}
+{"kind":"textbox","id":"sh/gr2p8nqx","slide":2,"text":"期末升级","textPreview":"期末升级","textChars":4,"textLines":1,"bbox":[100,350,150,25]}
+{"kind":"textbox","id":"sh/rytsvu9k","slide":2,"text":"5,477 只股票批处理、Spark SQL 聚合、Spark ML 回测","textPreview":"5,477 只股票批处理、Spark SQL 聚合、Spark ML 回测","textChars":37,"textLines":1,"bbox":[285,347,850,35]}
+{"kind":"shape","id":"sh/yd0z6103","slide":2,"bbox":[75,440,1120,88]}
+{"kind":"textbox","id":"sh/wb2hwfyx","slide":2,"text":"成果形态","textPreview":"成果形态","textChars":4,"textLines":1,"bbox":[100,465,150,25]}
+{"kind":"textbox","id":"sh/lwval87e","slide":2,"text":"数据处理脚本 + 全市场结果表 + 交互式演示平台 + 期末汇报","textPreview":"数据处理脚本 + 全市场结果表 + 交互式演示平台 + 期末汇报","textChars":32,"textLines":1,"bbox":[285,462,850,35]}
+{"kind":"notes","id":"nt/pg3ex0nu","slide":2,"text":""}
+{"kind":"slide","id":"sl/s72x4nap","slide":3,"title":"02  数据资产","textShapes":13}
+{"kind":"textbox","id":"sh/vmtwra5g","slide":3,"text":"02  数据资产","textPreview":"02  数据资产","textChars":8,"textLines":1,"bbox":[70,55,500,24]}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":3,"text":"全量 A 股历史行情：规模与覆盖范围","textPreview":"全量 A 股历史行情：规模与覆盖范围","textChars":18,"textLines":1,"bbox":[70,88,1100,62]}
+{"kind":"shape","id":"sh/dsji5sne","slide":3,"bbox":[75,215,250,110]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":3,"text":"5,477","textPreview":"5,477","textChars":5,"textLines":1,"bbox":[95,235,210,36]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":3,"text":"股票文件","textPreview":"股票文件","textChars":4,"textLines":1,"bbox":[95,282,210,22]}
+{"kind":"shape","id":"sh/oj2t83it","slide":3,"bbox":[355,215,250,110]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":3,"text":"1,768.9 万","textPreview":"1,768.9 万","textChars":9,"textLines":1,"bbox":[375,235,210,36]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":3,"text":"有效交易记录","textPreview":"有效交易记录","textChars":6,"textLines":1,"bbox":[375,282,210,22]}
+{"kind":"shape","id":"sh/z25kb6xk","slide":3,"bbox":[635,215,250,110]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":3,"text":"8,596","textPreview":"8,596","textChars":5,"textLines":1,"bbox":[655,235,210,36]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":3,"text":"交易日","textPreview":"交易日","textChars":3,"textLines":1,"bbox":[655,282,210,22]}
+{"kind":"shape","id":"sh/d4vmtwra","slide":3,"bbox":[915,215,250,110]}
+{"kind":"textbox","id":"sh/oj2t83it","slide":3,"text":"1990—2026","textPreview":"1990—2026","textChars":9,"textLines":1,"bbox":[935,235,210,36]}
+{"kind":"textbox","id":"sh/vmtwra5g","slide":3,"text":"时间跨度","textPreview":"时间跨度","textChars":4,"textLines":1,"bbox":[935,282,210,22]}
+{"kind":"textbox","id":"sh/61032lsz","slide":3,"text":"字段：日期、开高低收、成交量、成交额、换手率、涨跌幅、PE/PB、ST 状态等","textPreview":"字段：日期、开高低收、成交量、成交额、换手率、涨跌幅、PE/PB、ST 状态等","textChars":39,"textLines":1,"bbox":[75,375,1050,30]}
+{"kind":"shape","id":"sh/dsji5sne","slide":3,"bbox":[75,440,1120,115]}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":3,"text":"数据质量策略","textPreview":"数据质量策略","textChars":6,"textLines":1,"bbox":[100,466,170,24]}
+{"kind":"textbox","id":"sh/vahoza1g","slide":3,"text":"统一日期与数值类型；剔除空值和无效收盘价；对早期低覆盖样本仅保留作数据覆盖说明，市场比较聚焦 2015 年以后。","textPreview":"统一日期与数值类型；剔除空值和无效收盘价；对早期低覆盖样本仅保留作数据覆盖说明，市场比较聚焦 2015 年以后。","textChars":56,"textLines":1,"bbox":[100,501,1030,35]}
+{"kind":"notes","id":"nt/s72x4nap","slide":3,"text":""}
+{"kind":"slide","id":"sl/val87ed8","slide":4,"title":"03  技术架构","textShapes":12}
+{"kind":"textbox","id":"sh/1gvy90je","slide":4,"text":"03  技术架构","textPreview":"03  技术架构","textChars":8,"textLines":1,"bbox":[70,55,500,24]}
+{"kind":"textbox","id":"sh/qtcj6tov","slide":4,"text":"从原始数据到可展示洞察的端到端链路","textPreview":"从原始数据到可展示洞察的端到端链路","textChars":17,"textLines":1,"bbox":[70,88,1100,62]}
+{"kind":"shape","id":"sh/je9cvixc","slide":4,"bbox":[70,270,190,110]}
+{"kind":"textbox","id":"sh/87ed8bat","slide":4,"text":"原始 CSV\n5,477 文件","textPreview":"原始 CSV | 5,477 文件","textChars":15,"textLines":2,"bbox":[90,300,150,55]}
+{"kind":"textbox","id":"sh/xs72x4na","slide":4,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[265,304,34,30]}
+{"kind":"shape","id":"sh/q1orytsv","slide":4,"bbox":[305,270,190,110]}
+{"kind":"textbox","id":"sh/fmlkjm1c","slide":4,"text":"Spark 清洗\n质量控制","textPreview":"Spark 清洗 | 质量控制","textChars":13,"textLines":2,"bbox":[325,300,150,55]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":4,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[500,304,34,30]}
+{"kind":"shape","id":"sh/x4nap4r6","slide":4,"bbox":[540,270,190,110]}
+{"kind":"textbox","id":"sh/1w7mp0bi","slide":4,"text":"Spark SQL\n全市场聚合","textPreview":"Spark SQL | 全市场聚合","textChars":15,"textLines":2,"bbox":[560,300,150,55]}
+{"kind":"textbox","id":"sh/8bat47y1","slide":4,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[735,304,34,30]}
+{"kind":"shape","id":"sh/jqh0fepk","slide":4,"bbox":[775,270,190,110]}
+{"kind":"textbox","id":"sh/q5o7qpg3","slide":4,"text":"Spark MLlib\n时间序列回测","textPreview":"Spark MLlib | 时间序列回测","textChars":18,"textLines":2,"bbox":[795,300,150,55]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":4,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[970,304,34,30]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":4,"bbox":[1010,270,190,110]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":4,"text":"Web 平台\n交互展示","textPreview":"Web 平台 | 交互展示","textChars":11,"textLines":2,"bbox":[1030,300,150,55]}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":4,"text":"运行环境：Spark 3.5.8 · Java 17 · Hadoop Windows 兼容组件 · local[4] 并行执行","textPreview":"运行环境：Spark 3.5.8 · Java 17 · Hadoop Windows 兼容组件 · local[4] 并行执行","textChars":64,"textLines":1,"bbox":[80,500,1100,30]}
+{"kind":"notes","id":"nt/val87ed8","slide":4,"text":""}
+{"kind":"slide","id":"sl/mlkjm1cf","slide":5,"title":"04  全市场规模分析","textShapes":4}
+{"kind":"textbox","id":"sh/vahoza1g","slide":5,"text":"04  全市场规模分析","textPreview":"04  全市场规模分析","textChars":11,"textLines":1,"bbox":[70,55,500,24]}
+{"kind":"textbox","id":"sh/ovahoza1","slide":5,"text":"A 股数据规模随市场扩容持续增长","textPreview":"A 股数据规模随市场扩容持续增长","textChars":16,"textLines":1,"bbox":[70,88,1100,62]}
+{"kind":"shape","id":"sh/6hcrmhk3","slide":5,"bbox":[945,240,230,260]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":5,"text":"核心发现","textPreview":"核心发现","textChars":4,"textLines":1,"bbox":[970,267,160,25]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":5,"text":"2015—2025 年\n股票数：2878 → 5467\n年度记录：68 万 → 132 万\n\n全量数据已具备\n分布式处理价值。","textPreview":"2015—2025 年 | 股票数：2878 → 5467 | 年度记录：68 万 → 132 万 |  | 全量数据已具备 | 分布式处理价值。","textChars":63,"textLines":6,"bbox":[970,315,180,150]}
+{"kind":"image","id":"im/sfil0rqd","slide":5,"name":"","bbox":[80,207.21,830,445.58]}
+{"kind":"notes","id":"nt/mlkjm1cf","slide":5,"text":""}
+{"kind":"slide","id":"sl/58z25kb6","slide":6,"title":"05  市场洞察","textShapes":4}
+{"kind":"textbox","id":"sh/9cvixcze","slide":6,"text":"05  市场洞察","textPreview":"05  市场洞察","textChars":8,"textLines":1,"bbox":[70,55,500,24]}
+{"kind":"textbox","id":"sh/ylc7u54z","slide":6,"text":"收益与波动需要在全市场横截面中共同观察","textPreview":"收益与波动需要在全市场横截面中共同观察","textChars":19,"textLines":1,"bbox":[70,88,1100,62]}
+{"kind":"shape","id":"sh/g3ex0nux","slide":6,"bbox":[940,245,235,240]}
+{"kind":"textbox","id":"sh/5o7qpg3e","slide":6,"text":"结论","textPreview":"结论","textChars":2,"textLines":1,"bbox":[965,275,150,25]}
+{"kind":"textbox","id":"sh/yxobm58z","slide":6,"text":"2020—2021 年\n波动率显著抬升；\n2022 年平均日收益转负。\n\n仅看收益不足以描述\nA 股风险状态。","textPreview":"2020—2021 年 | 波动率显著抬升； | 2022 年平均日收益转负。 |  | 仅看收益不足以描述 | A 股风险状态。","textChars":55,"textLines":6,"bbox":[965,320,180,140]}
+{"kind":"image","id":"im/u54zidon","slide":6,"name":"","bbox":[85.2,210,819.61,440]}
+{"kind":"notes","id":"nt/58z25kb6","slide":6,"text":""}
+{"kind":"slide","id":"sl/0z61032l","slide":7,"title":"06  风险监测","textShapes":21}
+{"kind":"textbox","id":"sh/qd4vmtwr","slide":7,"text":"06  风险监测","textPreview":"06  风险监测","textChars":8,"textLines":1,"bbox":[70,55,500,24]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":7,"text":"高波动股票榜单：面向全市场的风险筛查","textPreview":"高波动股票榜单：面向全市场的风险筛查","textChars":18,"textLines":1,"bbox":[70,88,1100,62]}
+{"kind":"shape","id":"sh/8jqh0fep","slide":7,"bbox":[80,210,1120,330]}
+{"kind":"textbox","id":"sh/fa9w3m94","slide":7,"text":"股票代码","textPreview":"股票代码","textChars":4,"textLines":1,"bbox":[120,235,240,24]}
+{"kind":"textbox","id":"sh/qpg3ex0n","slide":7,"text":"日波动率（%）","textPreview":"日波动率（%）","textChars":7,"textLines":1,"bbox":[460,235,240,24]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":7,"text":"平均换手率（%）","textPreview":"平均换手率（%）","textChars":8,"textLines":1,"bbox":[800,235,240,24]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":7,"text":"sh.600602","textPreview":"sh.600602","textChars":9,"textLines":1,"bbox":[120,282,230,22]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":7,"text":"676.43","textPreview":"676.43","textChars":6,"textLines":1,"bbox":[460,282,230,22]}
+{"kind":"textbox","id":"sh/qtcj6tov","slide":7,"text":"9.63","textPreview":"9.63","textChars":4,"textLines":1,"bbox":[800,282,230,22]}
+{"kind":"textbox","id":"sh/svu9knih","slide":7,"text":"sh.603395","textPreview":"sh.603395","textChars":9,"textLines":1,"bbox":[120,327,230,22]}
+{"kind":"textbox","id":"sh/hgn29gr2","slide":7,"text":"108.99","textPreview":"108.99","textChars":6,"textLines":1,"bbox":[460,327,230,22]}
+{"kind":"textbox","id":"sh/ap4r65wj","slide":7,"text":"10.39","textPreview":"10.39","textChars":5,"textLines":1,"bbox":[800,327,230,22]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":7,"text":"sz.001279","textPreview":"sz.001279","textChars":9,"textLines":1,"bbox":[120,372,230,22]}
+{"kind":"textbox","id":"sh/s36hcrmh","slide":7,"text":"94.11","textPreview":"94.11","textChars":5,"textLines":1,"bbox":[460,372,230,22]}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":7,"text":"7.12","textPreview":"7.12","textChars":4,"textLines":1,"bbox":[800,372,230,22]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":7,"text":"sz.301618","textPreview":"sz.301618","textChars":9,"textLines":1,"bbox":[120,417,230,22]}
+{"kind":"textbox","id":"sh/zidonyd0","slide":7,"text":"91.75","textPreview":"91.75","textChars":5,"textLines":1,"bbox":[460,417,230,22]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":7,"text":"7.33","textPreview":"7.33","textChars":4,"textLines":1,"bbox":[800,417,230,22]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":7,"text":"sz.301487","textPreview":"sz.301487","textChars":9,"textLines":1,"bbox":[120,462,230,22]}
+{"kind":"textbox","id":"sh/pg3ex0nu","slide":7,"text":"69.98","textPreview":"69.98","textChars":5,"textLines":1,"bbox":[460,462,230,22]}
+{"kind":"textbox","id":"sh/wval87ed","slide":7,"text":"10.14","textPreview":"10.14","textChars":5,"textLines":1,"bbox":[800,462,230,22]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":7,"text":"说明：榜单用于识别历史波动异常标的，不能视为投资建议。","textPreview":"说明：榜单用于识别历史波动异常标的，不能视为投资建议。","textChars":27,"textLines":1,"bbox":[85,585,850,24]}
+{"kind":"notes","id":"nt/0z61032l","slide":7,"text":""}
+{"kind":"slide","id":"sl/fu18jqh0","slide":8,"title":"07  预测任务与评估设计","textShapes":7}
+{"kind":"textbox","id":"sh/1032lszq","slide":8,"text":"07  预测任务与评估设计","textPreview":"07  预测任务与评估设计","textChars":13,"textLines":1,"bbox":[70,55,500,24]}
+{"kind":"textbox","id":"sh/u9knih4b","slide":8,"text":"严格按时间顺序划分，避免未来数据泄漏","textPreview":"严格按时间顺序划分，避免未来数据泄漏","textChars":18,"textLines":1,"bbox":[70,88,1100,62]}
+{"kind":"shape","id":"sh/judg7ads","slide":8,"bbox":[90,230,1080,118]}
+{"kind":"textbox","id":"sh/c7u54zid","slide":8,"text":"浦发银行（sh.600000） · 2015 年后样本 · 特征：滞后价格、MA5、成交量、成交额、换手率、涨跌幅","textPreview":"浦发银行（sh.600000） · 2015 年后样本 · 特征：滞后价格、MA5、成交量、成交额、换手率、涨跌幅","textChars":57,"textLines":1,"bbox":[120,266,1000,32]}
+{"kind":"shape","id":"sh/1orytsvu","slide":8,"bbox":[90,405,230,105]}
+{"kind":"textbox","id":"sh/u18jqh0f","slide":8,"text":"训练集 80%\n2,142 条","textPreview":"训练集 80% | 2,142 条","textChars":15,"textLines":2,"bbox":[112,435,180,55]}
+{"kind":"shape","id":"sh/jm1cfa9w","slide":8,"bbox":[360,405,230,105]}
+{"kind":"textbox","id":"sh/cvixczed","slide":8,"text":"测试集 20%\n535 条","textPreview":"测试集 20% | 535 条","textChars":13,"textLines":2,"bbox":[382,435,180,55]}
+{"kind":"shape","id":"sh/5gbq1ory","slide":8,"bbox":[630,405,230,105]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":8,"text":"模型：线性回归\n随机森林","textPreview":"模型：线性回归 | 随机森林","textChars":12,"textLines":2,"bbox":[652,435,180,55]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":8,"bbox":[900,405,230,105]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":8,"text":"指标：MAE / RMSE / R²","textPreview":"指标：MAE / RMSE / R²","textChars":18,"textLines":1,"bbox":[922,435,180,55]}
+{"kind":"notes","id":"nt/fu18jqh0","slide":8,"text":""}
+{"kind":"slide","id":"sl/qh0fepkz","slide":9,"title":"08  回测结果","textShapes":4}
+{"kind":"textbox","id":"sh/vahoza1g","slide":9,"text":"08  回测结果","textPreview":"08  回测结果","textChars":8,"textLines":1,"bbox":[70,55,500,24]}
+{"kind":"textbox","id":"sh/ovahoza1","slide":9,"text":"线性回归在本任务中优于随机森林","textPreview":"线性回归在本任务中优于随机森林","textChars":15,"textLines":1,"bbox":[70,88,1100,62]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":9,"text":"线性回归：MAE 0.114 · RMSE 0.161 · R² 0.994","textPreview":"线性回归：MAE 0.114 · RMSE 0.161 · R² 0.994","textChars":38,"textLines":1,"bbox":[875,515,300,26]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":9,"text":"随机森林：MAE 0.180 · RMSE 0.245 · R² 0.987","textPreview":"随机森林：MAE 0.180 · RMSE 0.245 · R² 0.987","textChars":38,"textLines":1,"bbox":[875,548,300,26]}
+{"kind":"image","id":"im/wval87ed","slide":9,"name":"","bbox":[75,229.17,770,396.67]}
+{"kind":"image","id":"im/36hcrmhk","slide":9,"name":"","bbox":[870,289.69,310,140.62]}
+{"kind":"notes","id":"nt/qh0fepkz","slide":9,"text":""}
+{"kind":"slide","id":"sl/29gr2p8n","slide":10,"title":"09  软件平台展示","textShapes":8}
+{"kind":"textbox","id":"sh/2p8nqxs7","slide":10,"text":"09  软件平台展示","textPreview":"09  软件平台展示","textChars":10,"textLines":1,"bbox":[70,55,500,24]}
+{"kind":"textbox","id":"sh/9gr2p8nq","slide":10,"text":"将计算结果封装为可现场操作的 Web 演示平台","textPreview":"将计算结果封装为可现场操作的 Web 演示平台","textChars":23,"textLines":1,"bbox":[70,88,1100,62]}
+{"kind":"shape","id":"sh/gvy90je9","slide":10,"bbox":[80,215,1120,315]}
+{"kind":"textbox","id":"sh/r2p8nqxs","slide":10,"text":"全市场概览","textPreview":"全市场概览","textChars":5,"textLines":1,"bbox":[125,270,200,30]}
+{"kind":"textbox","id":"sh/2hwfyxob","slide":10,"text":"市场洞察","textPreview":"市场洞察","textChars":4,"textLines":1,"bbox":[385,270,200,30]}
+{"kind":"textbox","id":"sh/94fu18jq","slide":10,"text":"风险监测","textPreview":"风险监测","textChars":4,"textLines":1,"bbox":[630,270,200,30]}
+{"kind":"textbox","id":"sh/kjm1cfa9","slide":10,"text":"价格预测","textPreview":"价格预测","textChars":4,"textLines":1,"bbox":[880,270,200,30]}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":10,"text":"答辩演示：点击侧边栏切换模块，展示 Spark 处理后的指标、图表、风险榜与模型结果。","textPreview":"答辩演示：点击侧边栏切换模块，展示 Spark 处理后的指标、图表、风险榜与模型结果。","textChars":43,"textLines":1,"bbox":[125,380,950,35]}
+{"kind":"textbox","id":"sh/25kb6xkf","slide":10,"text":"平台入口：platform/index.html","textPreview":"平台入口：platform/index.html","textChars":24,"textLines":1,"bbox":[85,575,500,24]}
+{"kind":"notes","id":"nt/29gr2p8n","slide":10,"text":""}
+{"kind":"slide","id":"sl/re1w7mp0","slide":11,"title":"10  总结与展望","textShapes":11}
+{"kind":"textbox","id":"sh/dg7adsji","slide":11,"text":"10  总结与展望","textPreview":"10  总结与展望","textChars":9,"textLines":1,"bbox":[70,55,500,24]}
+{"kind":"textbox","id":"sh/6tovahoz","slide":11,"text":"从“分析一只股票”走向“可复现的全市场数据平台”","textPreview":"从“分析一只股票”走向“可复现的全市场数据平台”","textChars":24,"textLines":1,"bbox":[70,88,1100,62]}
+{"kind":"textbox","id":"sh/vahoza1g","slide":11,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[90,230,55,28]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":11,"text":"完成 5,477 只股票、1,768.9 万记录的 Spark 批处理分析","textPreview":"完成 5,477 只股票、1,768.9 万记录的 Spark 批处理分析","textChars":37,"textLines":1,"bbox":[155,228,930,35]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":11,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[90,305,55,28]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":11,"text":"建立年度、日度、个股风险等可复现的全市场结果表","textPreview":"建立年度、日度、个股风险等可复现的全市场结果表","textChars":23,"textLines":1,"bbox":[155,303,930,35]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":11,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[90,380,55,28]}
+{"kind":"textbox","id":"sh/oj2t83it","slide":11,"text":"以时间顺序回测验证预测模型，避免“随机切分”的虚高结果","textPreview":"以时间顺序回测验证预测模型，避免“随机切分”的虚高结果","textChars":27,"textLines":1,"bbox":[155,378,930,35]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":11,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[90,455,55,28]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":11,"text":"后续：接入行业分类、新闻情绪与 HDFS/Hive 多节点部署","textPreview":"后续：接入行业分类、新闻情绪与 HDFS/Hive 多节点部署","textChars":31,"textLines":1,"bbox":[155,453,930,35]}
+{"kind":"textbox","id":"sh/sji5snel","slide":11,"text":"谢谢老师批评指正！","textPreview":"谢谢老师批评指正！","textChars":9,"textLines":1,"bbox":[90,600,500,35]}
+{"kind":"notes","id":"nt/re1w7mp0","slide":11,"text":""}
+{"kind":"slide","id":"sl/u2ntnt","slide":12,"title":"05  数据资产与治理","textShapes":10}
+{"kind":"textbox","id":"sh/bq1oryts","slide":12,"text":"05  数据资产与治理","textPreview":"05  数据资产与治理","textChars":11,"textLines":1,"bbox":[70,55,700,24]}
+{"kind":"textbox","id":"sh/4byhgn29","slide":12,"text":"数据质量控制：让全市场计算建立在可靠数据上","textPreview":"数据质量控制：让全市场计算建立在可靠数据上","textChars":21,"textLines":1,"bbox":[70,88,1100,52]}
+{"kind":"shape","id":"sh/twra5gbq","slide":12,"bbox":[75,180,1125,70]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":12,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[100,200,45,28]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":12,"text":"原始资产：5,477 个 CSV、17,690,167 条原始记录、2.12GB，覆盖 1990-12-19 至 2026-03-10。","textPreview":"原始资产：5,477 个 CSV、17,690,167 条原始记录、2.12GB，覆盖 1990-12-19 至 2026-03-10。","textChars":68,"textLines":1,"bbox":[165,197,980,36]}
+{"kind":"shape","id":"sh/4nap4r65","slide":12,"bbox":[75,275,1125,70]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":12,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[100,295,45,28]}
+{"kind":"textbox","id":"sh/mp0bi9s3","slide":12,"text":"字段统一：日期转 yyyy-MM-dd；价格、成交量、成交额、换手率、涨跌幅统一转为数值类型。","textPreview":"字段统一：日期转 yyyy-MM-dd；价格、成交量、成交额、换手率、涨跌幅统一转为数值类型。","textChars":47,"textLines":1,"bbox":[165,292,980,36]}
+{"kind":"shape","id":"sh/bat47y1k","slide":12,"bbox":[75,370,1125,70]}
+{"kind":"textbox","id":"sh/ji5snelo","slide":12,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[100,390,45,28]}
+{"kind":"textbox","id":"sh/uxc3ylc7","slide":12,"text":"有效性规则：交易日期、股票代码、收盘价不能为空；收盘价必须大于 0；分析时按代码与日期去重并排序。","textPreview":"有效性规则：交易日期、股票代码、收盘价不能为空；收盘价必须大于 0；分析时按代码与日期去重并排序。","textChars":49,"textLines":1,"bbox":[165,387,980,36]}
+{"kind":"shape","id":"sh/1kre1w7m","slide":12,"bbox":[75,465,1125,70]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":12,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[100,485,45,28]}
+{"kind":"textbox","id":"sh/j6tovaho","slide":12,"text":"质量检查结果：文件字段结构一致、空文件为 0、行结构异常为 0；早期低覆盖样本仅用于覆盖说明。","textPreview":"质量检查结果：文件字段结构一致、空文件为 0、行结构异常为 0；早期低覆盖样本仅用于覆盖说明。","textChars":47,"textLines":1,"bbox":[165,482,980,36]}
+{"kind":"notes","id":"nt/u2ntnt","slide":12,"text":""}
+{"kind":"slide","id":"sl/p2pev7","slide":13,"title":"06  Spark 全市场处理","textShapes":10}
+{"kind":"textbox","id":"sh/oj2t83it","slide":13,"text":"06  Spark 全市场处理","textPreview":"06  Spark 全市场处理","textChars":15,"textLines":1,"bbox":[70,55,700,24]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":13,"text":"分布式批处理：从 2.12GB 原始数据到四类结果表","textPreview":"分布式批处理：从 2.12GB 原始数据到四类结果表","textChars":26,"textLines":1,"bbox":[70,88,1100,52]}
+{"kind":"shape","id":"sh/6dcbulwv","slide":13,"bbox":[75,180,1125,70]}
+{"kind":"textbox","id":"sh/dsji5sne","slide":13,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[100,200,45,28]}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":13,"text":"使用 Spark 3.5.8 的 local[4] 并行模式，批量读取全部股票文件，而非逐只手工处理。","textPreview":"使用 Spark 3.5.8 的 local[4] 并行模式，批量读取全部股票文件，而非逐只手工处理。","textChars":51,"textLines":1,"bbox":[165,197,980,36]}
+{"kind":"shape","id":"sh/vmtwra5g","slide":13,"bbox":[75,275,1125,70]}
+{"kind":"textbox","id":"sh/61032lsz","slide":13,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[100,295,45,28]}
+{"kind":"textbox","id":"sh/dg7adsji","slide":13,"text":"清洗后得到 17,689,108 条有效行情记录，并输出全市场概览、年度统计、日度统计和高波动榜单。","textPreview":"清洗后得到 17,689,108 条有效行情记录，并输出全市场概览、年度统计、日度统计和高波动榜单。","textChars":50,"textLines":1,"bbox":[165,292,980,36]}
+{"kind":"shape","id":"sh/ovahoza1","slide":13,"bbox":[75,370,1125,70]}
+{"kind":"textbox","id":"sh/mtwra5gb","slide":13,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[100,390,45,28]}
+{"kind":"textbox","id":"sh/fepkzupw","slide":13,"text":"年度表用于观察市场长期变化；日度表用于分析横截面收益、波动和成交活跃度。","textPreview":"年度表用于观察市场长期变化；日度表用于分析横截面收益、波动和成交活跃度。","textChars":36,"textLines":1,"bbox":[165,387,980,36]}
+{"kind":"shape","id":"sh/4zidonyd","slide":13,"bbox":[75,465,1125,70]}
+{"kind":"textbox","id":"sh/xkf6dcbu","slide":13,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[100,485,45,28]}
+{"kind":"textbox","id":"sh/mlkjm1cf","slide":13,"text":"处理脚本、结果 CSV 与报告均保留在项目目录，保证整个实验过程可复现。","textPreview":"处理脚本、结果 CSV 与报告均保留在项目目录，保证整个实验过程可复现。","textChars":36,"textLines":1,"bbox":[165,482,980,36]}
+{"kind":"notes","id":"nt/p2pev7","slide":13,"text":""}
+{"kind":"slide","id":"sl/a7ti9a","slide":14,"title":"11  三模型实验设计","textShapes":10}
+{"kind":"textbox","id":"sh/dsji5sne","slide":14,"text":"11  三模型实验设计","textPreview":"11  三模型实验设计","textChars":11,"textLines":1,"bbox":[70,55,700,24]}
+{"kind":"textbox","id":"sh/61032lsz","slide":14,"text":"统一实验：三种模型在同一测试区间公平比较","textPreview":"统一实验：三种模型在同一测试区间公平比较","textChars":20,"textLines":1,"bbox":[70,88,1100,52]}
+{"kind":"shape","id":"sh/vmtwra5g","slide":14,"bbox":[75,180,1125,70]}
+{"kind":"textbox","id":"sh/oj2t83it","slide":14,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[100,200,45,28]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":14,"text":"研究对象为浦发银行 sh.600000；预测目标为下一交易日收盘价，而非直接给出买卖建议。","textPreview":"研究对象为浦发银行 sh.600000；预测目标为下一交易日收盘价，而非直接给出买卖建议。","textChars":45,"textLines":1,"bbox":[165,197,980,36]}
+{"kind":"shape","id":"sh/6dcbulwv","slide":14,"bbox":[75,275,1125,70]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":14,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[100,295,45,28]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":14,"text":"样本覆盖 2015-01-12 至 2026-03-09，共 2,677 条；按时间顺序划分 2,141 条训练与 536 条测试。","textPreview":"样本覆盖 2015-01-12 至 2026-03-09，共 2,677 条；按时间顺序划分 2,141 条训练与 536 条测试。","textChars":66,"textLines":1,"bbox":[165,292,980,36]}
+{"kind":"shape","id":"sh/d8v6psfi","slide":14,"bbox":[75,370,1125,70]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":14,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[100,390,45,28]}
+{"kind":"textbox","id":"sh/4byhgn29","slide":14,"text":"线性回归和随机森林使用：滞后价格、5 日均线、成交量、成交额、换手率、涨跌幅等特征。","textPreview":"线性回归和随机森林使用：滞后价格、5 日均线、成交量、成交额、换手率、涨跌幅等特征。","textChars":42,"textLines":1,"bbox":[165,387,980,36]}
+{"kind":"shape","id":"sh/bq1oryts","slide":14,"bbox":[75,465,1125,70]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":14,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[100,485,45,28]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":14,"text":"ARIMA 使用同一训练区间的收盘价序列；三模型均以 MAE、RMSE、R² 作为统一评估指标。","textPreview":"ARIMA 使用同一训练区间的收盘价序列；三模型均以 MAE、RMSE、R² 作为统一评估指标。","textChars":48,"textLines":1,"bbox":[165,482,980,36]}
+{"kind":"notes","id":"nt/a7ti9a","slide":14,"text":""}
+{"kind":"slide","id":"sl/gual6a","slide":15,"title":"15  平台使用说明","textShapes":10}
+{"kind":"textbox","id":"sh/mlkjm1cf","slide":15,"text":"15  平台使用说明","textPreview":"15  平台使用说明","textChars":10,"textLines":1,"bbox":[70,55,700,24]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":15,"text":"面向普通用户：从“看数据”到“理解数据”","textPreview":"面向普通用户：从“看数据”到“理解数据”","textChars":20,"textLines":1,"bbox":[70,88,1100,52]}
+{"kind":"shape","id":"sh/4r65wjud","slide":15,"bbox":[75,180,1125,70]}
+{"kind":"textbox","id":"sh/fepkzupw","slide":15,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[100,200,45,28]}
+{"kind":"textbox","id":"sh/mtwra5gb","slide":15,"text":"全市场概览：解释覆盖股票数、有效记录数和交易日跨度，帮助用户知道数据从何而来。","textPreview":"全市场概览：解释覆盖股票数、有效记录数和交易日跨度，帮助用户知道数据从何而来。","textChars":39,"textLines":1,"bbox":[165,197,980,36]}
+{"kind":"shape","id":"sh/xkf6dcbu","slide":15,"bbox":[75,275,1125,70]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":15,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[100,295,45,28]}
+{"kind":"textbox","id":"sh/fil0rqd4","slide":15,"text":"市场洞察：同时展示收益与波动，并用小白提示说明“上涨”和“风险”不是同一个概念。","textPreview":"市场洞察：同时展示收益与波动，并用小白提示说明“上涨”和“风险”不是同一个概念。","textChars":40,"textLines":1,"bbox":[165,292,980,36]}
+{"kind":"shape","id":"sh/qxs72x4n","slide":15,"bbox":[75,370,1125,70]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":15,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[100,390,45,28]}
+{"kind":"textbox","id":"sh/pwb2hwfy","slide":15,"text":"风险监测：将高波动股票按风险等级排序，提示用户进一步了解波动原因，而非提供买卖建议。","textPreview":"风险监测：将高波动股票按风险等级排序，提示用户进一步了解波动原因，而非提供买卖建议。","textChars":42,"textLines":1,"bbox":[165,387,980,36]}
+{"kind":"shape","id":"sh/i5sneloj","slide":15,"bbox":[75,465,1125,70]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":15,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[100,485,45,28]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":15,"text":"价格预测：展示三模型预测和真实价格，强调预测误差与模型适用性。","textPreview":"价格预测：展示三模型预测和真实价格，强调预测误差与模型适用性。","textChars":31,"textLines":1,"bbox":[165,482,980,36]}
+{"kind":"notes","id":"nt/gual6a","slide":15,"text":""}
+{"kind":"slide","id":"sl/kyraqu","slide":16,"title":"16  工程亮点","textShapes":10}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":16,"text":"16  工程亮点","textPreview":"16  工程亮点","textChars":8,"textLines":1,"bbox":[70,55,700,24]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":16,"text":"软件工程化成果：数据、算法与界面的闭环","textPreview":"软件工程化成果：数据、算法与界面的闭环","textChars":19,"textLines":1,"bbox":[70,88,1100,52]}
+{"kind":"shape","id":"sh/t83itgfm","slide":16,"bbox":[75,180,1125,70]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":16,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[100,200,45,28]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":16,"text":"数据层：字段字典、质量报告、清洗规则与统一实验数据集，保证数据治理过程可追溯。","textPreview":"数据层：字段字典、质量报告、清洗规则与统一实验数据集，保证数据治理过程可追溯。","textChars":39,"textLines":1,"bbox":[165,197,980,36]}
+{"kind":"shape","id":"sh/4byhgn29","slide":16,"bbox":[75,275,1125,70]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":16,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[100,295,45,28]}
+{"kind":"textbox","id":"sh/m1cfa9w3","slide":16,"text":"计算层：Spark 全市场批处理与 Spark ML 特征工程，避免仅做单机单股示例。","textPreview":"计算层：Spark 全市场批处理与 Spark ML 特征工程，避免仅做单机单股示例。","textChars":43,"textLines":1,"bbox":[165,292,980,36]}
+{"kind":"shape","id":"sh/bm58z25k","slide":16,"bbox":[75,370,1125,70]}
+{"kind":"textbox","id":"sh/val87ed8","slide":16,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[100,390,45,28]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":16,"text":"算法层：线性回归、ARIMA、随机森林三模型按相同测试集比较，结论由真实指标决定。","textPreview":"算法层：线性回归、ARIMA、随机森林三模型按相同测试集比较，结论由真实指标决定。","textChars":41,"textLines":1,"bbox":[165,387,980,36]}
+{"kind":"shape","id":"sh/dcbulwva","slide":16,"bbox":[75,465,1125,70]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":16,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[100,485,45,28]}
+{"kind":"textbox","id":"sh/vixczed8","slide":16,"text":"展示层：Web 平台读取导出的 JSON 结果，支持概览、洞察、风险和预测四类功能展示。","textPreview":"展示层：Web 平台读取导出的 JSON 结果，支持概览、洞察、风险和预测四类功能展示。","textChars":44,"textLines":1,"bbox":[165,482,980,36]}
+{"kind":"notes","id":"nt/kyraqu","slide":16,"text":""}
+{"kind":"slide","id":"sl/feyfhs","slide":17,"title":"17  局限与展望","textShapes":10}
+{"kind":"textbox","id":"sh/fepkzupw","slide":17,"text":"17  局限与展望","textPreview":"17  局限与展望","textChars":9,"textLines":1,"bbox":[70,55,700,24]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":17,"text":"项目边界与下一步工作","textPreview":"项目边界与下一步工作","textChars":10,"textLines":1,"bbox":[70,88,1100,52]}
+{"kind":"shape","id":"sh/xkf6dcbu","slide":17,"bbox":[75,180,1125,70]}
+{"kind":"textbox","id":"sh/mlkjm1cf","slide":17,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[100,200,45,28]}
+{"kind":"textbox","id":"sh/f6dcbulw","slide":17,"text":"目前预测主要依赖历史行情和技术指标，尚未纳入宏观经济、行业分类、公司公告和新闻情绪。","textPreview":"目前预测主要依赖历史行情和技术指标，尚未纳入宏观经济、行业分类、公司公告和新闻情绪。","textChars":42,"textLines":1,"bbox":[165,197,980,36]}
+{"kind":"shape","id":"sh/4r65wjud","slide":17,"bbox":[75,275,1125,70]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":17,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[100,295,45,28]}
+{"kind":"textbox","id":"sh/m94fu18j","slide":17,"text":"当前为本地 Spark 单机并行原型；后续可部署到 HDFS/Hive 多节点环境，进一步验证大规模处理能力。","textPreview":"当前为本地 Spark 单机并行原型；后续可部署到 HDFS/Hive 多节点环境，进一步验证大规模处理能力。","textChars":55,"textLines":1,"bbox":[165,292,980,36]}
+{"kind":"shape","id":"sh/fu18jqh0","slide":17,"bbox":[75,370,1125,70]}
+{"kind":"textbox","id":"sh/r65wjudg","slide":17,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[100,390,45,28]}
+{"kind":"textbox","id":"sh/ylc7u54z","slide":17,"text":"可增加滚动窗口交叉验证、更多预测标的与行业分层分析，减少单一股票结论的局限。","textPreview":"可增加滚动窗口交叉验证、更多预测标的与行业分层分析，减少单一股票结论的局限。","textChars":38,"textLines":1,"bbox":[165,387,980,36]}
+{"kind":"shape","id":"sh/9cvixcze","slide":17,"bbox":[75,465,1125,70]}
+{"kind":"textbox","id":"sh/gr2p8nqx","slide":17,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[100,485,45,28]}
+{"kind":"textbox","id":"sh/nih4byhg","slide":17,"text":"平台定位为课程研究与数据学习工具，所有风险与预测结果均不构成投资建议。","textPreview":"平台定位为课程研究与数据学习工具，所有风险与预测结果均不构成投资建议。","textChars":35,"textLines":1,"bbox":[165,482,980,36]}
+{"kind":"notes","id":"nt/feyfhs","slide":17,"text":""}
+{"kind":"slide","id":"sl/3mky6w","slide":18,"title":"18  核心成果汇总","textShapes":10}
+{"kind":"textbox","id":"sh/vixczed8","slide":18,"text":"18  核心成果汇总","textPreview":"18  核心成果汇总","textChars":10,"textLines":1,"bbox":[70,55,700,24]}
+{"kind":"textbox","id":"sh/k3q5o7qp","slide":18,"text":"本项目最终交付的可验证成果","textPreview":"本项目最终交付的可验证成果","textChars":13,"textLines":1,"bbox":[70,88,1100,52]}
+{"kind":"shape","id":"sh/donyd0z6","slide":18,"bbox":[75,180,1125,70]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":18,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[100,200,45,28]}
+{"kind":"textbox","id":"sh/val87ed8","slide":18,"text":"数据治理成果：5,477 个 CSV 完整盘点，字段字典、质量报告和清洗规则已形成文件化交付。","textPreview":"数据治理成果：5,477 个 CSV 完整盘点，字段字典、质量报告和清洗规则已形成文件化交付。","textChars":47,"textLines":1,"bbox":[165,197,980,36]}
+{"kind":"shape","id":"sh/kre1w7mp","slide":18,"bbox":[75,275,1125,70]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":18,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[100,295,45,28]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":18,"text":"Spark 全市场成果：17,689,108 条有效行情记录，年度、日度、风险榜等结果表均可复现。","textPreview":"Spark 全市场成果：17,689,108 条有效行情记录，年度、日度、风险榜等结果表均可复现。","textChars":49,"textLines":1,"bbox":[165,292,980,36]}
+{"kind":"shape","id":"sh/v6psfil0","slide":18,"bbox":[75,370,1125,70]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":18,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[100,390,45,28]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":18,"text":"算法成果：三模型在同一测试集回测，线性回归 MAE 0.114、RMSE 0.161，结果与图表均已导出。","textPreview":"算法成果：三模型在同一测试集回测，线性回归 MAE 0.114、RMSE 0.161，结果与图表均已导出。","textChars":53,"textLines":1,"bbox":[165,387,980,36]}
+{"kind":"shape","id":"sh/twra5gbq","slide":18,"bbox":[75,465,1125,70]}
+{"kind":"textbox","id":"sh/4byhgn29","slide":18,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[100,485,45,28]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":18,"text":"软件成果：可运行 Web 平台读取真实 JSON 结果，支持全市场概览、市场洞察、风险监测与价格预测。","textPreview":"软件成果：可运行 Web 平台读取真实 JSON 结果，支持全市场概览、市场洞察、风险监测与价格预测。","textChars":51,"textLines":1,"bbox":[165,482,980,36]}
+{"kind":"notes","id":"nt/3mky6w","slide":18,"text":""}

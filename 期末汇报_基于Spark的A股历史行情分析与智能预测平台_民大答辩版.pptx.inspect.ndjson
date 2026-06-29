@@ -1,0 +1,648 @@
+{"kind":"deck","id":"pr/gi6otc","name":"Deck"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"","type":"master"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"DEFAULT"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout2.xml","name":"PPTIST_MASTER"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout3.xml","name":"封面"}
+{"kind":"slide","id":"sl/2x4nap4r","slide":1,"title":"清洗","textShapes":3}
+{"kind":"textbox","id":"sh/cvixczed","slide":1,"name":"矩形 1","text":"清洗","textPreview":"清洗","textChars":2,"textLines":1,"bbox":[293.67,277.64,788,164.67]}
+{"kind":"textbox","id":"sh/u9knih4b","slide":1,"name":"矩形 7","text":"小组成员：崔冰冰、唐琳","textPreview":"小组成员：崔冰冰、唐琳","textChars":11,"textLines":1,"bbox":[323.35,497.51,327.07,41.87]}
+{"kind":"textbox","id":"sh/nyd0z610","slide":1,"name":"矩形 9","text":"指导老师：孙娜","textPreview":"指导老师：孙娜","textChars":7,"textLines":1,"bbox":[789.51,497.51,228.13,41.87]}
+{"kind":"notes","id":"nt/2x4nap4r","slide":1,"text":""}
+{"kind":"slide","id":"sl/pg3ex0nu","slide":2,"title":"目录","textShapes":30}
+{"kind":"shape","id":"sh/5o7qpg3e","slide":2,"name":"Shape 0","bbox":[40,46,4,48]}
+{"kind":"textbox","id":"sh/r65wjudg","slide":2,"name":"Text 2","text":"目录","textPreview":"目录","textChars":2,"textLines":1,"bbox":[56,46,216.67,56]}
+{"kind":"shape","id":"sh/ylc7u54z","slide":2,"name":"Shape 3","bbox":[42,140,574,117]}
+{"kind":"textbox","id":"sh/9cvixcze","slide":2,"name":"Shape 4","text":"方法反思","textPreview":"方法反思","textChars":4,"textLines":1,"bbox":[42,140,4,117]}
+{"kind":"shape","id":"sh/gr2p8nqx","slide":2,"name":"Shape 5","bbox":[64,160,56,56]}
+{"kind":"textbox","id":"sh/rytsvu9k","slide":2,"name":"Text 6","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[58,160,68,56]}
+{"kind":"textbox","id":"sh/yd0z6103","slide":2,"name":"Text 7","text":"项目升级与问题定义","textPreview":"项目升级与问题定义","textChars":9,"textLines":1,"bbox":[136,160,470,28]}
+{"kind":"textbox","id":"sh/wb2hwfyx","slide":2,"name":"Text 8","text":"MAE 衡量平均绝对偏差；RMSE 对大误差更敏感；R²衡量对价格水平的拟合程度。","textPreview":"MAE 衡量平均绝对偏差；RMSE 对大误差更敏感；R²衡量对价格水平的拟合程度。","textChars":41,"textLines":1,"bbox":[136,196,468,26]}
+{"kind":"textbox","id":"sh/lwval87e","slide":2,"name":"Shape 9","text":"评估指标","textPreview":"评估指标","textChars":4,"textLines":1,"bbox":[666,140,574,117]}
+{"kind":"textbox","id":"sh/e9cvixcz","slide":2,"name":"Shape 10","text":"模型性能对比","textPreview":"模型性能对比","textChars":6,"textLines":1,"bbox":[666,140,4,117]}
+{"kind":"shape","id":"sh/3q5o7qpg","slide":2,"name":"Shape 11","bbox":[688,160,56,56]}
+{"kind":"textbox","id":"sh/w3m94fu1","slide":2,"name":"Text 12","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[682,160,68,56]}
+{"kind":"shape","id":"sh/loj2t83i","slide":2,"name":"Text 13","bbox":[760,160,470,28]}
+{"kind":"textbox","id":"sh/ex0nuxc3","slide":2,"name":"Text 14","text":"MAE、RMSE、R²与预测曲线共同判断，避免只看单一指标。","textPreview":"MAE、RMSE、R²与预测曲线共同判断，避免只看单一指标。","textChars":30,"textLines":1,"bbox":[760,196,468,26]}
+{"kind":"textbox","id":"sh/3itgfmlk","slide":2,"name":"Shape 15","text":"结果评估","textPreview":"结果评估","textChars":4,"textLines":1,"bbox":[42,281,574,117]}
+{"kind":"shape","id":"sh/szqtcj6t","slide":2,"name":"Shape 16","bbox":[42,281,4,117]}
+{"kind":"shape","id":"sh/lkjm1cfa","slide":2,"name":"Shape 17","bbox":[64,301,56,56]}
+{"kind":"textbox","id":"sh/lc7u54zi","slide":2,"name":"Text 18","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[58,301,68,56]}
+{"kind":"textbox","id":"sh/wra5gbq1","slide":2,"name":"Text 19","text":"数据划分","textPreview":"数据划分","textChars":4,"textLines":1,"bbox":[136,301,470,28]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":2,"name":"Text 20","text":"实验设计与评价口径","textPreview":"实验设计与评价口径","textChars":9,"textLines":1,"bbox":[136,337,468,26]}
+{"kind":"shape","id":"sh/eloj2t83","slide":2,"name":"Shape 21","bbox":[666,281,574,117]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":2,"name":"Shape 22","text":"Random Forest","textPreview":"Random Forest","textChars":13,"textLines":1,"bbox":[666,281,4,117]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":2,"name":"Shape 23","text":"方法B：随机森林","textPreview":"方法B：随机森林","textChars":8,"textLines":1,"bbox":[688,301,56,56]}
+{"kind":"textbox","id":"sh/7u54zido","slide":2,"name":"Text 24","text":"完成5,477份CSV的数据资产盘点与治理，使用Spark得到全市场统计、趋势与风险结果。","textPreview":"完成5,477份CSV的数据资产盘点与治理，使用Spark得到全市场统计、趋势与风险结果。","textChars":45,"textLines":1,"bbox":[682,301,68,56]}
+{"kind":"shape","id":"sh/ed8bat47","slide":2,"name":"Text 25","bbox":[760,301,470,28]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":2,"name":"Text 26","text":"规范化输出","textPreview":"规范化输出","textChars":5,"textLines":1,"bbox":[760,337,468,26]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":2,"name":"Shape 27","text":"完成情况","textPreview":"完成情况","textChars":4,"textLines":1,"bbox":[42,422,574,117]}
+{"kind":"shape","id":"sh/65wjudg7","slide":2,"name":"Shape 28","bbox":[42,422,4,117]}
+{"kind":"shape","id":"sh/zqtcj6to","slide":2,"name":"Shape 29","bbox":[64,442,56,56]}
+{"kind":"shape","id":"sh/obm58z25","slide":2,"name":"Text 30","bbox":[58,442,68,56]}
+{"kind":"shape","id":"sh/hwfyxobm","slide":2,"name":"Text 31","bbox":[136,442,470,28]}
+{"kind":"textbox","id":"sh/6xkf6dcb","slide":2,"name":"Text 32","text":"工程亮点","textPreview":"工程亮点","textChars":4,"textLines":1,"bbox":[136,478,468,26]}
+{"kind":"textbox","id":"sh/zed8v6ps","slide":2,"name":"Shape 33","text":"引入滚动一步预测、更多特征和行业维度；将Spark计算迁移到更完整的集群环境。","textPreview":"引入滚动一步预测、更多特征和行业维度；将Spark计算迁移到更完整的集群环境。","textChars":39,"textLines":1,"bbox":[666,422,574,117]}
+{"kind":"textbox","id":"sh/oza1gvy9","slide":2,"name":"Shape 34","text":"价格预测","textPreview":"价格预测","textChars":4,"textLines":1,"bbox":[666,422,4,117]}
+{"kind":"textbox","id":"sh/hk3q5o7q","slide":2,"name":"Shape 35","text":"下一步","textPreview":"下一步","textChars":3,"textLines":1,"bbox":[688,442,56,56]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":2,"name":"Text 36","text":"可解释的基线模型","textPreview":"可解释的基线模型","textChars":8,"textLines":1,"bbox":[682,442,68,56]}
+{"kind":"textbox","id":"sh/z61032ls","slide":2,"name":"Text 37","text":"Web平台展示","textPreview":"Web平台展示","textChars":7,"textLines":1,"bbox":[760,442,470,28]}
+{"kind":"textbox","id":"sh/fa9w3m94","slide":2,"name":"Text 38","text":"输出测试区间预测值，并保留真实值—预测值明细，支持复核。","textPreview":"输出测试区间预测值，并保留真实值—预测值明细，支持复核。","textChars":28,"textLines":1,"bbox":[760,478,468,26]}
+{"kind":"textbox","id":"sh/qpg3ex0n","slide":2,"name":"Shape 39","text":"模型预测","textPreview":"模型预测","textChars":4,"textLines":1,"bbox":[42,563,1198,117]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":2,"name":"Shape 40","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[42,563,4,117]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":2,"name":"Shape 41","text":"线性回归与随机森林使用相同特征；ARIMA仅使用历史收盘价序列。","textPreview":"线性回归与随机森林使用相同特征；ARIMA仅使用历史收盘价序列。","textChars":32,"textLines":1,"bbox":[64,583,56,56]}
+{"kind":"shape","id":"sh/fyxobm58","slide":2,"name":"Text 42","bbox":[58,583,68,56]}
+{"kind":"textbox","id":"sh/qd4vmtwr","slide":2,"name":"Text 43","text":"原始A股历史行情；统一代码、日期与数值字段，并保留审计痕迹。","textPreview":"原始A股历史行情；统一代码、日期与数值字段，并保留审计痕迹。","textChars":30,"textLines":1,"bbox":[136,583,1094,28]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":2,"name":"Text 44","text":"模型训练","textPreview":"模型训练","textChars":4,"textLines":1,"bbox":[136,619,1092,26]}
+{"kind":"notes","id":"nt/pg3ex0nu","slide":2,"text":""}
+{"kind":"slide","id":"sl/s72x4nap","slide":3,"title":"局限","textShapes":4}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":3,"name":"Shape 0","text":"局限","textPreview":"局限","textChars":2,"textLines":1,"bbox":[40,48,4,40]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":3,"name":"Text 2","text":"清洗规则","textPreview":"清洗规则","textChars":4,"textLines":1,"bbox":[56,46.4,222,36]}
+{"kind":"textbox","id":"sh/pg3ex0nu","slide":3,"name":"Shape 21","text":"不直接删除极端涨跌；将其输出为异常样本，用于解释风险计算中的口径选择。","textPreview":"不直接删除极端涨跌；将其输出为异常样本，用于解释风险计算中的口径选择。","textChars":35,"textLines":1,"bbox":[40,637,1200,2]}
+{"kind":"textbox","id":"sh/e1w7mp0b","slide":3,"name":"Text 22","text":"形成清洗规则、字段字典与质量报告；后续市场统计和模型训练均引用治理后的数据集。","textPreview":"形成清洗规则、字段字典与质量报告；后续市场统计和模型训练均引用治理后的数据集。","textChars":39,"textLines":1,"bbox":[40,654,1208,26]}
+{"kind":"notes","id":"nt/s72x4nap","slide":3,"text":""}
+{"kind":"slide","id":"sl/val87ed8","slide":4,"title":"项目价值与期末目标","textShapes":12}
+{"kind":"shape","id":"sh/qtcj6tov","slide":4,"name":"Shape 0","bbox":[40,48,4,40]}
+{"kind":"textbox","id":"sh/87ed8bat","slide":4,"name":"Text 2","text":"项目价值与期末目标","textPreview":"项目价值与期末目标","textChars":9,"textLines":1,"bbox":[56,48.33,432.67,31.93]}
+{"kind":"shape","id":"sh/xs72x4na","slide":4,"name":"Shape 3","bbox":[41,129,586,372]}
+{"kind":"textbox","id":"sh/q1orytsv","slide":4,"name":"Shape 4","text":"处理层","textPreview":"处理层","textChars":3,"textLines":1,"bbox":[62,150,48,48]}
+{"kind":"shape","id":"sh/fmlkjm1c","slide":4,"name":"Shape 5","bbox":[77.25,164,17.5,20]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":4,"name":"Text 6","text":"研究价值","textPreview":"研究价值","textChars":4,"textLines":1,"bbox":[122,158,108,32]}
+{"kind":"shape","id":"sh/x4nap4r6","slide":4,"name":"Shape 7","bbox":[62,222,8,8]}
+{"kind":"shape","id":"sh/1w7mp0bi","slide":4,"name":"Text 8","bbox":[82,214,532,52]}
+{"kind":"textbox","id":"sh/8bat47y1","slide":4,"name":"Shape 9","text":"输出","textPreview":"输出","textChars":2,"textLines":1,"bbox":[62,309,8,8]}
+{"kind":"textbox","id":"sh/jqh0fepk","slide":4,"name":"Text 10","text":"输入特征","textPreview":"输入特征","textChars":4,"textLines":1,"bbox":[82,278,532,121.65]}
+{"kind":"shape","id":"sh/q5o7qpg3","slide":4,"name":"Shape 11","bbox":[60,425.04,8,8]}
+{"kind":"shape","id":"sh/18jqh0fe","slide":4,"name":"Text 12","bbox":[77.25,399.65,532,76.38]}
+{"kind":"shape","id":"sh/crmhk3q5","slide":4,"name":"Shape 17","bbox":[653,129,586,368]}
+{"kind":"shape","id":"sh/sfil0rqd","slide":4,"name":"Shape 18","bbox":[674,150,48,48]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":4,"name":"Shape 19","text":"前一日收盘价、均线、成交量等特征；目标为下一交易日收盘价。","textPreview":"前一日收盘价、均线、成交量等特征；目标为下一交易日收盘价。","textChars":29,"textLines":1,"bbox":[685.5,164,25,20]}
+{"kind":"textbox","id":"sh/a9w3m94f","slide":4,"name":"Text 20","text":"输入特征","textPreview":"输入特征","textChars":4,"textLines":1,"bbox":[734,158,108,32]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":4,"name":"Shape 21","text":"0.1995","textPreview":"0.1995","textChars":6,"textLines":1,"bbox":[674,222,8,8]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":4,"name":"Text 22","text":"处理原则","textPreview":"处理原则","textChars":4,"textLines":1,"bbox":[694,222,532,52]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":4,"name":"Shape 23","text":"以全市场数据为主，单股数据用于模型样本；每一步均保留可复跑脚本与结果文件。","textPreview":"以全市场数据为主，单股数据用于模型样本；每一步均保留可复跑脚本与结果文件。","textChars":37,"textLines":1,"bbox":[674,311,8,8]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":4,"name":"Text 24","text":"提供投资决策参考：通过历史数据的趋势分析与价格预测，帮助投资者识别市场规律，辅助买卖时机判断。","textPreview":"提供投资决策参考：通过历史数据的趋势分析与价格预测，帮助投资者识别市场规律，辅助买卖时机判断。","textChars":47,"textLines":1,"bbox":[694,297.76,532,84.29]}
+{"kind":"shape","id":"sh/z61032ls","slide":4,"name":"Shape 25","bbox":[675.5,417.05,8,8]}
+{"kind":"textbox","id":"sh/oza1gvy9","slide":4,"name":"Text 26","text":"培养数据科学实践能力：通过真实项目实践，掌握Python爬虫、数据处理、可视化与建模等核心技能。","textPreview":"培养数据科学实践能力：通过真实项目实践，掌握Python爬虫、数据处理、可视化与建模等核心技能。","textChars":48,"textLines":1,"bbox":[694,382.05,532,93.98]}
+{"kind":"notes","id":"nt/val87ed8","slide":4,"text":""}
+{"kind":"slide","id":"sl/mlkjm1cf","slide":5,"title":"质量过滤","textShapes":23}
+{"kind":"textbox","id":"sh/ovahoza1","slide":5,"name":"Shape 0","text":"质量过滤","textPreview":"质量过滤","textChars":4,"textLines":1,"bbox":[40,48,4,40]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":5,"name":"Text 2","text":"完成线性回归、随机森林、ARIMA三模型实验，输出MAE、RMSE、R²和预测曲线。","textPreview":"完成线性回归、随机森林、ARIMA三模型实验，输出MAE、RMSE、R²和预测曲线。","textChars":42,"textLines":1,"bbox":[56,46.4,258.2,32]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":5,"name":"Shape 3","text":"系统成果","textPreview":"系统成果","textChars":4,"textLines":1,"bbox":[42,128,586,148]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":5,"name":"Shape 4","text":"RMSE","textPreview":"RMSE","textChars":4,"textLines":1,"bbox":[42,128,4,148]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":5,"name":"Shape 5","text":"模型成果","textPreview":"模型成果","textChars":4,"textLines":1,"bbox":[64,144,56,56]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":5,"name":"Text 6","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[58,144,68,56]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":5,"name":"Text 7","text":"5,477","textPreview":"5,477","textChars":5,"textLines":1,"bbox":[136,144,502,28]}
+{"kind":"shape","id":"sh/nuxc3ylc","slide":5,"name":"Text 8","bbox":[136,180,500,52]}
+{"kind":"shape","id":"sh/y90je9cv","slide":5,"name":"Shape 9","bbox":[138,253.66,14,14]}
+{"kind":"shape","id":"sh/5wjudg7a","slide":5,"name":"Text 10","bbox":[161.5,225.07,423.36,62.03]}
+{"kind":"shape","id":"sh/gbq1oryt","slide":5,"name":"Shape 11","bbox":[42,372.44,586,191.36]}
+{"kind":"shape","id":"sh/n29gr2p8","slide":5,"name":"Shape 12","bbox":[42,372.44,4,180.62]}
+{"kind":"shape","id":"sh/yhgn29gr","slide":5,"name":"Shape 13","bbox":[64,388.44,56,56]}
+{"kind":"shape","id":"sh/58z25kb6","slide":5,"name":"Text 14","bbox":[58,388.44,68,56]}
+{"kind":"textbox","id":"sh/gn29gr2p","slide":5,"name":"Text 15","text":"1990-12-19","textPreview":"1990-12-19","textChars":10,"textLines":1,"bbox":[136,388.44,502,28]}
+{"kind":"shape","id":"sh/neloj2t8","slide":5,"name":"Text 16","bbox":[136,424.44,500,91.18]}
+{"kind":"shape","id":"sh/ytsvu9kn","slide":5,"name":"Shape 17","bbox":[138,539.06,14,14]}
+{"kind":"textbox","id":"sh/2x4nap4r","slide":5,"name":"Text 18","text":"模型结果展示：预测曲线与误差对比","textPreview":"模型结果展示：预测曲线与误差对比","textChars":16,"textLines":1,"bbox":[161.5,529.79,327.67,23.65]}
+{"kind":"shape","id":"sh/vixczed8","slide":5,"name":"Shape 19","bbox":[654,128,586,148]}
+{"kind":"textbox","id":"sh/k3q5o7qp","slide":5,"name":"Shape 20","text":"Figure 1: 三模型预测曲线","textPreview":"Figure 1: 三模型预测曲线","textChars":17,"textLines":1,"bbox":[654,128,4,148]}
+{"kind":"shape","id":"sh/donyd0z6","slide":5,"name":"Shape 21","bbox":[676,144,56,56]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":5,"name":"Text 22","text":"最新交易日","textPreview":"最新交易日","textChars":5,"textLines":1,"bbox":[670,144,68,56]}
+{"kind":"textbox","id":"sh/val87ed8","slide":5,"name":"Text 23","text":"数据字段","textPreview":"数据字段","textChars":4,"textLines":1,"bbox":[748,144,502,28]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":5,"name":"Text 24","text":"代码、日期、开高低收、成交量、成交额、换手率、涨跌幅等核心字段统一进入字段字典。","textPreview":"代码、日期、开高低收、成交量、成交额、换手率、涨跌幅等核心字段统一进入字段字典。","textChars":40,"textLines":1,"bbox":[748,180,500,52]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":5,"name":"Shape 25","text":"异常处理","textPreview":"异常处理","textChars":4,"textLines":1,"bbox":[750,253.66,14,14]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":5,"name":"Text 26","text":"质量结果","textPreview":"质量结果","textChars":4,"textLines":1,"bbox":[781.54,240.15,330.91,32.14]}
+{"kind":"shape","id":"sh/v6psfil0","slide":5,"name":"Shape 27","bbox":[654,372.44,586,191.36]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":5,"name":"Shape 28","text":"RMSE是误差指标，应使用柱状图比较；图中清晰显示当前实验下的相对误差。","textPreview":"RMSE是误差指标，应使用柱状图比较；图中清晰显示当前实验下的相对误差。","textChars":36,"textLines":1,"bbox":[654,372.44,4,180.62]}
+{"kind":"shape","id":"sh/sji5snel","slide":5,"name":"Shape 29","bbox":[676,388.44,56,56]}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":5,"name":"Text 30","text":"Figure 2: RMSE对比","textPreview":"Figure 2: RMSE对比","textChars":16,"textLines":1,"bbox":[670,388.44,68,56]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":5,"name":"Text 31","text":"预测模型设计：三类方法对比","textPreview":"预测模型设计：三类方法对比","textChars":13,"textLines":1,"bbox":[748,388.44,502,28]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":5,"name":"Text 32","text":"模型结论","textPreview":"模型结论","textChars":4,"textLines":1,"bbox":[748,424.44,500,52]}
+{"kind":"shape","id":"sh/s72x4nap","slide":5,"name":"Shape 33","bbox":[750,510.5,14,14]}
+{"kind":"textbox","id":"sh/3m94fu18","slide":5,"name":"Text 34","text":"关键结论","textPreview":"关键结论","textChars":4,"textLines":1,"bbox":[781.55,499.16,404.52,30.16]}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":5,"name":"Shape 35","text":"1059条无效收盘价进入过滤规则；5,216条超过30%绝对涨跌幅的记录进入异常审计。","textPreview":"1059条无效收盘价进入过滤规则；5,216条超过30%绝对涨跌幅的记录进入异常审计。","textChars":43,"textLines":1,"bbox":[40,635,1200,2]}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":5,"name":"Shape 36","text":"按指标分位数划分低/中/高风险，并输出风险得分；结果用于教学分析而非投资建议。","textPreview":"按指标分位数划分低/中/高风险，并输出风险得分；结果用于教学分析而非投资建议。","textChars":39,"textLines":1,"bbox":[43,654,24,24]}
+{"kind":"shape","id":"sh/s36hcrmh","slide":5,"name":"Text 37","bbox":[82,654,856,24]}
+{"kind":"textbox","id":"sh/wval87ed","slide":5,"name":"Text 38","text":"可追溯输出","textPreview":"可追溯输出","textChars":5,"textLines":1,"bbox":[1096.62,652,143,28]}
+{"kind":"notes","id":"nt/mlkjm1cf","slide":5,"text":""}
+{"kind":"slide","id":"sl/58z25kb6","slide":6,"title":"平台功能","textShapes":33}
+{"kind":"shape","id":"sh/ylc7u54z","slide":6,"name":"Shape 0","bbox":[40,48,4,40]}
+{"kind":"textbox","id":"sh/g3ex0nux","slide":6,"name":"Text 2","text":"平台功能","textPreview":"平台功能","textChars":4,"textLines":1,"bbox":[55,48,235.8,31.07]}
+{"kind":"shape","id":"sh/5o7qpg3e","slide":6,"name":"Shape 3","bbox":[40,142.8,197,98]}
+{"kind":"textbox","id":"sh/yxobm58z","slide":6,"name":"Shape 4","text":"高R²可能受价格惯性影响，必须补充朴素基线与滚动评估。","textPreview":"高R²可能受价格惯性影响，必须补充朴素基线与滚动评估。","textChars":27,"textLines":1,"bbox":[125.52,158.8,26.25,30]}
+{"kind":"textbox","id":"sh/nih4byhg","slide":6,"name":"Text 5","text":"原始CSV","textPreview":"原始CSV","textChars":5,"textLines":1,"bbox":[51.5,196.8,174,28]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":6,"name":"Shape 6","text":"Web平台：把技术结果转化为可读信息","textPreview":"Web平台：把技术结果转化为可读信息","textChars":18,"textLines":1,"bbox":[41,253.8,195,102]}
+{"kind":"textbox","id":"sh/9s36hcrm","slide":6,"name":"Text 7","text":"5,477份文件","textPreview":"5,477份文件","textChars":8,"textLines":1,"bbox":[50.5,266.8,176,20]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":6,"name":"Text 8","text":"requests","textPreview":"requests","textChars":8,"textLines":1,"bbox":[50,294.8,177,24]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":6,"name":"Text 9","text":"BeautifulSoup","textPreview":"BeautifulSoup","textChars":13,"textLines":1,"bbox":[50,318.8,177,24]}
+{"kind":"shape","id":"sh/z25kb6xk","slide":6,"name":"Shape 10","bbox":[251.8,237.8,24,24]}
+{"kind":"shape","id":"sh/6hcrmhk3","slide":6,"name":"Shape 11","bbox":[290.8,142.8,197,98]}
+{"kind":"textbox","id":"sh/dg7adsji","slide":6,"name":"Shape 12","text":"完成面向普通用户的市场概览、洞察、风险和预测四模块平台原型。","textPreview":"完成面向普通用户的市场概览、洞察、风险和预测四模块平台原型。","textChars":30,"textLines":1,"bbox":[372.57,158.8,33.75,30]}
+{"kind":"textbox","id":"sh/ovahoza1","slide":6,"name":"Text 13","text":"数据清洗","textPreview":"数据清洗","textChars":4,"textLines":1,"bbox":[302.3,196.8,174,28]}
+{"kind":"textbox","id":"sh/vahoza1g","slide":6,"name":"Shape 14","text":"线性回归","textPreview":"线性回归","textChars":4,"textLines":1,"bbox":[291.8,253.8,195,102]}
+{"kind":"textbox","id":"sh/6tovahoz","slide":6,"name":"Text 15","text":"异常值隔离","textPreview":"异常值隔离","textChars":5,"textLines":1,"bbox":[301.3,266.8,176,20]}
+{"kind":"textbox","id":"sh/dsji5sne","slide":6,"name":"Text 16","text":"当前ARIMA为长区间递推，比较口径仍需统一；价格预测需要朴素基线、滚动验证和方向准确率补充。","textPreview":"当前ARIMA为长区间递推，比较口径仍需统一；价格预测需要朴素基线、滚动验证和方向准确率补充。","textChars":47,"textLines":1,"bbox":[300.8,294.8,177,24]}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":6,"name":"Text 17","text":"numpy","textPreview":"numpy","textChars":5,"textLines":1,"bbox":[300.8,318.8,177,24]}
+{"kind":"shape","id":"sh/kjm1cfa9","slide":6,"name":"Shape 18","bbox":[502.6,237.8,24,24]}
+{"kind":"textbox","id":"sh/94fu18jq","slide":6,"name":"Shape 19","text":"Figure 1: 市场规模变化","textPreview":"Figure 1: 市场规模变化","textChars":16,"textLines":1,"bbox":[541.6,142.8,197,98]}
+{"kind":"shape","id":"sh/2hwfyxob","slide":6,"name":"Shape 20","bbox":[625.25,158.8,30,30]}
+{"kind":"shape","id":"sh/r2p8nqxs","slide":6,"name":"Text 21","bbox":[553.1,196.8,174,28]}
+{"kind":"shape","id":"sh/gvy90je9","slide":6,"name":"Shape 22","bbox":[542.6,253.8,195,102]}
+{"kind":"textbox","id":"sh/9gr2p8nq","slide":6,"name":"Text 23","text":"波动率与换手率","textPreview":"波动率与换手率","textChars":7,"textLines":1,"bbox":[552.1,266.8,176,20]}
+{"kind":"textbox","id":"sh/2p8nqxs7","slide":6,"name":"Text 24","text":"模型数据集","textPreview":"模型数据集","textChars":5,"textLines":1,"bbox":[551.6,294.8,177,24]}
+{"kind":"textbox","id":"sh/ra5gbq1o","slide":6,"name":"Text 25","text":"训练/测试按时间切分","textPreview":"训练/测试按时间切分","textChars":10,"textLines":1,"bbox":[551.6,318.8,177,24]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":6,"name":"Shape 26","text":"适合观察序列趋势；长区间递推预测会累积误差。","textPreview":"适合观察序列趋势；长区间递推预测会累积误差。","textChars":22,"textLines":1,"bbox":[753.4,237.8,24,24]}
+{"kind":"textbox","id":"sh/9knih4by","slide":6,"name":"Shape 27","text":"优势","textPreview":"优势","textChars":2,"textLines":1,"bbox":[792.4,142.8,197,98]}
+{"kind":"shape","id":"sh/fa9w3m94","slide":6,"name":"Shape 28","bbox":[876.05,158.8,30,30]}
+{"kind":"textbox","id":"sh/qpg3ex0n","slide":6,"name":"Text 29","text":"数据可视化","textPreview":"数据可视化","textChars":5,"textLines":1,"bbox":[803.9,196.8,174,28]}
+{"kind":"shape","id":"sh/xczed8v6","slide":6,"name":"Shape 30","bbox":[793.4,253.8,195,102]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":6,"name":"Text 31","text":"技术栈","textPreview":"技术栈","textChars":3,"textLines":1,"bbox":[802.9,266.8,176,20]}
+{"kind":"textbox","id":"sh/fyxobm58","slide":6,"name":"Text 32","text":"matplotlib","textPreview":"matplotlib","textChars":10,"textLines":1,"bbox":[802.4,294.8,177,24]}
+{"kind":"textbox","id":"sh/qd4vmtwr","slide":6,"name":"Text 33","text":"pyecharts","textPreview":"pyecharts","textChars":9,"textLines":1,"bbox":[802.4,318.8,177,24]}
+{"kind":"shape","id":"sh/x4nap4r6","slide":6,"name":"Shape 34","bbox":[1004.2,237.8,24,24]}
+{"kind":"shape","id":"sh/8jqh0fep","slide":6,"name":"Shape 35","bbox":[1043.2,142.8,197,98]}
+{"kind":"shape","id":"sh/fmlkjm1c","slide":6,"name":"Shape 36","bbox":[1126.85,158.8,30,30]}
+{"kind":"textbox","id":"sh/q1orytsv","slide":6,"name":"Text 37","text":"数据预测","textPreview":"数据预测","textChars":4,"textLines":1,"bbox":[1054.7,196.8,174,28]}
+{"kind":"shape","id":"sh/65wjudg7","slide":6,"name":"Shape 38","bbox":[1044.2,253.8,195,102]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":6,"name":"Text 39","text":"技术栈","textPreview":"技术栈","textChars":3,"textLines":1,"bbox":[1053.7,266.8,176,20]}
+{"kind":"textbox","id":"sh/obm58z25","slide":6,"name":"Text 40","text":"scikit-learn","textPreview":"scikit-learn","textChars":12,"textLines":1,"bbox":[1053.2,294.8,177,24]}
+{"kind":"textbox","id":"sh/hwfyxobm","slide":6,"name":"Text 41","text":"statsmodels","textPreview":"statsmodels","textChars":11,"textLines":1,"bbox":[1053.2,318.8,177,24]}
+{"kind":"shape","id":"sh/6xkf6dcb","slide":6,"name":"Shape 42","bbox":[42,400.47,385,138]}
+{"kind":"shape","id":"sh/zed8v6ps","slide":6,"name":"Shape 43","bbox":[42,400.47,4,138]}
+{"kind":"textbox","id":"sh/oza1gvy9","slide":6,"name":"Text 44","text":"数据层","textPreview":"数据层","textChars":3,"textLines":1,"bbox":[60,412.47,376,28]}
+{"kind":"textbox","id":"sh/hk3q5o7q","slide":6,"name":"Text 45","text":"通过Python爬虫从东方财富网获取A股历史数据，包括开盘价、收盘价、最高价、最低价、成交量、成交额等核心字段，存储为CSV格式。","textPreview":"通过Python爬虫从东方财富网获取A股历史数据，包括开盘价、收盘价、最高价、最低价、成交量、成交额等核心字段，存储为CSV格式。","textChars":65,"textLines":1,"bbox":[60,448.47,375,78]}
+{"kind":"shape","id":"sh/al87ed8b","slide":6,"name":"Shape 46","bbox":[448.66,400.47,385,138]}
+{"kind":"shape","id":"sh/z61032ls","slide":6,"name":"Shape 47","bbox":[448.66,400.47,4,138]}
+{"kind":"textbox","id":"sh/lc7u54zi","slide":6,"name":"Text 48","text":"处理层","textPreview":"处理层","textChars":3,"textLines":1,"bbox":[466.66,412.47,376,28]}
+{"kind":"textbox","id":"sh/wra5gbq1","slide":6,"name":"Text 49","text":"使用pandas进行数据清洗（缺失值处理、异常值检测、格式转换），使用numpy进行数值计算与统计分析，确保数据质量。","textPreview":"使用pandas进行数据清洗（缺失值处理、异常值检测、格式转换），使用numpy进行数值计算与统计分析，确保数据质量。","textChars":59,"textLines":1,"bbox":[466.66,448.47,375,78]}
+{"kind":"shape","id":"sh/36hcrmhk","slide":6,"name":"Shape 50","bbox":[855.33,400.47,385,138]}
+{"kind":"shape","id":"sh/eloj2t83","slide":6,"name":"Shape 51","bbox":[855.33,400.47,4,138]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":6,"name":"Text 52","text":"应用层","textPreview":"应用层","textChars":3,"textLines":1,"bbox":[873.33,412.47,376,28]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":6,"name":"Text 53","text":"通过matplotlib/pyecharts实现多维度可视化，通过scikit-learn/statsmodels构建预测模型，形成从数据到洞察的完整闭环。","textPreview":"通过matplotlib/pyecharts实现多维度可视化，通过scikit-learn/statsmodels构建预测模型，形成从数据到洞察的完整闭环。","textChars":78,"textLines":1,"bbox":[873.33,448.47,375,78]}
+{"kind":"shape","id":"sh/7u54zido","slide":6,"name":"Shape 54","bbox":[40,559.47,1200,2]}
+{"kind":"notes","id":"nt/58z25kb6","slide":6,"text":""}
+{"kind":"slide","id":"sl/0z61032l","slide":7,"title":"数据来源与获取","textShapes":28}
+{"kind":"shape","id":"sh/x4nap4r6","slide":7,"name":"Shape 0","bbox":[40,48,4,40]}
+{"kind":"textbox","id":"sh/fa9w3m94","slide":7,"name":"Text 2","text":"数据来源与获取","textPreview":"数据来源与获取","textChars":7,"textLines":1,"bbox":[56,48,417.2,31.93]}
+{"kind":"shape","id":"sh/qpg3ex0n","slide":7,"name":"Shape 3","bbox":[40,124,1200,128]}
+{"kind":"shape","id":"sh/xczed8v6","slide":7,"name":"Shape 4","bbox":[65.87,144,26.25,30]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":7,"name":"Text 5","text":"数据原创性声明","textPreview":"数据原创性声明","textChars":7,"textLines":1,"bbox":[113.5,144,1117,28]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":7,"name":"Text 6","text":"字段规范","textPreview":"字段规范","textChars":4,"textLines":1,"bbox":[113.5,180,1115,52]}
+{"kind":"shape","id":"sh/qtcj6tov","slide":7,"name":"Shape 7","bbox":[41,269,588,396]}
+{"kind":"shape","id":"sh/svu9knih","slide":7,"name":"Shape 8","bbox":[62,290,40,40]}
+{"kind":"shape","id":"sh/hgn29gr2","slide":7,"name":"Shape 9","bbox":[74.38,301,15.75,18]}
+{"kind":"textbox","id":"sh/ap4r65wj","slide":7,"name":"Text 10","text":"方法A：线性回归","textPreview":"方法A：线性回归","textChars":8,"textLines":1,"bbox":[114,290,130.05,28]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":7,"name":"Shape 11","text":"Linear Regression","textPreview":"Linear Regression","textChars":17,"textLines":1,"bbox":[62,346,546,60]}
+{"kind":"shape","id":"sh/s36hcrmh","slide":7,"name":"Shape 12","bbox":[70,360,32,32]}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":7,"name":"Text 13","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[66.5,360,39,32]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":7,"name":"Text 14","text":"线性回归在当前特征与测试设定下取得最低误差。","textPreview":"线性回归在当前特征与测试设定下取得最低误差。","textChars":22,"textLines":1,"bbox":[114,354,75,24]}
+{"kind":"textbox","id":"sh/zidonyd0","slide":7,"name":"Text 15","text":"异常隔离","textPreview":"异常隔离","textChars":4,"textLines":1,"bbox":[114,378,74,20]}
+{"kind":"shape","id":"sh/s72x4nap","slide":7,"name":"Shape 16","bbox":[62,414,546,60]}
+{"kind":"shape","id":"sh/lszqtcj6","slide":7,"name":"Shape 17","bbox":[70,428,32,32]}
+{"kind":"textbox","id":"sh/pg3ex0nu","slide":7,"name":"Text 18","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[66.5,428,39,32]}
+{"kind":"textbox","id":"sh/wval87ed","slide":7,"name":"Text 19","text":"白云机场","textPreview":"白云机场","textChars":4,"textLines":1,"bbox":[114,422,75,24]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":7,"name":"Text 20","text":"按时间顺序切分：2,141条训练样本、536条测试样本，避免未来信息进入训练。","textPreview":"按时间顺序切分：2,141条训练样本、536条测试样本，避免未来信息进入训练。","textChars":39,"textLines":1,"bbox":[114,446,74,20]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":7,"name":"Shape 21","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[62,482,546,60]}
+{"kind":"shape","id":"sh/psfil0rq","slide":7,"name":"Shape 22","bbox":[70,496,32,32]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":7,"name":"Text 23","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[66.5,496,39,32]}
+{"kind":"textbox","id":"sh/7mp0bi9s","slide":7,"name":"Text 24","text":"总结与展望","textPreview":"总结与展望","textChars":5,"textLines":1,"bbox":[114,490,75,24]}
+{"kind":"textbox","id":"sh/e1w7mp0b","slide":7,"name":"Text 25","text":"sh.600006","textPreview":"sh.600006","textChars":9,"textLines":1,"bbox":[114,514,74,20]}
+{"kind":"shape","id":"sh/l0rqd4vm","slide":7,"name":"Shape 26","bbox":[62,550,546,60]}
+{"kind":"shape","id":"sh/wfyxobm5","slide":7,"name":"Shape 27","bbox":[70,564,32,32]}
+{"kind":"textbox","id":"sh/a9w3m94f","slide":7,"name":"Text 28","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[66.5,564,39,32]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":7,"name":"Text 29","text":"中国国贸","textPreview":"中国国贸","textChars":4,"textLines":1,"bbox":[114,558,75,24]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":7,"name":"Text 30","text":"sh.600007","textPreview":"sh.600007","textChars":9,"textLines":1,"bbox":[114,582,74,20]}
+{"kind":"shape","id":"sh/h0fepkzu","slide":7,"name":"Shape 31","bbox":[651,269,588,282]}
+{"kind":"shape","id":"sh/al87ed8b","slide":7,"name":"Shape 32","bbox":[672,290,40,40]}
+{"kind":"shape","id":"sh/z61032ls","slide":7,"name":"Shape 33","bbox":[683.25,301,18,18]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":7,"name":"Text 34","text":"数据字段","textPreview":"数据字段","textChars":4,"textLines":1,"bbox":[724,296,121.2,28]}
+{"kind":"shape","id":"sh/hcrmhk3q","slide":7,"name":"Shape 35","bbox":[672,346,269,40]}
+{"kind":"shape","id":"sh/6xkf6dcb","slide":7,"name":"Shape 36","bbox":[683,358,14,16]}
+{"kind":"textbox","id":"sh/zed8v6ps","slide":7,"name":"Text 37","text":"date 日期","textPreview":"date 日期","textChars":7,"textLines":1,"bbox":[708,354,78,24]}
+{"kind":"shape","id":"sh/jqh0fepk","slide":7,"name":"Shape 38","bbox":[949,346,269,40]}
+{"kind":"shape","id":"sh/q5o7qpg3","slide":7,"name":"Shape 39","bbox":[959,358,16,16]}
+{"kind":"textbox","id":"sh/1w7mp0bi","slide":7,"name":"Text 40","text":"open 开盘价","textPreview":"open 开盘价","textChars":8,"textLines":1,"bbox":[985,354,99,24]}
+{"kind":"shape","id":"sh/8bat47y1","slide":7,"name":"Shape 41","bbox":[672,394,269,40]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":7,"name":"Shape 42","text":"经典时间序列方法","textPreview":"经典时间序列方法","textChars":8,"textLines":1,"bbox":[682,406,16,16]}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":7,"name":"Text 43","text":"Time Series Model","textPreview":"Time Series Model","textChars":17,"textLines":1,"bbox":[708,402,100,24]}
+{"kind":"shape","id":"sh/18jqh0fe","slide":7,"name":"Shape 44","bbox":[949,394,269,40]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":7,"name":"Shape 45","bbox":[961,406,12,16]}
+{"kind":"shape","id":"sh/j6tovaho","slide":7,"name":"Text 46","bbox":[985,402,96,24]}
+{"kind":"shape","id":"sh/ulwval87","slide":7,"name":"Shape 47","bbox":[672,442,269,40]}
+{"kind":"shape","id":"sh/4nap4r65","slide":7,"name":"Shape 48","bbox":[684,454,12,16]}
+{"kind":"shape","id":"sh/t83itgfm","slide":7,"name":"Text 49","bbox":[708,450,88,24]}
+{"kind":"shape","id":"sh/mhk3q5o7","slide":7,"name":"Shape 50","bbox":[949,442,269,40]}
+{"kind":"shape","id":"sh/b2hwfyxo","slide":7,"name":"Shape 51","bbox":[959,454,16,16]}
+{"kind":"shape","id":"sh/4byhgn29","slide":7,"name":"Text 52","bbox":[985,450,119,24]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":7,"name":"Shape 53","text":"方法C：ARIMA","textPreview":"方法C：ARIMA","textChars":9,"textLines":1,"bbox":[672,490,546,40]}
+{"kind":"shape","id":"sh/m58z25kb","slide":7,"name":"Shape 54","bbox":[682,502,16,16]}
+{"kind":"shape","id":"sh/bq1oryts","slide":7,"name":"Text 55","bbox":[708,498,121,24]}
+{"kind":"textbox","id":"sh/47y1kre1","slide":7,"name":"Shape 56","text":"优势","textPreview":"优势","textChars":2,"textLines":1,"bbox":[651,569,588,96]}
+{"kind":"shape","id":"sh/tsvu9kni","slide":7,"name":"Shape 57","bbox":[669.25,590,22.5,20]}
+{"kind":"shape","id":"sh/xkf6dcbu","slide":7,"name":"Text 58","bbox":[705,586,140.2,28]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":7,"name":"Text 59","text":"高风险样本","textPreview":"高风险样本","textChars":5,"textLines":1,"bbox":[668,622,562,26]}
+{"kind":"textbox","id":"sh/fepkzupw","slide":7,"name":"Shape 60","text":"基于Spark的A股历史行情分析与智能预测平台","textPreview":"基于Spark的A股历史行情分析与智能预测平台","textChars":23,"textLines":1,"bbox":[40,683,1200,2]}
+{"kind":"textbox","id":"sh/mtwra5gb","slide":7,"name":"Text 61","text":"部分新股或高换手股票具有较高日波动率，例如 sz.301357 的日波动率约5.42%。","textPreview":"部分新股或高换手股票具有较高日波动率，例如 sz.301357 的日波动率约5.42%。","textChars":44,"textLines":1,"bbox":[40,688.6,1208,24]}
+{"kind":"image","id":"im/29gr2p8n","slide":7,"name":"图片 64","bbox":[51.36,346,567.27,291.23]}
+{"kind":"notes","id":"nt/0z61032l","slide":7,"text":""}
+{"kind":"slide","id":"sl/fu18jqh0","slide":8,"title":"Spark处理：从文件集合到市场指标","textShapes":29}
+{"kind":"shape","id":"sh/u9knih4b","slide":8,"name":"Shape 0","bbox":[33.73,40.47,3.37,33.73]}
+{"kind":"textbox","id":"sh/c7u54zid","slide":8,"name":"Text 2","text":"Spark处理：从文件集合到市场指标","textPreview":"Spark处理：从文件集合到市场指标","textChars":18,"textLines":1,"bbox":[47.2,40.47,344.07,33.73]}
+{"kind":"shape","id":"sh/1orytsvu","slide":8,"name":"Shape 3","bbox":[109.8,104.56,53.97,53.97]}
+{"kind":"textbox","id":"sh/u18jqh0f","slide":8,"name":"Text 4","text":"读取","textPreview":"读取","textChars":2,"textLines":1,"bbox":[104.74,104.56,64.08,53.97]}
+{"kind":"textbox","id":"sh/jm1cfa9w","slide":8,"name":"Text 5","text":"批量加载CSV","textPreview":"批量加载CSV","textChars":7,"textLines":1,"bbox":[29.93,168.64,213.33,23.61]}
+{"kind":"textbox","id":"sh/cvixczed","slide":8,"name":"Text 6","text":"如：600000","textPreview":"如：600000","textChars":8,"textLines":1,"bbox":[30.36,199,212.49,20.24]}
+{"kind":"shape","id":"sh/5gbq1ory","slide":8,"name":"Shape 7","bbox":[33.73,225.98,205.74,30.36]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":8,"name":"Text 8","text":"浦发银行","textPreview":"浦发银行","textChars":4,"textLines":1,"bbox":[30.78,225.98,211.65,30.36]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":8,"name":"Shape 9","bbox":[252.49,170.33,20.24,20.24]}
+{"kind":"shape","id":"sh/j2t83itg","slide":8,"name":"Shape 10","bbox":[361.45,106.25,53.97,53.97]}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":8,"name":"Text 11","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[356.39,106.25,64.08,53.97]}
+{"kind":"textbox","id":"sh/1w7mp0bi","slide":8,"name":"Text 12","text":"构造请求URL","textPreview":"构造请求URL","textChars":7,"textLines":1,"bbox":[281.58,170.33,213.33,23.61]}
+{"kind":"textbox","id":"sh/8bat47y1","slide":8,"name":"Text 13","text":"东方财富网接口","textPreview":"东方财富网接口","textChars":7,"textLines":1,"bbox":[282,200.69,212.49,20.24]}
+{"kind":"shape","id":"sh/jqh0fepk","slide":8,"name":"Shape 14","bbox":[285.38,227.67,205.74,26.98]}
+{"kind":"textbox","id":"sh/q5o7qpg3","slide":8,"name":"Text 15","text":"quote.eastmoney.com/...","textPreview":"quote.eastmoney.com/...","textChars":23,"textLines":1,"bbox":[282.85,227.67,210.8,26.98]}
+{"kind":"shape","id":"sh/1kre1w7m","slide":8,"name":"Shape 16","bbox":[504.14,170.33,20.24,20.24]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":8,"name":"Shape 17","text":"仅使用历史价格序列，刻画自回归、差分与移动平均关系。","textPreview":"仅使用历史价格序列，刻画自回归、差分与移动平均关系。","textChars":26,"textLines":1,"bbox":[613.1,104.56,53.97,53.97]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":8,"name":"Text 18","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[608.04,104.56,64.08,53.97]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":8,"name":"Text 19","text":"发送HTTP请求","textPreview":"发送HTTP请求","textChars":8,"textLines":1,"bbox":[533.23,168.64,213.33,23.61]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":8,"name":"Text 20","text":"requests库","textPreview":"requests库","textChars":9,"textLines":1,"bbox":[533.66,199,212.49,20.24]}
+{"kind":"shape","id":"sh/z61032ls","slide":8,"name":"Shape 21","bbox":[537.03,225.98,205.74,30.36]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":8,"name":"Text 22","text":"GET请求","textPreview":"GET请求","textChars":5,"textLines":1,"bbox":[534.08,225.98,211.65,30.36]}
+{"kind":"shape","id":"sh/h0fepkzu","slide":8,"name":"Shape 23","bbox":[755.8,170.33,20.24,20.24]}
+{"kind":"shape","id":"sh/a9w3m94f","slide":8,"name":"Shape 24","bbox":[864.76,104.56,53.97,53.97]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":8,"name":"Text 25","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[859.7,104.56,64.08,53.97]}
+{"kind":"textbox","id":"sh/obm58z25","slide":8,"name":"Text 26","text":"解析HTML/JSON","textPreview":"解析HTML/JSON","textChars":11,"textLines":1,"bbox":[784.89,168.64,213.33,23.61]}
+{"kind":"textbox","id":"sh/hwfyxobm","slide":8,"name":"Text 27","text":"BeautifulSoup/lxml","textPreview":"BeautifulSoup/lxml","textChars":18,"textLines":1,"bbox":[785.31,199,212.49,20.24]}
+{"kind":"shape","id":"sh/7u54zido","slide":8,"name":"Shape 28","bbox":[788.68,225.98,205.74,30.36]}
+{"kind":"textbox","id":"sh/ed8bat47","slide":8,"name":"Text 29","text":"DOM解析","textPreview":"DOM解析","textChars":5,"textLines":1,"bbox":[785.73,225.98,211.65,30.36]}
+{"kind":"shape","id":"sh/l0rqd4vm","slide":8,"name":"Shape 30","bbox":[1007.45,170.33,20.24,20.24]}
+{"kind":"shape","id":"sh/wfyxobm5","slide":8,"name":"Shape 31","bbox":[1116.41,104.56,53.97,53.97]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":8,"name":"Text 32","text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[1111.35,104.56,64.08,53.97]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":8,"name":"Text 33","text":"提取字段保存CSV","textPreview":"提取字段保存CSV","textChars":9,"textLines":1,"bbox":[1036.54,168.64,213.33,23.61]}
+{"kind":"textbox","id":"sh/lc7u54zi","slide":8,"name":"Text 34","text":"pandas存储","textPreview":"pandas存储","textChars":8,"textLines":1,"bbox":[1036.96,199,212.49,20.24]}
+{"kind":"shape","id":"sh/wra5gbq1","slide":8,"name":"Shape 35","bbox":[1040.34,225.98,205.74,30.36]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":8,"name":"Text 36","text":"结构化数据","textPreview":"结构化数据","textChars":5,"textLines":1,"bbox":[1037.38,225.98,211.65,30.36]}
+{"kind":"shape","id":"sh/epkzupwb","slide":8,"name":"Shape 37","bbox":[34.57,274.04,596.15,430.47]}
+{"kind":"shape","id":"sh/ex0nuxc3","slide":8,"name":"Shape 38","bbox":[53.54,293.44,22.77,20.24]}
+{"kind":"textbox","id":"sh/3itgfmlk","slide":8,"name":"Text 39","text":"核心代码示例","textPreview":"核心代码示例","textChars":6,"textLines":1,"bbox":[87.69,291.75,202.77,28.83]}
+{"kind":"shape","id":"sh/w3m94fu1","slide":8,"name":"Shape 40","bbox":[52.28,321.46,560.74,372.7]}
+{"kind":"textbox","id":"sh/loj2t83i","slide":8,"name":"Text 41","text":"import requests\nfrom bs4 import BeautifulSoup\nimport pandas as pd\n# 构造请求URL\nurl = \"https://quote.eastmoney.com/sh600000.html\"# 发送HTTP请求\nheaders = {'User-Agent': '...'}\nresponse = requests.get(url, headers=headers)\n# 解析HTML内容\nsoup = BeautifulSoup(response.text, 'lxml')\n# 提取股票数据\ndata = extract_stock_data(soup)\ndf = pd.DataFrame(data)\ndf.to_csv('600000.csv', index=False)","textPreview":"import requests | from bs4 import BeautifulSoup | import pandas as pd | # 构造请求URL | url = \"https://quote.eastmoney.com/sh600000.html\"# 发送...","textChars":370,"textLines":13,"bbox":[65.77,334.95,539.66,345.72]}
+{"kind":"shape","id":"sh/e9cvixcz","slide":8,"name":"Shape 42","bbox":[649.37,274.04,596.15,217.19]}
+{"kind":"shape","id":"sh/3q5o7qpg","slide":8,"name":"Shape 43","bbox":[667.06,301.63,16.86,16.86]}
+{"kind":"textbox","id":"sh/wb2hwfyx","slide":8,"name":"Text 44","text":"反爬机制应对","textPreview":"反爬机制应对","textChars":6,"textLines":1,"bbox":[694.9,278.02,318.15,50.59]}
+{"kind":"shape","id":"sh/ahoza1gv","slide":8,"name":"Text 46","bbox":[672.13,331.99,552.65,49.3]}
+{"kind":"textbox","id":"sh/t47y1kre","slide":8,"name":"Text 48","text":"3.5207","textPreview":"3.5207","textChars":6,"textLines":1,"bbox":[672.13,381.29,567.37,44.31]}
+{"kind":"shape","id":"sh/byhgn29g","slide":8,"name":"Text 50","bbox":[672.13,425.6,552.65,49.76]}
+{"kind":"shape","id":"sh/idonyd0z","slide":8,"name":"Shape 51","bbox":[649.37,515.37,596.15,187.19]}
+{"kind":"shape","id":"sh/tcj6tova","slide":8,"name":"Shape 52","bbox":[666.86,533.08,14.76,16.86]}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":8,"name":"Text 53","text":"0.9912","textPreview":"0.9912","textChars":6,"textLines":1,"bbox":[694.9,529.7,164.8,23.61]}
+{"kind":"textbox","id":"sh/b6xkf6dc","slide":8,"name":"Shape 54","text":"ARIMA(5,1,0)","textPreview":"ARIMA(5,1,0)","textChars":12,"textLines":1,"bbox":[663.7,563.43,279.1,57.34]}
+{"kind":"shape","id":"sh/il0rqd4v","slide":8,"name":"Text 55","bbox":[665.39,570.18,275.73,26.98]}
+{"kind":"shape","id":"sh/tovahoza","slide":8,"name":"Text 56","bbox":[667.5,597.16,271.52,16.86]}
+{"kind":"shape","id":"sh/032lszqt","slide":8,"name":"Shape 57","bbox":[952.55,563.43,279.1,57.34]}
+{"kind":"shape","id":"sh/czed8v6p","slide":8,"name":"Text 58","bbox":[954.24,570.18,275.73,26.98]}
+{"kind":"shape","id":"sh/5kb6xkf6","slide":8,"name":"Text 59","bbox":[956.34,597.16,271.52,16.86]}
+{"kind":"shape","id":"sh/ytsvu9kn","slide":8,"name":"Shape 60","bbox":[663.7,630.89,279.1,57.34]}
+{"kind":"textbox","id":"sh/neloj2t8","slide":8,"name":"Text 61","text":"~6000","textPreview":"~6000","textChars":5,"textLines":1,"bbox":[665.39,637.64,275.73,26.98]}
+{"kind":"shape","id":"sh/cbulwval","slide":8,"name":"Text 62","bbox":[667.5,664.62,271.52,16.86]}
+{"kind":"shape","id":"sh/5sneloj2","slide":8,"name":"Shape 63","bbox":[952.55,630.89,279.1,57.34]}
+{"kind":"shape","id":"sh/u54zidon","slide":8,"name":"Text 64","bbox":[954.24,637.64,275.73,26.98]}
+{"kind":"shape","id":"sh/nqxs72x4","slide":8,"name":"Text 65","bbox":[956.34,664.62,271.52,16.86]}
+{"kind":"notes","id":"nt/fu18jqh0","slide":8,"text":""}
+{"kind":"slide","id":"sl/qh0fepkz","slide":9,"title":"数据预处理","textShapes":13}
+{"kind":"shape","id":"sh/ovahoza1","slide":9,"name":"Shape 0","bbox":[40,48,4,40]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":9,"name":"Text 2","text":"数据预处理","textPreview":"数据预处理","textChars":5,"textLines":1,"bbox":[56,48,340.73,36]}
+{"kind":"shape","id":"sh/z25kb6xk","slide":9,"name":"Shape 3","bbox":[41,125,586,460]}
+{"kind":"shape","id":"sh/onyd0z61","slide":9,"name":"Shape 4","bbox":[62,146,48,48]}
+{"kind":"shape","id":"sh/d8v6psfi","slide":9,"name":"Shape 5","bbox":[74.75,160,22.5,20]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":9,"name":"Text 6","text":"清洗操作","textPreview":"清洗操作","textChars":4,"textLines":1,"bbox":[122,154,108,32]}
+{"kind":"textbox","id":"sh/neloj2t8","slide":9,"name":"Text 16","text":"使用pandas. drop_duplicates() 删除重复记录，避免数据冗余。","textPreview":"使用pandas. drop_duplicates() 删除重复记录，避免数据冗余。","textChars":42,"textLines":1,"bbox":[83,361.01,574.59,26]}
+{"kind":"shape","id":"sh/6psfil0r","slide":9,"name":"Shape 22","bbox":[653,125,586,460]}
+{"kind":"shape","id":"sh/val87ed8","slide":9,"name":"Shape 23","bbox":[674,146,48,48]}
+{"kind":"shape","id":"sh/kre1w7mp","slide":9,"name":"Shape 24","bbox":[688,160,20,20]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":9,"name":"Text 25","text":"转换操作","textPreview":"转换操作","textChars":4,"textLines":1,"bbox":[734,154,108,32]}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":9,"name":"Text 35","text":"使用pandas. to_numeric() 将价格、成交量等字段转为数值类型。","textPreview":"使用pandas. to_numeric() 将价格、成交量等字段转为数值类型。","textChars":40,"textLines":1,"bbox":[694.51,371.98,551,51.25]}
+{"kind":"shape","id":"sh/7adsji5s","slide":9,"name":"Shape 41","bbox":[40,607,1200,2]}
+{"kind":"shape","id":"sh/w7mp0bi9","slide":9,"name":"Shape 42","bbox":[42.13,637,33.75,30]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":9,"name":"Text 43","text":"数据质量评估","textPreview":"数据质量评估","textChars":6,"textLines":1,"bbox":[93.5,624,393,28]}
+{"kind":"textbox","id":"sh/e1w7mp0b","slide":9,"name":"Text 44","text":"预处理后的数据完整性、准确性、一致性达到分析要求","textPreview":"预处理后的数据完整性、准确性、一致性达到分析要求","textChars":24,"textLines":1,"bbox":[93.5,656,487.77,33.58]}
+{"kind":"textbox","id":"sh/7mp0bi9s","slide":9,"name":"Text 45","text":"100%","textPreview":"100%","textChars":4,"textLines":1,"bbox":[1007.94,624,94,36]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":9,"name":"Text 46","text":"字段完整率","textPreview":"字段完整率","textChars":5,"textLines":1,"bbox":[1011.94,660,86,20]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":9,"name":"Text 47","text":"0","textPreview":"0","textChars":1,"textLines":1,"bbox":[1110.48,624,57,36]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":9,"name":"Text 48","text":"缺失值","textPreview":"缺失值","textChars":3,"textLines":1,"bbox":[1114.48,660,49,20]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":9,"name":"Text 49","text":"0","textPreview":"0","textChars":1,"textLines":1,"bbox":[1176.49,624,71,36]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":9,"name":"Text 50","text":"重复记录","textPreview":"重复记录","textChars":4,"textLines":1,"bbox":[1180.49,660,63,20]}
+{"kind":"notes","id":"nt/qh0fepkz","slide":9,"text":""}
+{"kind":"slide","id":"sl/29gr2p8n","slide":10,"title":"可视化分析 - 趋势与成交","textShapes":13}
+{"kind":"shape","id":"sh/9gr2p8nq","slide":10,"name":"Shape 0","bbox":[40,48,4,40]}
+{"kind":"textbox","id":"sh/r2p8nqxs","slide":10,"name":"Text 2","text":"可视化分析 - 趋势与成交","textPreview":"可视化分析 - 趋势与成交","textChars":13,"textLines":1,"bbox":[58.01,48,595.01,36]}
+{"kind":"shape","id":"sh/2hwfyxob","slide":10,"name":"Shape 3","bbox":[41,121,588,299]}
+{"kind":"textbox","id":"sh/94fu18jq","slide":10,"name":"Text 4","text":"Figure 1: 收盘价趋势线图","textPreview":"Figure 1: 收盘价趋势线图","textChars":17,"textLines":1,"bbox":[58,138,317.38,28]}
+{"kind":"shape","id":"sh/kjm1cfa9","slide":10,"name":"Shape 5","bbox":[539.99,146,12,12]}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":10,"name":"Text 6","text":"2015—2025年，股票数量由2,878增至5,467；样本覆盖范围持续扩大。","textPreview":"2015—2025年，股票数量由2,878增至5,467；样本覆盖范围持续扩大。","textChars":40,"textLines":1,"bbox":[555.99,142,63,20]}
+{"kind":"textbox","id":"sh/4fu18jqh","slide":10,"name":"Text 7","text":"Figure 2: 年度收益—波动","textPreview":"Figure 2: 年度收益—波动","textChars":17,"textLines":1,"bbox":[58,380.5,561,23]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":10,"name":"Shape 8","text":"谢谢聆听","textPreview":"谢谢聆听","textChars":4,"textLines":1,"bbox":[651,121,588,299]}
+{"kind":"textbox","id":"sh/m94fu18j","slide":10,"name":"Text 9","text":"收益率与波动率必须同时看：上涨并不等于低风险，2020—2021年波动明显抬升。","textPreview":"收益率与波动率必须同时看：上涨并不等于低风险，2020—2021年波动明显抬升。","textChars":40,"textLines":1,"bbox":[668,138,313.98,28]}
+{"kind":"shape","id":"sh/fu18jqh0","slide":10,"name":"Shape 10","bbox":[1163.99,146,12,12]}
+{"kind":"textbox","id":"sh/83itgfml","slide":10,"name":"Text 11","text":"Figure 3: 平台解读","textPreview":"Figure 3: 平台解读","textChars":14,"textLines":1,"bbox":[1179.99,142,49,20]}
+{"kind":"textbox","id":"sh/qxs72x4n","slide":10,"name":"Text 12","text":"市场分析不只回答“涨没涨”，还回答“稳不稳”“活跃度如何”。","textPreview":"市场分析不只回答“涨没涨”，还回答“稳不稳”“活跃度如何”。","textChars":30,"textLines":1,"bbox":[668,380.5,561,23]}
+{"kind":"shape","id":"sh/fil0rqd4","slide":10,"name":"Shape 13","bbox":[41,438.25,1198,241]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":10,"name":"Text 14","text":"Figure 3: 多股票收益率对比（归一化）","textPreview":"Figure 3: 多股票收益率对比（归一化）","textChars":23,"textLines":1,"bbox":[58,455.25,470.91,24]}
+{"kind":"shape","id":"sh/xkf6dcbu","slide":10,"name":"Shape 15","bbox":[897.97,463.25,12,12]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":10,"name":"Text 16","text":"浦发银行","textPreview":"浦发银行","textChars":4,"textLines":1,"bbox":[913.97,459.25,63,20]}
+{"kind":"shape","id":"sh/8v6psfil","slide":10,"name":"Shape 17","bbox":[981.98,463.25,12,12]}
+{"kind":"textbox","id":"sh/fa9w3m94","slide":10,"name":"Text 18","text":"白云机场","textPreview":"白云机场","textChars":4,"textLines":1,"bbox":[997.98,459.25,63,20]}
+{"kind":"shape","id":"sh/qpg3ex0n","slide":10,"name":"Shape 19","bbox":[1065.98,463.25,12,12]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":10,"name":"Text 20","text":"东风汽车","textPreview":"东风汽车","textChars":4,"textLines":1,"bbox":[1081.98,459.25,63,20]}
+{"kind":"shape","id":"sh/8jqh0fep","slide":10,"name":"Shape 21","bbox":[1149.99,463.25,12,12]}
+{"kind":"textbox","id":"sh/fyxobm58","slide":10,"name":"Text 22","text":"中国国贸","textPreview":"中国国贸","textChars":4,"textLines":1,"bbox":[1165.99,459.25,63,20]}
+{"kind":"image","id":"im/l0rqd4vm","slide":10,"name":"Image 1","geometry":"roundRect","bbox":[668,174,554,199]}
+{"kind":"image","id":"im/e1w7mp0b","slide":10,"name":"Image 2","geometry":"roundRect","bbox":[58,491.25,1164,140]}
+{"kind":"image","id":"im/7mp0bi9s","slide":10,"name":"图片 29","bbox":[44.01,177.88,574.98,191.23]}
+{"kind":"image","id":"im/tsvu9kni","slide":10,"name":"图片 30","bbox":[667.99,177.88,560.99,186.58]}
+{"kind":"image","id":"im/47y1kre1","slide":10,"name":"图片 31","bbox":[354.28,491.25,543.69,180.83]}
+{"kind":"notes","id":"nt/29gr2p8n","slide":10,"text":""}
+{"kind":"slide","id":"sl/re1w7mp0","slide":11,"title":"可视化分析 - 波动性","textShapes":24}
+{"kind":"shape","id":"sh/6tovahoz","slide":11,"name":"Shape 0","bbox":[39.23,47.08,3.92,39.23]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":11,"name":"Text 2","text":"可视化分析 - 波动性","textPreview":"可视化分析 - 波动性","textChars":11,"textLines":1,"bbox":[60.82,47.08,565.94,39.23]}
+{"kind":"shape","id":"sh/d8v6psfi","slide":11,"name":"Shape 3","bbox":[40.21,122.61,586.54,317.79]}
+{"kind":"shape","id":"sh/6hcrmhk3","slide":11,"name":"Shape 4","bbox":[66.7,145.16,17.66,23.54]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":11,"name":"Text 5","text":"涨跌幅计算方法","textPreview":"涨跌幅计算方法","textChars":7,"textLines":1,"bbox":[102.01,143.2,216.78,27.47]}
+{"kind":"textbox","id":"sh/oj2t83it","slide":11,"name":"Shape 6","text":"欢迎老师批评指正","textPreview":"欢迎老师批评指正","textChars":8,"textLines":1,"bbox":[60.81,186.36,545.35,117.7]}
+{"kind":"shape","id":"sh/d4vmtwra","slide":11,"name":"Text 7","bbox":[76.51,202.54,133.4,22.56]}
+{"kind":"shape","id":"sh/h4byhgn2","slide":11,"name":"Shape 8","bbox":[78.47,237.36,512,51]}
+{"kind":"shape","id":"sh/sji5snel","slide":11,"name":"Shape 9","bbox":[78.47,237.36,3.92,51]}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":11,"name":"Text 10","text":"涨跌幅 = (当日收盘价 - 昨日收盘价) / 昨日收盘价 × 100%","textPreview":"涨跌幅 = (当日收盘价 - 昨日收盘价) / 昨日收盘价 × 100%","textChars":36,"textLines":1,"bbox":[92.2,249.13,520.51,27.46]}
+{"kind":"shape","id":"sh/adsji5sn","slide":11,"name":"Shape 11","bbox":[62.77,314.39,11.77,15.69]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":11,"name":"Text 12","text":"正涨跌幅：表示股价上涨，反映市场看好情绪","textPreview":"正涨跌幅：表示股价上涨，反映市场看好情绪","textChars":20,"textLines":1,"bbox":[90.24,309.49,420.1,25.5]}
+{"kind":"shape","id":"sh/s72x4nap","slide":11,"name":"Shape 13","bbox":[62.77,351.67,11.77,15.69]}
+{"kind":"textbox","id":"sh/3m94fu18","slide":11,"name":"Text 14","text":"负涨跌幅：表示股价下跌，反映市场看空情绪","textPreview":"负涨跌幅：表示股价下跌，反映市场看空情绪","textChars":20,"textLines":1,"bbox":[90.24,347.74,395.72,25.5]}
+{"kind":"shape","id":"sh/a5gbq1or","slide":11,"name":"Shape 15","bbox":[60.81,388.94,15.69,15.69]}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":11,"name":"Text 16","text":"波动率：涨跌幅的标准差，衡量价格波动剧烈程度","textPreview":"波动率：涨跌幅的标准差，衡量价格波动剧烈程度","textChars":22,"textLines":1,"bbox":[90.24,385.01,452.35,25.5]}
+{"kind":"shape","id":"sh/s36hcrmh","slide":11,"name":"Shape 17","bbox":[652.69,122.61,586.54,317.79]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":11,"name":"Text 18","text":"Figure 4: 波动率分布直方图","textPreview":"Figure 4: 波动率分布直方图","textChars":18,"textLines":1,"bbox":[673.29,131.25,395.46,37.46]}
+{"kind":"textbox","id":"sh/mtwra5gb","slide":11,"name":"Text 19","text":"浦发银行近一年日涨跌幅分布，呈现近似正态分布特征，极端波动（±5%以上）较少。","textPreview":"浦发银行近一年日涨跌幅分布，呈现近似正态分布特征，极端波动（±5%以上）较少。","textChars":39,"textLines":1,"bbox":[673.29,397.49,552.21,22.56]}
+{"kind":"shape","id":"sh/fepkzupw","slide":11,"name":"Shape 20","bbox":[40.21,461.98,1199.57,234.78]}
+{"kind":"shape","id":"sh/4r65wjud","slide":11,"name":"Shape 21","bbox":[63.75,471.22,23.54,23.54]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":11,"name":"Text 22","text":"解释边界","textPreview":"解释边界","textChars":4,"textLines":1,"bbox":[102.01,469.26,408.33,27.46]}
+{"kind":"shape","id":"sh/mlkjm1cf","slide":11,"name":"Shape 23","bbox":[65.47,517.32,13.24,17.66]}
+{"kind":"textbox","id":"sh/f6dcbulw","slide":11,"name":"Text 24","text":"风险榜反映历史样本特征，不代表未来收益或确定性风险判断。","textPreview":"风险榜反映历史样本特征，不代表未来收益或确定性风险判断。","textChars":28,"textLines":1,"bbox":[83.37,512.41,557.12,27.46]}
+{"kind":"shape","id":"sh/4fu18jqh","slide":11,"name":"Shape 25","bbox":[60.81,551.65,570.85,39.23]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":11,"name":"Text 26","text":"2024-09-15","textPreview":"2024-09-15","textChars":10,"textLines":1,"bbox":[68.66,559.49,163.85,23.54]}
+{"kind":"textbox","id":"sh/nuxc3ylc","slide":11,"name":"Text 27","text":"+6.8%","textPreview":"+6.8%","textChars":5,"textLines":1,"bbox":[575.72,559.49,55.91,23.54]}
+{"kind":"shape","id":"sh/y90je9cv","slide":11,"name":"Shape 28","bbox":[60.81,598.73,570.85,39.23]}
+{"kind":"textbox","id":"sh/5wjudg7a","slide":11,"name":"Text 29","text":"2024-03-20","textPreview":"2024-03-20","textChars":10,"textLines":1,"bbox":[68.66,606.58,164.83,23.54]}
+{"kind":"textbox","id":"sh/gbq1oryt","slide":11,"name":"Text 30","text":"+5.2%","textPreview":"+5.2%","textChars":5,"textLines":1,"bbox":[575.72,606.58,55.91,23.54]}
+{"kind":"shape","id":"sh/n29gr2p8","slide":11,"name":"Shape 31","bbox":[60.81,645.81,570.85,39.23]}
+{"kind":"textbox","id":"sh/yhgn29gr","slide":11,"name":"Text 32","text":"2024-11-08","textPreview":"2024-11-08","textChars":10,"textLines":1,"bbox":[68.66,653.66,251.67,23.54]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":11,"name":"Text 33","text":"+4.9%","textPreview":"+4.9%","textChars":5,"textLines":1,"bbox":[575.7,653.66,55.91,23.54]}
+{"kind":"shape","id":"sh/gn29gr2p","slide":11,"name":"Shape 34","bbox":[652.44,517.32,13.24,17.66]}
+{"kind":"textbox","id":"sh/neloj2t8","slide":11,"name":"Text 35","text":"大跌日期（Top 3）","textPreview":"大跌日期（Top 3）","textChars":11,"textLines":1,"bbox":[670.34,512.41,557.12,27.46]}
+{"kind":"shape","id":"sh/ytsvu9kn","slide":11,"name":"Shape 36","bbox":[647.79,551.65,570.85,39.23]}
+{"kind":"textbox","id":"sh/q5o7qpg3","slide":11,"name":"Text 37","text":"2024-05-12","textPreview":"2024-05-12","textChars":10,"textLines":1,"bbox":[655.63,559.49,129.59,23.54]}
+{"kind":"textbox","id":"sh/jqh0fepk","slide":11,"name":"Text 38","text":"-5.6%","textPreview":"-5.6%","textChars":5,"textLines":1,"bbox":[1166.35,559.49,52.97,23.54]}
+{"kind":"shape","id":"sh/8bat47y1","slide":11,"name":"Shape 39","bbox":[647.79,598.73,570.85,39.23]}
+{"kind":"textbox","id":"sh/1w7mp0bi","slide":11,"name":"Text 40","text":"2024-01-28","textPreview":"2024-01-28","textChars":10,"textLines":1,"bbox":[655.63,606.58,129.59,23.54]}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":11,"name":"Text 41","text":"-4.8%","textPreview":"-4.8%","textChars":5,"textLines":1,"bbox":[1166.37,606.58,52.97,23.54]}
+{"kind":"shape","id":"sh/j2t83itg","slide":11,"name":"Shape 42","bbox":[647.79,645.81,570.85,39.23]}
+{"kind":"textbox","id":"sh/8nqxs72x","slide":11,"name":"Text 43","text":"2024-08-03","textPreview":"2024-08-03","textChars":10,"textLines":1,"bbox":[655.63,653.66,130.57,23.54]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":11,"name":"Text 44","text":"-4.3%","textPreview":"-4.3%","textChars":5,"textLines":1,"bbox":[1166.38,653.66,52.97,23.54]}
+{"kind":"image","id":"im/94fu18jq","slide":11,"name":"Image 0","geometry":"roundRect","bbox":[673.29,186.36,533.58,199.11]}
+{"kind":"image","id":"im/kjm1cfa9","slide":11,"name":"图片 2","bbox":[670.35,177.41,548.28,216.9]}
+{"kind":"notes","id":"nt/re1w7mp0","slide":11,"text":""}
+{"kind":"slide","id":"sl/4fu18jqh","slide":12,"title":"预测模型设计","textShapes":23}
+{"kind":"shape","id":"sh/s72x4nap","slide":12,"name":"Shape 0","bbox":[38.1,45.71,3.81,38.1]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":12,"name":"Text 2","text":"预测模型设计","textPreview":"预测模型设计","textChars":6,"textLines":1,"bbox":[59.05,45.72,320.37,34.29]}
+{"kind":"shape","id":"sh/3ylc7u54","slide":12,"name":"Shape 3","bbox":[39.05,119.05,588.57,518.1]}
+{"kind":"shape","id":"sh/sji5snel","slide":12,"name":"Shape 4","bbox":[59.05,140.95,45.71,45.71]}
+{"kind":"shape","id":"sh/h4byhgn2","slide":12,"name":"Shape 5","bbox":[72.38,154.29,19.05,19.05]}
+{"kind":"textbox","id":"sh/ap4r65wj","slide":12,"name":"Text 6","text":"方法A：线性回归","textPreview":"方法A：线性回归","textChars":8,"textLines":1,"bbox":[116.19,139.05,188.57,30.48]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":12,"name":"Text 7","text":"Linear Regression","textPreview":"Linear Regression","textChars":17,"textLines":1,"bbox":[116.19,169.52,183.81,19.05]}
+{"kind":"shape","id":"sh/z61032ls","slide":12,"name":"Shape 8","bbox":[59.05,203.81,548.57,45.71]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":12,"name":"Text 9","text":"简单稳妥的基线模型","textPreview":"简单稳妥的基线模型","textChars":9,"textLines":1,"bbox":[70.48,215.24,533.33,22.86]}
+{"kind":"shape","id":"sh/hcrmhk3q","slide":12,"name":"Shape 10","bbox":[60.95,264.76,546.67,125.71]}
+{"kind":"shape","id":"sh/orytsvu9","slide":12,"name":"Shape 11","bbox":[60.95,264.76,3.81,125.71]}
+{"kind":"shape","id":"sh/zupwb2hw","slide":12,"name":"Shape 12","bbox":[77.52,281.58,17.14,17.14]}
+{"kind":"textbox","id":"sh/a9w3m94f","slide":12,"name":"Text 13","text":"输入特征","textPreview":"输入特征","textChars":4,"textLines":1,"bbox":[100,272.38,516.19,26.67]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":12,"name":"Text 14","text":"• 时间特征（年月日编码）","textPreview":"• 时间特征（年月日编码）","textChars":13,"textLines":1,"bbox":[78.1,306.67,537.14,22.86]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":12,"name":"Text 15","text":"• 前几日收盘价（滞后特征）","textPreview":"• 前几日收盘价（滞后特征）","textChars":14,"textLines":1,"bbox":[78.1,333.33,537.14,22.86]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":12,"name":"Text 16","text":"• 成交量、成交额等辅助指标","textPreview":"• 成交量、成交额等辅助指标","textChars":14,"textLines":1,"bbox":[78.1,360,537.14,22.86]}
+{"kind":"shape","id":"sh/65wjudg7","slide":12,"name":"Shape 17","bbox":[60.95,401.9,546.67,72.38]}
+{"kind":"shape","id":"sh/ed8bat47","slide":12,"name":"Shape 18","bbox":[60.95,401.9,3.81,72.38]}
+{"kind":"shape","id":"sh/7u54zido","slide":12,"name":"Shape 19","bbox":[77.52,417.25,17.14,17.14]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":12,"name":"Text 20","text":"输出目标","textPreview":"输出目标","textChars":4,"textLines":1,"bbox":[100,409.52,516.19,26.67]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":12,"name":"Text 21","text":"预测次日收盘价（连续值回归问题）","textPreview":"预测次日收盘价（连续值回归问题）","textChars":16,"textLines":1,"bbox":[78.1,443.81,537.14,22.86]}
+{"kind":"shape","id":"sh/eloj2t83","slide":12,"name":"Shape 22","bbox":[60.95,485.71,546.67,72.38]}
+{"kind":"shape","id":"sh/36hcrmhk","slide":12,"name":"Shape 23","bbox":[60.95,485.71,3.81,72.38]}
+{"kind":"shape","id":"sh/wra5gbq1","slide":12,"name":"Shape 24","bbox":[76.85,499.57,21.43,17.14]}
+{"kind":"textbox","id":"sh/lc7u54zi","slide":12,"name":"Text 25","text":"实现工具","textPreview":"实现工具","textChars":4,"textLines":1,"bbox":[100,493.33,516.19,26.67]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":12,"name":"Text 26","text":"scikit-learn.LinearRegression","textPreview":"scikit-learn.LinearRegression","textChars":29,"textLines":1,"bbox":[78.1,527.62,537.14,22.86]}
+{"kind":"shape","id":"sh/7adsji5s","slide":12,"name":"Shape 27","bbox":[59.05,574.29,548.57,42.86]}
+{"kind":"shape","id":"sh/tgfmlkjm","slide":12,"name":"Shape 28","bbox":[59.05,574.29,548.57,1.9]}
+{"kind":"textbox","id":"sh/4vmtwra5","slide":12,"name":"Text 29","text":"与线性回归使用同一组输入特征，便于横向比较。","textPreview":"与线性回归使用同一组输入特征，便于横向比较。","textChars":22,"textLines":1,"bbox":[70.48,586.67,532.38,19.05]}
+{"kind":"shape","id":"sh/bat47y1k","slide":12,"name":"Shape 30","bbox":[652.38,119.05,588.57,518.1]}
+{"kind":"shape","id":"sh/mp0bi9s3","slide":12,"name":"Shape 31","bbox":[672.38,140.95,45.71,45.71]}
+{"kind":"shape","id":"sh/tsvu9kni","slide":12,"name":"Shape 32","bbox":[685.71,154.29,19.05,19.05]}
+{"kind":"textbox","id":"sh/47y1kre1","slide":12,"name":"Text 33","text":"方法B：ARIMA","textPreview":"方法B：ARIMA","textChars":9,"textLines":1,"bbox":[729.52,139.05,180,30.48]}
+{"kind":"textbox","id":"sh/bm58z25k","slide":12,"name":"Text 34","text":"可学习非线性关系，但对时间依赖的表达有限。","textPreview":"可学习非线性关系，但对时间依赖的表达有限。","textChars":21,"textLines":1,"bbox":[729.52,169.52,175.24,19.05]}
+{"kind":"shape","id":"sh/m1cfa9w3","slide":12,"name":"Shape 35","bbox":[672.38,203.81,548.57,45.71]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":12,"name":"Text 36","text":"金融时间序列经典方法","textPreview":"金融时间序列经典方法","textChars":10,"textLines":1,"bbox":[683.81,215.24,533.33,22.86]}
+{"kind":"shape","id":"sh/4byhgn29","slide":12,"name":"Shape 37","bbox":[674.29,264.76,546.67,99.05]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":12,"name":"Shape 38","bbox":[674.29,264.76,3.81,99.05]}
+{"kind":"shape","id":"sh/18jqh0fe","slide":12,"name":"Shape 39","bbox":[690.85,280.1,17.14,17.14]}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":12,"name":"Text 40","text":"模型原理","textPreview":"模型原理","textChars":4,"textLines":1,"bbox":[713.33,272.38,516.19,26.67]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":12,"name":"Text 41","text":"ARIMA(AutoRegressive Integrated Moving Average)结合 自回归(AR) 、 差分(I) 与 移动平均(MA) 三种成分，适用于金融时间序列预测。","textPreview":"ARIMA(AutoRegressive Integrated Moving Average)结合 自回归(AR) 、 差分(I) 与 移动平均(MA) 三种成分，适用于金融时间序列预测。","textChars":94,"textLines":1,"bbox":[691.43,306.67,537.14,49.52]}
+{"kind":"shape","id":"sh/8bat47y1","slide":12,"name":"Shape 42","bbox":[674.29,381.16,546.67,72.38]}
+{"kind":"shape","id":"sh/1w7mp0bi","slide":12,"name":"Shape 43","bbox":[674.29,381.16,3.81,72.38]}
+{"kind":"shape","id":"sh/q5o7qpg3","slide":12,"name":"Shape 44","bbox":[692.33,396.5,17.14,17.14]}
+{"kind":"textbox","id":"sh/jqh0fepk","slide":12,"name":"Text 45","text":"参数选择","textPreview":"参数选择","textChars":4,"textLines":1,"bbox":[713.33,388.78,516.19,26.67]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":12,"name":"Text 46","text":"通过AIC/BIC准则自动选择最优(p,d,q)参数组合","textPreview":"通过AIC/BIC准则自动选择最优(p,d,q)参数组合","textChars":28,"textLines":1,"bbox":[691.43,423.06,537.14,22.86]}
+{"kind":"shape","id":"sh/1kre1w7m","slide":12,"name":"Shape 47","bbox":[674.29,472.37,546.67,72.38]}
+{"kind":"shape","id":"sh/re1w7mp0","slide":12,"name":"Shape 48","bbox":[674.29,472.37,3.81,72.38]}
+{"kind":"shape","id":"sh/2t83itgf","slide":12,"name":"Shape 49","bbox":[690.19,486.23,21.43,17.14]}
+{"kind":"textbox","id":"sh/9knih4by","slide":12,"name":"Text 50","text":"实现工具","textPreview":"实现工具","textChars":4,"textLines":1,"bbox":[713.33,479.98,516.19,26.67]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":12,"name":"Text 51","text":"statsmodels.ARIMA","textPreview":"statsmodels.ARIMA","textChars":17,"textLines":1,"bbox":[691.43,514.27,537.14,22.86]}
+{"kind":"shape","id":"sh/rqd4vmtw","slide":12,"name":"Shape 52","bbox":[672.38,574.29,548.57,42.86]}
+{"kind":"shape","id":"sh/25kb6xkf","slide":12,"name":"Shape 53","bbox":[672.38,574.29,548.57,1.9]}
+{"kind":"shape","id":"sh/9w3m94fu","slide":12,"name":"Text 54","bbox":[683.81,586.67,532.38,19.05]}
+{"kind":"shape","id":"sh/kb6xkf6d","slide":12,"name":"Shape 55","bbox":[38.1,658.1,1203.81,1.9]}
+{"kind":"textbox","id":"sh/r2p8nqxs","slide":12,"name":"Text 56","text":"双模型策略：考虑到课程项目的时间限制，首先实现简单的线性回归作为基线模型；同时尝试ARIMA时间序列模型，这是金融数据分析的经典方法。通过对比两种模型的预测效果，评估不同方法在金融时间序列预测中的适用性。","textPreview":"双模型策略：考虑到课程项目的时间限制，首先实现简单的线性回归作为基线模型；同时尝试ARIMA时间序列模型，这是金融数据分析的经典方法。通过对比两种模型的预测效果，评估不同方法在金融时间序列预测中的适用性。","textChars":102,"textLines":1,"bbox":[34.28,667.64,1211.43,45.71]}
+{"kind":"notes","id":"nt/4fu18jqh","slide":12,"text":""}
+{"kind":"slide","id":"sl/lwval87e","slide":13,"title":"模型流程与评估","textShapes":31}
+{"kind":"shape","id":"sh/l0rqd4vm","slide":13,"name":"Shape 0","bbox":[40,48,4,40]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":13,"name":"Text 2","text":"模型流程与评估","textPreview":"模型流程与评估","textChars":7,"textLines":1,"bbox":[63.5,48.01,402.87,36]}
+{"kind":"shape","id":"sh/eloj2t83","slide":13,"name":"Shape 3","bbox":[137.75,124,64,64]}
+{"kind":"textbox","id":"sh/lc7u54zi","slide":13,"name":"Text 4","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[131.75,124,76,64]}
+{"kind":"textbox","id":"sh/wra5gbq1","slide":13,"name":"Text 5","text":"数据划分","textPreview":"数据划分","textChars":4,"textLines":1,"bbox":[35.5,200,269,28]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":13,"name":"Text 6","text":"训练集80%","textPreview":"训练集80%","textChars":6,"textLines":1,"bbox":[36,236,268,24]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":13,"name":"Text 7","text":"测试集20%","textPreview":"测试集20%","textChars":6,"textLines":1,"bbox":[36,260,268,24]}
+{"kind":"shape","id":"sh/8jqh0fep","slide":13,"name":"Shape 8","bbox":[40,292,260,36]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":13,"name":"Text 9","text":"时间序列分割","textPreview":"时间序列分割","textChars":6,"textLines":1,"bbox":[36.5,292,267,36]}
+{"kind":"shape","id":"sh/qd4vmtwr","slide":13,"name":"Shape 10","bbox":[314.5,214,24,24]}
+{"kind":"shape","id":"sh/fyxobm58","slide":13,"name":"Shape 11","bbox":[451.25,124,64,64]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":13,"name":"Text 12","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[445.25,124,76,64]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":13,"name":"Text 13","text":"模型训练","textPreview":"模型训练","textChars":4,"textLines":1,"bbox":[349,200,269,28]}
+{"kind":"textbox","id":"sh/qpg3ex0n","slide":13,"name":"Text 14","text":"拟合历史价格","textPreview":"拟合历史价格","textChars":6,"textLines":1,"bbox":[349.5,236,268,24]}
+{"kind":"textbox","id":"sh/fa9w3m94","slide":13,"name":"Text 15","text":"学习数据规律","textPreview":"学习数据规律","textChars":6,"textLines":1,"bbox":[349.5,260,268,24]}
+{"kind":"shape","id":"sh/8z25kb6x","slide":13,"name":"Shape 16","bbox":[353.5,292,260,36]}
+{"kind":"textbox","id":"sh/1gvy90je","slide":13,"name":"Text 17","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[350,292,267,36]}
+{"kind":"shape","id":"sh/loj2t83i","slide":13,"name":"Shape 18","bbox":[628,214,24,24]}
+{"kind":"shape","id":"sh/w3m94fu1","slide":13,"name":"Shape 19","bbox":[764.75,124,64,64]}
+{"kind":"textbox","id":"sh/3itgfmlk","slide":13,"name":"Text 20","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[758.75,124,76,64]}
+{"kind":"textbox","id":"sh/ex0nuxc3","slide":13,"name":"Text 21","text":"模型预测","textPreview":"模型预测","textChars":4,"textLines":1,"bbox":[662.5,200,269,28]}
+{"kind":"textbox","id":"sh/lwval87e","slide":13,"name":"Text 22","text":"生成预测曲线","textPreview":"生成预测曲线","textChars":6,"textLines":1,"bbox":[663,236,268,24]}
+{"kind":"textbox","id":"sh/wb2hwfyx","slide":13,"name":"Text 23","text":"未来趋势推断","textPreview":"未来趋势推断","textChars":6,"textLines":1,"bbox":[663,260,268,24]}
+{"kind":"shape","id":"sh/3q5o7qpg","slide":13,"name":"Shape 24","bbox":[667,292,260,36]}
+{"kind":"textbox","id":"sh/e9cvixcz","slide":13,"name":"Text 25","text":"滚动预测","textPreview":"滚动预测","textChars":4,"textLines":1,"bbox":[663.5,292,267,36]}
+{"kind":"shape","id":"sh/l87ed8ba","slide":13,"name":"Shape 26","bbox":[941.5,214,24,24]}
+{"kind":"shape","id":"sh/sneloj2t","slide":13,"name":"Shape 27","bbox":[1078.25,124,64,64]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":13,"name":"Text 28","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[1072.25,124,76,64]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":13,"name":"Text 29","text":"结果评估","textPreview":"结果评估","textChars":4,"textLines":1,"bbox":[976,200,269,28]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":13,"name":"Text 30","text":"MAE/RMSE","textPreview":"MAE/RMSE","textChars":8,"textLines":1,"bbox":[976.5,236,268,24]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":13,"name":"Text 31","text":"误差分析","textPreview":"误差分析","textChars":4,"textLines":1,"bbox":[976.5,260,268,24]}
+{"kind":"shape","id":"sh/6tovahoz","slide":13,"name":"Shape 32","bbox":[980.5,292,260,36]}
+{"kind":"textbox","id":"sh/vahoza1g","slide":13,"name":"Text 33","text":"性能对比","textPreview":"性能对比","textChars":4,"textLines":1,"bbox":[977,292,267,36]}
+{"kind":"shape","id":"sh/ovahoza1","slide":13,"name":"Shape 34","bbox":[41,349,588,349.99]}
+{"kind":"shape","id":"sh/dg7adsji","slide":13,"name":"Shape 35","bbox":[63.5,372,27,24]}
+{"kind":"shape","id":"sh/61032lsz","slide":13,"name":"Text 36","bbox":[104,370,90,28]}
+{"kind":"shape","id":"sh/vmtwra5g","slide":13,"name":"Shape 37","bbox":[64,414,544,126]}
+{"kind":"shape","id":"sh/zed8v6ps","slide":13,"name":"Shape 38","bbox":[64,414,4,126]}
+{"kind":"textbox","id":"sh/6xkf6dcb","slide":13,"name":"Text 39","text":"MAE (平均绝对误差)","textPreview":"MAE (平均绝对误差)","textChars":12,"textLines":1,"bbox":[82,422,535,28]}
+{"kind":"textbox","id":"sh/hk3q5o7q","slide":13,"name":"Text 40","text":"衡量预测值与真实值的平均绝对偏差，对异常值不敏感。","textPreview":"衡量预测值与真实值的平均绝对偏差，对异常值不敏感。","textChars":25,"textLines":1,"bbox":[82,454,534,26]}
+{"kind":"shape","id":"sh/oza1gvy9","slide":13,"name":"Shape 41","bbox":[82,488,526,44]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":13,"name":"Text 42","text":"MAE = (1/n) × Σ|yi - ŷi|","textPreview":"MAE = (1/n) × Σ|yi - ŷi|","textChars":24,"textLines":1,"bbox":[85.5,496,519,28]}
+{"kind":"shape","id":"sh/65wjudg7","slide":13,"name":"Shape 43","bbox":[64,552,544,126]}
+{"kind":"shape","id":"sh/hwfyxobm","slide":13,"name":"Shape 44","bbox":[64,552,4,126]}
+{"kind":"textbox","id":"sh/obm58z25","slide":13,"name":"Text 45","text":"RMSE (均方根误差)","textPreview":"RMSE (均方根误差)","textChars":12,"textLines":1,"bbox":[82,560,535,28]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":13,"name":"Text 46","text":"衡量预测值与真实值的平均平方偏差，对大误差惩罚更重。","textPreview":"衡量预测值与真实值的平均平方偏差，对大误差惩罚更重。","textChars":26,"textLines":1,"bbox":[82,592,534,26]}
+{"kind":"shape","id":"sh/a9w3m94f","slide":13,"name":"Shape 47","bbox":[82,626,526,44]}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":13,"name":"Text 48","text":"RMSE = √[(1/n) × Σ(yi - ŷi)²]","textPreview":"RMSE = √[(1/n) × Σ(yi - ŷi)²]","textChars":29,"textLines":1,"bbox":[85.5,634,519,28]}
+{"kind":"shape","id":"sh/tcj6tova","slide":13,"name":"Shape 49","bbox":[651,349,588,211]}
+{"kind":"shape","id":"sh/il0rqd4v","slide":13,"name":"Shape 50","bbox":[671.75,370,17.5,20]}
+{"kind":"textbox","id":"sh/b6xkf6dc","slide":13,"name":"Text 51","text":"Table 1: 模型性能对比","textPreview":"Table 1: 模型性能对比","textChars":15,"textLines":1,"bbox":[705,366,192,28]}
+{"kind":"textbox","id":"sh/t47y1kre","slide":13,"name":"Text 52","text":"注：数值越小表示预测精度越高","textPreview":"注：数值越小表示预测精度越高","textChars":14,"textLines":1,"bbox":[668,524.64,561,20]}
+{"kind":"shape","id":"sh/idonyd0z","slide":13,"name":"Shape 53","bbox":[651,572.24,588,126]}
+{"kind":"shape","id":"sh/byhgn29g","slide":13,"name":"Shape 54","bbox":[673,593.24,15,20]}
+{"kind":"textbox","id":"sh/0fepkzup","slide":13,"name":"Text 55","text":"4.1132","textPreview":"4.1132","textChars":6,"textLines":1,"bbox":[705,589.24,81,28]}
+{"kind":"textbox","id":"sh/p0bi9s36","slide":13,"name":"Text 56","text":"-2.7307","textPreview":"-2.7307","textChars":7,"textLines":1,"bbox":[668,629.24,562,52]}
+{"kind":"table","id":"tb/q5o7qpg3","slide":13,"name":"Table 0","rows":3,"cols":3,"preview":"模型 | MAE | RMSE","bbox":[668,406,554,121]}
+{"kind":"notes","id":"nt/lwval87e","slide":13,"text":""}
+{"kind":"slide","id":"sl/25kb6xkf","slide":14,"title":"研究成果展示","textShapes":14}
+{"kind":"shape","id":"sh/kre1w7mp","slide":14,"name":"Shape 0","bbox":[40,48,4,40]}
+{"kind":"textbox","id":"sh/2x4nap4r","slide":14,"name":"Text 2","text":"研究成果展示","textPreview":"研究成果展示","textChars":6,"textLines":1,"bbox":[58,48.01,336.64,36]}
+{"kind":"shape","id":"sh/vixczed8","slide":14,"name":"Shape 3","bbox":[41,121,588,366]}
+{"kind":"textbox","id":"sh/k3q5o7qp","slide":14,"name":"Text 4","text":"Figure 5: 实际价格 vs 预测价格","textPreview":"Figure 5: 实际价格 vs 预测价格","textChars":22,"textLines":1,"bbox":[58,138,367.12,28]}
+{"kind":"shape","id":"sh/donyd0z6","slide":14,"name":"Shape 5","bbox":[515.98,146,12,12]}
+{"kind":"textbox","id":"sh/29gr2p8n","slide":14,"name":"Text 6","text":"线性回归与随机森林在当前下一日预测设定中更贴近真实价格；曲线用于观察不同模型的偏差形态。","textPreview":"线性回归与随机森林在当前下一日预测设定中更贴近真实价格；曲线用于观察不同模型的偏差形态。","textChars":44,"textLines":1,"bbox":[531.98,142,35,20]}
+{"kind":"shape","id":"sh/vu9knih4","slide":14,"name":"Shape 7","bbox":[567.99,146,12,12]}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":14,"name":"Text 8","text":"预测","textPreview":"预测","textChars":2,"textLines":1,"bbox":[583.99,142,35,20]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":14,"name":"Text 9","text":"浦发银行测试集预测效果，模型能大致捕捉长期趋势，但短期波动预测存在局限。","textPreview":"浦发银行测试集预测效果，模型能大致捕捉长期趋势，但短期波动预测存在局限。","textChars":36,"textLines":1,"bbox":[58,447.25,561,23]}
+{"kind":"shape","id":"sh/sji5snel","slide":14,"name":"Shape 10","bbox":[651,121,588,366]}
+{"kind":"textbox","id":"sh/3m94fu18","slide":14,"name":"Text 11","text":"Figure 6: 误差分析（残差分布）","textPreview":"Figure 6: 误差分析（残差分布）","textChars":20,"textLines":1,"bbox":[668,138,347.26,28]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":14,"name":"Text 12","text":"残差分布近似正态，均值为0，说明模型无系统性偏差，但极端误差仍存在。","textPreview":"残差分布近似正态，均值为0，说明模型无系统性偏差，但极端误差仍存在。","textChars":34,"textLines":1,"bbox":[668,447.25,561,23]}
+{"kind":"shape","id":"sh/s72x4nap","slide":14,"name":"Shape 13","bbox":[41,505,1198,174]}
+{"kind":"shape","id":"sh/zidonyd0","slide":14,"name":"Shape 14","bbox":[61,524,24,24]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":14,"name":"Text 15","text":"关键结论","textPreview":"关键结论","textChars":4,"textLines":1,"bbox":[100,522,90,28]}
+{"kind":"shape","id":"sh/ylc7u54z","slide":14,"name":"Shape 16","bbox":[60,562,375,100]}
+{"kind":"shape","id":"sh/r65wjudg","slide":14,"name":"Shape 17","bbox":[60,562,4,100]}
+{"kind":"shape","id":"sh/gr2p8nqx","slide":14,"name":"Shape 18","bbox":[78,574,20,20]}
+{"kind":"textbox","id":"sh/9cvixcze","slide":14,"name":"Text 19","text":"趋势捕捉能力","textPreview":"趋势捕捉能力","textChars":6,"textLines":1,"bbox":[110,570,334,28]}
+{"kind":"textbox","id":"sh/yxobm58z","slide":14,"name":"Text 20","text":"模型能够大致捕捉股价的长期趋势，识别上涨与下跌阶段。","textPreview":"模型能够大致捕捉股价的长期趋势，识别上涨与下跌阶段。","textChars":26,"textLines":1,"bbox":[110,602,333,52]}
+{"kind":"shape","id":"sh/nih4byhg","slide":14,"name":"Shape 21","bbox":[453.33,562,375,100]}
+{"kind":"shape","id":"sh/g3ex0nux","slide":14,"name":"Shape 22","bbox":[453.33,562,4,100]}
+{"kind":"shape","id":"sh/5o7qpg3e","slide":14,"name":"Shape 23","bbox":[471.33,574,20,20]}
+{"kind":"textbox","id":"sh/y1kre1w7","slide":14,"name":"Text 24","text":"适用边界","textPreview":"适用边界","textChars":4,"textLines":1,"bbox":[503.33,570,334,28]}
+{"kind":"textbox","id":"sh/rmhk3q5o","slide":14,"name":"Text 25","text":"系统用于课程学习与历史研究，不构成个股买卖建议。","textPreview":"系统用于课程学习与历史研究，不构成个股买卖建议。","textChars":24,"textLines":1,"bbox":[503.33,602,333,52]}
+{"kind":"shape","id":"sh/dsji5sne","slide":14,"name":"Shape 26","bbox":[846.66,562,375,100]}
+{"kind":"shape","id":"sh/o7qpg3ex","slide":14,"name":"Shape 27","bbox":[846.66,562,4,100]}
+{"kind":"shape","id":"sh/vmtwra5g","slide":14,"name":"Shape 28","bbox":[864.66,574,20,20]}
+{"kind":"textbox","id":"sh/61032lsz","slide":14,"name":"Text 29","text":"模型适用性","textPreview":"模型适用性","textChars":5,"textLines":1,"bbox":[896.66,570,334,28]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":14,"name":"Text 30","text":"ARIMA模型优于线性回归，更适合金融时间序列预测任务。","textPreview":"ARIMA模型优于线性回归，更适合金融时间序列预测任务。","textChars":28,"textLines":1,"bbox":[896.66,602,333,52]}
+{"kind":"image","id":"im/fu18jqh0","slide":14,"name":"Image 0","geometry":"roundRect","bbox":[58,178,554,261]}
+{"kind":"image","id":"im/4fu18jqh","slide":14,"name":"图片 2","bbox":[58.01,172.24,554,266.76]}
+{"kind":"image","id":"im/x0nuxc3y","slide":14,"name":"图片 34","bbox":[675.61,176.92,546.05,257.42]}
+{"kind":"notes","id":"nt/25kb6xkf","slide":14,"text":""}
+{"kind":"slide","id":"sl/7y1kre1w","slide":15,"title":"创新点与问题","textShapes":13}
+{"kind":"shape","id":"sh/yd0z6103","slide":15,"name":"Shape 0","bbox":[40,48,4,40]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":15,"name":"Text 2","text":"创新点与问题","textPreview":"创新点与问题","textChars":6,"textLines":1,"bbox":[62,48.01,332,36]}
+{"kind":"shape","id":"sh/9s36hcrm","slide":15,"name":"Shape 3","bbox":[41,125,586,500]}
+{"kind":"shape","id":"sh/y1kre1w7","slide":15,"name":"Shape 4","bbox":[62,146,48,48]}
+{"kind":"shape","id":"sh/rmhk3q5o","slide":15,"name":"Shape 5","bbox":[74.75,160,22.5,20]}
+{"kind":"textbox","id":"sh/g3ex0nux","slide":15,"name":"Text 6","text":"创新点","textPreview":"创新点","textChars":3,"textLines":1,"bbox":[122,154,84,32]}
+{"kind":"shape","id":"sh/5o7qpg3e","slide":15,"name":"Shape 7","bbox":[64,210,542,138]}
+{"kind":"shape","id":"sh/5gbq1ory","slide":15,"name":"Shape 8","bbox":[64,210,4,138]}
+{"kind":"shape","id":"sh/cvixczed","slide":15,"name":"Shape 9","bbox":[82,222,40,40]}
+{"kind":"textbox","id":"sh/nap4r65w","slide":15,"name":"Text 10","text":"市场概览","textPreview":"市场概览","textChars":4,"textLines":1,"bbox":[78,222,48,40]}
+{"kind":"textbox","id":"sh/upwb2hwf","slide":15,"name":"Text 11","text":"将5,477份CSV、股票数量、日期范围、数据更新日期直接展示给用户。","textPreview":"将5,477份CSV、股票数量、日期范围、数据更新日期直接展示给用户。","textChars":35,"textLines":1,"bbox":[134,218,481,28]}
+{"kind":"textbox","id":"sh/54zidony","slide":15,"name":"Text 12","text":"市场洞察","textPreview":"市场洞察","textChars":4,"textLines":1,"bbox":[134,258,480,78]}
+{"kind":"shape","id":"sh/cj6tovah","slide":15,"name":"Shape 13","bbox":[64,364,542,112]}
+{"kind":"shape","id":"sh/nyd0z610","slide":15,"name":"Shape 14","bbox":[64,364,4,112]}
+{"kind":"shape","id":"sh/udg7adsj","slide":15,"name":"Shape 15","bbox":[82,376,40,40]}
+{"kind":"textbox","id":"sh/1032lszq","slide":15,"name":"Text 16","text":"用“涨没涨、稳不稳、活跃度如何”的通俗语言解释年度收益率和波动率。","textPreview":"用“涨没涨、稳不稳、活跃度如何”的通俗语言解释年度收益率和波动率。","textChars":33,"textLines":1,"bbox":[78,376,48,40]}
+{"kind":"textbox","id":"sh/cfa9w3m9","slide":15,"name":"Text 17","text":"风险监测","textPreview":"风险监测","textChars":4,"textLines":1,"bbox":[134,376,481,28]}
+{"kind":"textbox","id":"sh/obm58z25","slide":15,"name":"Text 18","text":"构建了从 数据采集→清洗→分析→可视化→预测 的端到端解决方案，形成完整的数据科学研究框架。","textPreview":"构建了从 数据采集→清洗→分析→可视化→预测 的端到端解决方案，形成完整的数据科学研究框架。","textChars":46,"textLines":1,"bbox":[134,412,480,52]}
+{"kind":"shape","id":"sh/hwfyxobm","slide":15,"name":"Shape 19","bbox":[64,492,542,112]}
+{"kind":"shape","id":"sh/65wjudg7","slide":15,"name":"Shape 20","bbox":[64,492,4,112]}
+{"kind":"shape","id":"sh/zqtcj6to","slide":15,"name":"Shape 21","bbox":[82,504,40,40]}
+{"kind":"textbox","id":"sh/oza1gvy9","slide":15,"name":"Text 22","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[78,504,48,40]}
+{"kind":"textbox","id":"sh/hk3q5o7q","slide":15,"name":"Text 23","text":"多维度对比（跨股票横向分析）","textPreview":"多维度对比（跨股票横向分析）","textChars":14,"textLines":1,"bbox":[134,504,481,28]}
+{"kind":"textbox","id":"sh/6xkf6dcb","slide":15,"name":"Text 24","text":"不仅分析单只股票，还进行多股票横向对比，通过归一化处理实现不同股票在同一时期的收益表现公平对比。","textPreview":"不仅分析单只股票，还进行多股票横向对比，通过归一化处理实现不同股票在同一时期的收益表现公平对比。","textChars":48,"textLines":1,"bbox":[134,540,480,52]}
+{"kind":"shape","id":"sh/zed8v6ps","slide":15,"name":"Shape 25","bbox":[653,125,586,500]}
+{"kind":"shape","id":"sh/orytsvu9","slide":15,"name":"Shape 26","bbox":[674,146,48,48]}
+{"kind":"shape","id":"sh/hcrmhk3q","slide":15,"name":"Shape 27","bbox":[688,160,20,20]}
+{"kind":"textbox","id":"sh/72x4nap4","slide":15,"name":"Text 28","text":"Spark结果文件经整理后供前端读取，实现“离线计算—结果文件—可视化页面”的闭环。","textPreview":"Spark结果文件经整理后供前端读取，实现“离线计算—结果文件—可视化页面”的闭环。","textChars":42,"textLines":1,"bbox":[734,154,108,32]}
+{"kind":"shape","id":"sh/ih4byhgn","slide":15,"name":"Shape 29","bbox":[676,210,542,112]}
+{"kind":"shape","id":"sh/p8nqxs72","slide":15,"name":"Shape 30","bbox":[676,210,4,112]}
+{"kind":"shape","id":"sh/0nuxc3yl","slide":15,"name":"Shape 31","bbox":[694,226,20,20]}
+{"kind":"shape","id":"sh/7ed8bat4","slide":15,"name":"Text 32","bbox":[726,210,501,28]}
+{"kind":"shape","id":"sh/itgfmlkj","slide":15,"name":"Text 33","bbox":[726,258,500,52]}
+{"kind":"shape","id":"sh/pkzupwb2","slide":15,"name":"Shape 34","bbox":[676,338,542,112]}
+{"kind":"shape","id":"sh/0z61032l","slide":15,"name":"Shape 35","bbox":[676,338,4,112]}
+{"kind":"shape","id":"sh/7qpg3ex0","slide":15,"name":"Shape 36","bbox":[695.25,354,17.5,20]}
+{"kind":"shape","id":"sh/i5sneloj","slide":15,"name":"Text 37","bbox":[726,350,501,28]}
+{"kind":"textbox","id":"sh/ahoza1gv","slide":15,"name":"Text 38","text":"网络爬虫获取的数据存在格式不一致、缺失值、异常值等问题，清洗过程需要大量人工干预与规则设计。","textPreview":"网络爬虫获取的数据存在格式不一致、缺失值、异常值等问题，清洗过程需要大量人工干预与规则设计。","textChars":46,"textLines":1,"bbox":[726,386,500,52]}
+{"kind":"shape","id":"sh/32lszqtc","slide":15,"name":"Shape 39","bbox":[676,466,542,112]}
+{"kind":"shape","id":"sh/sneloj2t","slide":15,"name":"Shape 40","bbox":[676,466,4,112]}
+{"kind":"shape","id":"sh/l87ed8ba","slide":15,"name":"Shape 41","bbox":[694,482,20,20]}
+{"kind":"shape","id":"sh/at47y1kr","slide":15,"name":"Text 42","bbox":[726,478,501,28]}
+{"kind":"shape","id":"sh/3ex0nuxc","slide":15,"name":"Text 43","bbox":[726,514,500,52]}
+{"kind":"notes","id":"nt/7y1kre1w","slide":15,"text":""}
+{"kind":"slide","id":"sl/8z25kb6x","slide":16,"title":"总结","textShapes":17}
+{"kind":"shape","id":"sh/pg3ex0nu","slide":16,"name":"Shape 0","bbox":[40,48,4,40]}
+{"kind":"textbox","id":"sh/7mp0bi9s","slide":16,"name":"Text 2","text":"总结","textPreview":"总结","textChars":2,"textLines":1,"bbox":[57,48.01,149.84,36]}
+{"kind":"shape","id":"sh/e1w7mp0b","slide":16,"name":"Shape 3","bbox":[40,128,1200,151]}
+{"kind":"shape","id":"sh/psfil0rq","slide":16,"name":"Shape 4","bbox":[70.75,152,31.5,36]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":16,"name":"Text 5","text":"核心贡献","textPreview":"核心贡献","textChars":4,"textLines":1,"bbox":[129,152,1099,32]}
+{"kind":"textbox","id":"sh/7u54zido","slide":16,"name":"Text 6","text":"本项目完成了从数据获取到分析再到预测的完整数据科学流程，实现了基于真实A股数据的可视化洞察与趋势预测建模，验证了数据驱动方法在金融市场分析中的应用价值。","textPreview":"本项目完成了从数据获取到分析再到预测的完整数据科学流程，实现了基于真实A股数据的可视化洞察与趋势预测建模，验证了数据驱动方法在金融市场分析中的应用价值。","textChars":76,"textLines":1,"bbox":[129,196,1096,59]}
+{"kind":"shape","id":"sh/ed8bat47","slide":16,"name":"Shape 7","bbox":[41,303.5,385,270]}
+{"kind":"shape","id":"sh/onyd0z61","slide":16,"name":"Shape 8","bbox":[62,324.5,48,48]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":16,"name":"Text 9","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[57,324.5,58,48]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":16,"name":"Text 10","text":"完整流程","textPreview":"完整流程","textChars":4,"textLines":1,"bbox":[122,334.5,136.14,38]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":16,"name":"Text 11","text":"构建了从数据采集→清洗→分析→可视化→预测的端到端数据科学流程，形成可复用的技术框架与最佳实践。","textPreview":"构建了从数据采集→清洗→分析→可视化→预测的端到端数据科学流程，形成可复用的技术框架与最佳实践。","textChars":48,"textLines":1,"bbox":[62,388.5,351,128]}
+{"kind":"shape","id":"sh/ovahoza1","slide":16,"name":"Shape 12","bbox":[64,535,14,14]}
+{"kind":"textbox","id":"sh/dg7adsji","slide":16,"name":"Text 13","text":"技术链路闭环","textPreview":"技术链路闭环","textChars":6,"textLines":1,"bbox":[87.5,532,91,20]}
+{"kind":"shape","id":"sh/6tovahoz","slide":16,"name":"Shape 14","bbox":[447.66,303.5,385,270]}
+{"kind":"shape","id":"sh/vahoza1g","slide":16,"name":"Shape 15","bbox":[468.66,324.5,48,48]}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":16,"name":"Text 16","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[463.66,324.5,58,48]}
+{"kind":"textbox","id":"sh/dsji5sne","slide":16,"name":"Text 17","text":"数据洞察","textPreview":"数据洞察","textChars":4,"textLines":1,"bbox":[528.66,334.5,126.57,28]}
+{"kind":"textbox","id":"sh/hk3q5o7q","slide":16,"name":"Text 18","text":"通过多维度可视化分析（趋势、成交量、波动性），深入挖掘A股市场的运行规律与特征，为投资决策提供数据支持。","textPreview":"通过多维度可视化分析（趋势、成交量、波动性），深入挖掘A股市场的运行规律与特征，为投资决策提供数据支持。","textChars":52,"textLines":1,"bbox":[468.66,388.5,351,128]}
+{"kind":"shape","id":"sh/oza1gvy9","slide":16,"name":"Shape 19","bbox":[470.66,535,14,14]}
+{"kind":"textbox","id":"sh/zed8v6ps","slide":16,"name":"Text 20","text":"可视化呈现","textPreview":"可视化呈现","textChars":5,"textLines":1,"bbox":[494.16,532,77,20]}
+{"kind":"shape","id":"sh/6xkf6dcb","slide":16,"name":"Shape 21","bbox":[854.33,303.5,385,270]}
+{"kind":"shape","id":"sh/hwfyxobm","slide":16,"name":"Shape 22","bbox":[875.33,324.5,48,48]}
+{"kind":"textbox","id":"sh/obm58z25","slide":16,"name":"Text 23","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[870.33,324.5,58,48]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":16,"name":"Text 24","text":"预测建模","textPreview":"预测建模","textChars":4,"textLines":1,"bbox":[935.33,334.5,157.04,33.22]}
+{"kind":"textbox","id":"sh/65wjudg7","slide":16,"name":"Text 25","text":"构建了线性回归与ARIMA双模型，验证了时间序列模型在金融预测中的适用性，为后续研究提供方法论参考。","textPreview":"构建了线性回归与ARIMA双模型，验证了时间序列模型在金融预测中的适用性，为后续研究提供方法论参考。","textChars":50,"textLines":1,"bbox":[875.33,381.65,351,128]}
+{"kind":"shape","id":"sh/h0fepkzu","slide":16,"name":"Shape 26","bbox":[877.33,535,14,14]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":16,"name":"Text 27","text":"模型验证","textPreview":"模型验证","textChars":4,"textLines":1,"bbox":[900.83,532,63,20]}
+{"kind":"shape","id":"sh/ixczed8v","slide":16,"name":"Shape 28","bbox":[40,599,1200,2]}
+{"kind":"shape","id":"sh/bi9s36hc","slide":16,"name":"Shape 29","bbox":[42.13,635,33.75,30]}
+{"kind":"textbox","id":"sh/032lszqt","slide":16,"name":"Text 30","text":"学术价值与实践意义","textPreview":"学术价值与实践意义","textChars":9,"textLines":1,"bbox":[93.5,622,873,28]}
+{"kind":"textbox","id":"sh/tovahoza","slide":16,"name":"Text 31","text":"本项目不仅完成了学术研究任务，更培养了数据科学实践能力，为未来从事量化金融、数据分析相关工作奠定了坚实基础。","textPreview":"本项目不仅完成了学术研究任务，更培养了数据科学实践能力，为未来从事量化金融、数据分析相关工作奠定了坚实基础。","textChars":54,"textLines":1,"bbox":[93.5,654,1016.84,43.15]}
+{"kind":"shape","id":"sh/i9s36hcr","slide":16,"name":"Text 32","bbox":[1138.75,620,101,20]}
+{"kind":"shape","id":"sh/bulwval8","slide":16,"name":"Text 33","bbox":[1127.75,640,112,40]}
+{"kind":"notes","id":"nt/8z25kb6x","slide":16,"text":""}
+{"kind":"slide","id":"sl/54zidony","slide":17,"title":"请老师批评指正！","textShapes":3}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":17,"name":"矩形 1","text":"请老师批评指正！","textPreview":"请老师批评指正！","textChars":8,"textLines":1,"bbox":[415.88,308.72,531.73,87.13]}
+{"kind":"textbox","id":"sh/fepkzupw","slide":17,"name":"矩形 7","text":"小组成员：崔冰冰、唐琳","textPreview":"小组成员：崔冰冰、唐琳","textChars":12,"textLines":1,"bbox":[323.35,497.51,327.07,41.87]}
+{"kind":"textbox","id":"sh/oj2t83it","slide":17,"name":"矩形 9","text":"指导老师：孙娜","textPreview":"指导老师：孙娜","textChars":8,"textLines":1,"bbox":[789.51,497.51,228.13,41.87]}
+{"kind":"notes","id":"nt/54zidony","slide":17,"text":""}

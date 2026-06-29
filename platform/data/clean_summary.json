@@ -1,0 +1,14 @@
+{
+  "raw_file_count": 5477,
+  "raw_total_records": 17690167,
+  "standardized_records": 17690167,
+  "cleaned_records": 17688675,
+  "model_safe_records": 10542559,
+  "invalid_record_count": 1492,
+  "extreme_return_count": 5216,
+  "start_date": "1990-12-19",
+  "end_date": "2026-03-10",
+  "stock_count": 5477,
+  "model_safe_stock_count": 5124,
+  "generated_at": "2026-06-24T16:40:12+08:00"
+}

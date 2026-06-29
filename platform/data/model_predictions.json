@@ -1,0 +1,2882 @@
+[
+  {
+    "trade_date": "2025-07-09",
+    "actual": 14.2,
+    "prediction": 14.136559800419525,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-10",
+    "actual": 13.8,
+    "prediction": 14.153100006354938,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-11",
+    "actual": 14.11,
+    "prediction": 13.725615396974062,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-14",
+    "actual": 13.93,
+    "prediction": 14.07763876815443,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-15",
+    "actual": 13.48,
+    "prediction": 13.889242293941106,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-16",
+    "actual": 13.44,
+    "prediction": 13.43441928313629,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-17",
+    "actual": 13.46,
+    "prediction": 13.440833756387418,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-18",
+    "actual": 13.48,
+    "prediction": 13.45352634199218,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-21",
+    "actual": 13.23,
+    "prediction": 13.465756332585048,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-22",
+    "actual": 13.33,
+    "prediction": 13.19321795291224,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-23",
+    "actual": 13.06,
+    "prediction": 13.31400093891746,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-24",
+    "actual": 13.07,
+    "prediction": 13.0244817046755,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-25",
+    "actual": 13.08,
+    "prediction": 13.058617885584065,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-28",
+    "actual": 12.79,
+    "prediction": 13.058946993188387,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-29",
+    "actual": 12.88,
+    "prediction": 12.763892487649423,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-30",
+    "actual": 12.81,
+    "prediction": 12.869902963292375,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-31",
+    "actual": 12.92,
+    "prediction": 12.791593635092768,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-01",
+    "actual": 13.13,
+    "prediction": 12.90051405628128,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-04",
+    "actual": 13.75,
+    "prediction": 13.091359761397806,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-05",
+    "actual": 13.79,
+    "prediction": 13.690000906781073,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-06",
+    "actual": 13.93,
+    "prediction": 13.71724824670853,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-07",
+    "actual": 14.17,
+    "prediction": 13.86309818956023,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-08",
+    "actual": 13.98,
+    "prediction": 14.106277285754622,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-11",
+    "actual": 13.89,
+    "prediction": 13.917533920044376,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-12",
+    "actual": 13.83,
+    "prediction": 13.850463404572702,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-13",
+    "actual": 13.87,
+    "prediction": 13.797502943585036,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-14",
+    "actual": 13.59,
+    "prediction": 13.844824007989512,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-15",
+    "actual": 13.64,
+    "prediction": 13.548700522964335,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-18",
+    "actual": 13.69,
+    "prediction": 13.617784435169703,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-19",
+    "actual": 13.72,
+    "prediction": 13.67414519693418,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-20",
+    "actual": 13.78,
+    "prediction": 13.694048470795432,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-21",
+    "actual": 13.94,
+    "prediction": 13.751944202341756,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-22",
+    "actual": 14.03,
+    "prediction": 13.907743533635294,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-25",
+    "actual": 14.03,
+    "prediction": 13.992396181956185,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-26",
+    "actual": 13.75,
+    "prediction": 13.991446328486008,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-27",
+    "actual": 13.86,
+    "prediction": 13.70534405032656,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-28",
+    "actual": 13.63,
+    "prediction": 13.828688911385017,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-08-29",
+    "actual": 13.49,
+    "prediction": 13.572315420645314,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-01",
+    "actual": 13.73,
+    "prediction": 13.449362318527866,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-02",
+    "actual": 13.78,
+    "prediction": 13.711401659248663,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-03",
+    "actual": 13.77,
+    "prediction": 13.743390336957257,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-04",
+    "actual": 13.69,
+    "prediction": 13.719924699369123,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-05",
+    "actual": 13.58,
+    "prediction": 13.649369035785083,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-08",
+    "actual": 14.02,
+    "prediction": 13.524668323680514,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-09",
+    "actual": 13.97,
+    "prediction": 13.978432112950047,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-10",
+    "actual": 14.12,
+    "prediction": 13.914621593150017,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-11",
+    "actual": 13.6,
+    "prediction": 14.072326918640062,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-12",
+    "actual": 13.43,
+    "prediction": 13.520416100923024,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-15",
+    "actual": 13.16,
+    "prediction": 13.409697607742856,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-16",
+    "actual": 12.96,
+    "prediction": 13.14381898252016,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-17",
+    "actual": 12.75,
+    "prediction": 12.958460449054346,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-18",
+    "actual": 12.81,
+    "prediction": 12.735473955497865,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-19",
+    "actual": 12.54,
+    "prediction": 12.805436998413327,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-22",
+    "actual": 12.45,
+    "prediction": 12.529049398475838,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-23",
+    "actual": 12.22,
+    "prediction": 12.441153906544844,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-24",
+    "actual": 12.43,
+    "prediction": 12.205238993059297,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-25",
+    "actual": 12.25,
+    "prediction": 12.4155260476357,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-26",
+    "actual": 12.06,
+    "prediction": 12.228433168631549,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-29",
+    "actual": 11.9,
+    "prediction": 12.044120782616345,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-09-30",
+    "actual": 11.8,
+    "prediction": 11.891041826023551,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-09",
+    "actual": 11.84,
+    "prediction": 11.79841130034872,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-10",
+    "actual": 12.51,
+    "prediction": 11.832485002395154,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-13",
+    "actual": 12.77,
+    "prediction": 12.466589392250768,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-14",
+    "actual": 13.17,
+    "prediction": 12.69574031916398,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-15",
+    "actual": 13.32,
+    "prediction": 13.096137690319608,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-16",
+    "actual": 13.32,
+    "prediction": 13.242088843506393,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-17",
+    "actual": 12.99,
+    "prediction": 13.258293777658494,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-20",
+    "actual": 12.99,
+    "prediction": 12.939881026191072,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-21",
+    "actual": 13.03,
+    "prediction": 12.936237179470574,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-22",
+    "actual": 12.97,
+    "prediction": 12.99237826500089,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-23",
+    "actual": 12.98,
+    "prediction": 12.940500123477866,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-24",
+    "actual": 12.97,
+    "prediction": 12.911125045533408,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-27",
+    "actual": 12.39,
+    "prediction": 12.909642182501086,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-28",
+    "actual": 11.81,
+    "prediction": 12.332276591747974,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-29",
+    "actual": 11.64,
+    "prediction": 11.789607280177052,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-30",
+    "actual": 11.49,
+    "prediction": 11.653556410753175,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-10-31",
+    "actual": 11.41,
+    "prediction": 11.494697752519103,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-03",
+    "actual": 11.62,
+    "prediction": 11.40882926866384,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-04",
+    "actual": 11.86,
+    "prediction": 11.607388666646273,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-05",
+    "actual": 11.66,
+    "prediction": 11.81965147715446,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-06",
+    "actual": 11.7,
+    "prediction": 11.614885774597056,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-07",
+    "actual": 11.69,
+    "prediction": 11.675351838191986,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-10",
+    "actual": 11.67,
+    "prediction": 11.666531993040907,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-11",
+    "actual": 11.68,
+    "prediction": 11.65135745594082,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-12",
+    "actual": 11.66,
+    "prediction": 11.64635459922135,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-13",
+    "actual": 11.62,
+    "prediction": 11.63315146178408,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-14",
+    "actual": 11.37,
+    "prediction": 11.593941894846758,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-17",
+    "actual": 11.45,
+    "prediction": 11.34978717659704,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-18",
+    "actual": 11.56,
+    "prediction": 11.448523509640564,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-19",
+    "actual": 11.7,
+    "prediction": 11.543888357462391,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-20",
+    "actual": 11.52,
+    "prediction": 11.67007107701088,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-21",
+    "actual": 11.53,
+    "prediction": 11.485839575567416,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-24",
+    "actual": 11.61,
+    "prediction": 11.509326400019384,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-25",
+    "actual": 11.48,
+    "prediction": 11.59736318241249,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-26",
+    "actual": 11.62,
+    "prediction": 11.461682482135112,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-27",
+    "actual": 11.48,
+    "prediction": 11.602531485448116,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-11-28",
+    "actual": 11.54,
+    "prediction": 11.45598295259261,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-01",
+    "actual": 11.45,
+    "prediction": 11.527626948563366,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-02",
+    "actual": 11.3,
+    "prediction": 11.434936232837252,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-03",
+    "actual": 11.25,
+    "prediction": 11.28706249359064,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-04",
+    "actual": 11.26,
+    "prediction": 11.24634349572937,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-05",
+    "actual": 11.39,
+    "prediction": 11.254691478541424,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-08",
+    "actual": 11.32,
+    "prediction": 11.37591910001673,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-09",
+    "actual": 11.28,
+    "prediction": 11.3005787014119,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-10",
+    "actual": 11.44,
+    "prediction": 11.264154118823466,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-11",
+    "actual": 11.61,
+    "prediction": 11.421586428192455,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-12",
+    "actual": 11.66,
+    "prediction": 11.577297834608592,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-15",
+    "actual": 11.55,
+    "prediction": 11.622677339545175,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-16",
+    "actual": 11.54,
+    "prediction": 11.519144470553034,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-17",
+    "actual": 11.78,
+    "prediction": 11.523150638283488,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-18",
+    "actual": 11.69,
+    "prediction": 11.764925829014128,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-19",
+    "actual": 11.64,
+    "prediction": 11.662149087425998,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-22",
+    "actual": 11.83,
+    "prediction": 11.621973600690362,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-23",
+    "actual": 11.81,
+    "prediction": 11.814033592075202,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-24",
+    "actual": 11.77,
+    "prediction": 11.788167605089022,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-25",
+    "actual": 11.72,
+    "prediction": 11.754023907449438,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-26",
+    "actual": 12.17,
+    "prediction": 11.707061574534324,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-29",
+    "actual": 12.39,
+    "prediction": 12.150308937853527,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-30",
+    "actual": 12.44,
+    "prediction": 12.349208752855166,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-12-31",
+    "actual": 11.82,
+    "prediction": 12.390354655304488,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-05",
+    "actual": 12.0,
+    "prediction": 11.765547879759936,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-06",
+    "actual": 11.79,
+    "prediction": 11.990325983605526,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-07",
+    "actual": 11.54,
+    "prediction": 11.777536994658163,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-08",
+    "actual": 11.54,
+    "prediction": 11.533170747197198,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-09",
+    "actual": 11.66,
+    "prediction": 11.543606347810725,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-12",
+    "actual": 11.57,
+    "prediction": 11.654770442658933,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-13",
+    "actual": 11.24,
+    "prediction": 11.554150623677414,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-14",
+    "actual": 11.16,
+    "prediction": 11.21281349986016,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-15",
+    "actual": 11.04,
+    "prediction": 11.15993907327198,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-16",
+    "actual": 11.12,
+    "prediction": 11.03653530606907,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-19",
+    "actual": 11.03,
+    "prediction": 11.120060694865316,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-20",
+    "actual": 10.74,
+    "prediction": 11.019297675474943,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-21",
+    "actual": 10.63,
+    "prediction": 10.729597076145163,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-22",
+    "actual": 10.51,
+    "prediction": 10.632276545885595,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-23",
+    "actual": 10.35,
+    "prediction": 10.515774327699086,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-26",
+    "actual": 10.2,
+    "prediction": 10.357439977474192,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-27",
+    "actual": 10.05,
+    "prediction": 10.207405539150674,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-28",
+    "actual": 10.15,
+    "prediction": 10.06339805800652,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-29",
+    "actual": 10.04,
+    "prediction": 10.170027745670335,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-01-30",
+    "actual": 10.06,
+    "prediction": 10.040414357972924,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-02-02",
+    "actual": 10.02,
+    "prediction": 10.061597939363956,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-02-03",
+    "actual": 10.13,
+    "prediction": 10.018026323788348,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-02-04",
+    "actual": 10.23,
+    "prediction": 10.127419670471168,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-02-05",
+    "actual": 10.12,
+    "prediction": 10.221984919763043,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-02-06",
+    "actual": 10.18,
+    "prediction": 10.107802695868372,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-02-09",
+    "actual": 10.18,
+    "prediction": 10.17385411255616,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-02-10",
+    "actual": 10.17,
+    "prediction": 10.171341334886678,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-02-11",
+    "actual": 9.98,
+    "prediction": 10.162164126395297,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-02-12",
+    "actual": 9.89,
+    "prediction": 9.97766933204431,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-02-13",
+    "actual": 9.9,
+    "prediction": 9.89449686193206,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-02-24",
+    "actual": 9.79,
+    "prediction": 9.904580829409229,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-02-25",
+    "actual": 9.73,
+    "prediction": 9.794404973028822,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-02-26",
+    "actual": 9.72,
+    "prediction": 9.735700887780272,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-02-27",
+    "actual": 9.68,
+    "prediction": 9.725457528758938,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-03-02",
+    "actual": 9.73,
+    "prediction": 9.683162097108744,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-03-03",
+    "actual": 9.6,
+    "prediction": 9.737266997249757,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-03-04",
+    "actual": 9.78,
+    "prediction": 9.614114954452008,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-03-05",
+    "actual": 9.89,
+    "prediction": 9.789456885395165,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-03-06",
+    "actual": 9.85,
+    "prediction": 9.882996404488704,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2026-03-09",
+    "actual": 9.96,
+    "prediction": 9.843167532044475,
+    "model": "linear_regression"
+  },
+  {
+    "trade_date": "2025-07-09",
+    "actual": 14.2,
+    "prediction": 13.939148512397312,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-10",
+    "actual": 13.8,
+    "prediction": 13.944876358023908,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-11",
+    "actual": 14.11,
+    "prediction": 13.67813478524616,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-14",
+    "actual": 13.93,
+    "prediction": 13.934192102671425,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-15",
+    "actual": 13.48,
+    "prediction": 13.802234206536516,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-16",
+    "actual": 13.44,
+    "prediction": 13.60496905609424,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-17",
+    "actual": 13.46,
+    "prediction": 13.54228375902693,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-18",
+    "actual": 13.48,
+    "prediction": 13.425134212617449,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-21",
+    "actual": 13.23,
+    "prediction": 13.526598647806445,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-22",
+    "actual": 13.33,
+    "prediction": 13.254732666227264,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-23",
+    "actual": 13.06,
+    "prediction": 13.335643876857857,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-24",
+    "actual": 13.07,
+    "prediction": 13.076647512426035,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-25",
+    "actual": 13.08,
+    "prediction": 13.085467618234546,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-28",
+    "actual": 12.79,
+    "prediction": 13.082016565356868,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-29",
+    "actual": 12.88,
+    "prediction": 12.754353639337095,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-30",
+    "actual": 12.81,
+    "prediction": 12.922246489385692,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-07-31",
+    "actual": 12.92,
+    "prediction": 12.848733868930935,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-01",
+    "actual": 13.13,
+    "prediction": 12.932337170237163,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-04",
+    "actual": 13.75,
+    "prediction": 13.00946259444825,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-05",
+    "actual": 13.79,
+    "prediction": 13.597405996498612,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-06",
+    "actual": 13.93,
+    "prediction": 13.53939990430321,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-07",
+    "actual": 14.17,
+    "prediction": 13.651813351689162,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-08",
+    "actual": 13.98,
+    "prediction": 13.999135188838922,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-11",
+    "actual": 13.89,
+    "prediction": 13.883997067377056,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-12",
+    "actual": 13.83,
+    "prediction": 13.627509871835674,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-13",
+    "actual": 13.87,
+    "prediction": 13.550258850079656,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-14",
+    "actual": 13.59,
+    "prediction": 13.789443749069545,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-15",
+    "actual": 13.64,
+    "prediction": 13.700436266511277,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-18",
+    "actual": 13.69,
+    "prediction": 13.71042105426436,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-19",
+    "actual": 13.72,
+    "prediction": 13.7087916440912,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-20",
+    "actual": 13.78,
+    "prediction": 13.55115421984878,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-21",
+    "actual": 13.94,
+    "prediction": 13.65959315924271,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-22",
+    "actual": 14.03,
+    "prediction": 13.616983711884528,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-25",
+    "actual": 14.03,
+    "prediction": 13.931541380425116,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-26",
+    "actual": 13.75,
+    "prediction": 13.949320428044162,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-27",
+    "actual": 13.86,
+    "prediction": 13.606111764346766,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-28",
+    "actual": 13.63,
+    "prediction": 13.57590735657316,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-08-29",
+    "actual": 13.49,
+    "prediction": 13.774392478632471,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-01",
+    "actual": 13.73,
+    "prediction": 13.55833436729938,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-02",
+    "actual": 13.78,
+    "prediction": 13.682534199528822,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-03",
+    "actual": 13.77,
+    "prediction": 13.52164746119077,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-04",
+    "actual": 13.69,
+    "prediction": 13.648811274322076,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-05",
+    "actual": 13.58,
+    "prediction": 13.51625485435317,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-08",
+    "actual": 14.02,
+    "prediction": 13.50783511299975,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-09",
+    "actual": 13.97,
+    "prediction": 13.923498073038065,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-10",
+    "actual": 14.12,
+    "prediction": 13.868178265345753,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-11",
+    "actual": 13.6,
+    "prediction": 13.987255930180911,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-12",
+    "actual": 13.43,
+    "prediction": 13.571540188716517,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-15",
+    "actual": 13.16,
+    "prediction": 13.54378535099706,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-16",
+    "actual": 12.96,
+    "prediction": 13.230286341971151,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-17",
+    "actual": 12.75,
+    "prediction": 12.954751672292316,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-18",
+    "actual": 12.81,
+    "prediction": 12.70596253850851,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-19",
+    "actual": 12.54,
+    "prediction": 12.88580475722169,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-22",
+    "actual": 12.45,
+    "prediction": 12.5435512641569,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-23",
+    "actual": 12.22,
+    "prediction": 12.5897812196375,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-24",
+    "actual": 12.43,
+    "prediction": 12.183976601097273,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-25",
+    "actual": 12.25,
+    "prediction": 12.566565549451145,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-26",
+    "actual": 12.06,
+    "prediction": 12.144663784093852,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-29",
+    "actual": 11.9,
+    "prediction": 11.841120517239156,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-09-30",
+    "actual": 11.8,
+    "prediction": 11.757389788095177,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-09",
+    "actual": 11.84,
+    "prediction": 11.703891820658717,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-10",
+    "actual": 12.51,
+    "prediction": 11.831794798584015,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-13",
+    "actual": 12.77,
+    "prediction": 12.69219701993509,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-14",
+    "actual": 13.17,
+    "prediction": 12.762683494011975,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-15",
+    "actual": 13.32,
+    "prediction": 13.072465769895498,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-16",
+    "actual": 13.32,
+    "prediction": 13.368956676893708,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-17",
+    "actual": 12.99,
+    "prediction": 13.327564664787666,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-20",
+    "actual": 12.99,
+    "prediction": 12.947258422564518,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-21",
+    "actual": 13.03,
+    "prediction": 12.99912848314359,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-22",
+    "actual": 12.97,
+    "prediction": 12.98397940095012,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-23",
+    "actual": 12.98,
+    "prediction": 12.936167186165164,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-24",
+    "actual": 12.97,
+    "prediction": 12.998467151702728,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-27",
+    "actual": 12.39,
+    "prediction": 12.981044454999504,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-28",
+    "actual": 11.81,
+    "prediction": 12.775665943387366,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-29",
+    "actual": 11.64,
+    "prediction": 11.706413717670896,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-30",
+    "actual": 11.49,
+    "prediction": 11.224185561962098,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-10-31",
+    "actual": 11.41,
+    "prediction": 11.126604875362217,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-03",
+    "actual": 11.62,
+    "prediction": 11.155821124904548,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-04",
+    "actual": 11.86,
+    "prediction": 11.166215214557049,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-05",
+    "actual": 11.66,
+    "prediction": 11.8282549948875,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-06",
+    "actual": 11.7,
+    "prediction": 11.279939185569088,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-07",
+    "actual": 11.69,
+    "prediction": 11.543156225723177,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-10",
+    "actual": 11.67,
+    "prediction": 11.581785158033068,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-11",
+    "actual": 11.68,
+    "prediction": 11.60874430897395,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-12",
+    "actual": 11.66,
+    "prediction": 11.299065557582008,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-13",
+    "actual": 11.62,
+    "prediction": 11.25116705641491,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-14",
+    "actual": 11.37,
+    "prediction": 11.248566066306164,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-17",
+    "actual": 11.45,
+    "prediction": 11.284897634482832,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-18",
+    "actual": 11.56,
+    "prediction": 11.522113991577402,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-19",
+    "actual": 11.7,
+    "prediction": 11.483885280867607,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-20",
+    "actual": 11.52,
+    "prediction": 11.356327866917589,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-21",
+    "actual": 11.53,
+    "prediction": 11.294750225333331,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-24",
+    "actual": 11.61,
+    "prediction": 11.46483972958579,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-25",
+    "actual": 11.48,
+    "prediction": 11.57559027567332,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-26",
+    "actual": 11.62,
+    "prediction": 11.504992494244457,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-27",
+    "actual": 11.48,
+    "prediction": 11.489737124825863,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-11-28",
+    "actual": 11.54,
+    "prediction": 11.556341363940316,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-01",
+    "actual": 11.45,
+    "prediction": 11.543290038383,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-02",
+    "actual": 11.3,
+    "prediction": 11.496593572144189,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-03",
+    "actual": 11.25,
+    "prediction": 11.28948602276862,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-04",
+    "actual": 11.26,
+    "prediction": 11.287143452538157,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-05",
+    "actual": 11.39,
+    "prediction": 11.29396955874619,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-08",
+    "actual": 11.32,
+    "prediction": 11.334472376549652,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-09",
+    "actual": 11.28,
+    "prediction": 11.293589392828771,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-10",
+    "actual": 11.44,
+    "prediction": 11.276827109373542,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-11",
+    "actual": 11.61,
+    "prediction": 11.285632343236117,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-12",
+    "actual": 11.66,
+    "prediction": 11.146314738395557,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-15",
+    "actual": 11.55,
+    "prediction": 11.366785964762544,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-16",
+    "actual": 11.54,
+    "prediction": 11.557181896331828,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-17",
+    "actual": 11.78,
+    "prediction": 11.527057199958584,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-18",
+    "actual": 11.69,
+    "prediction": 11.7710210207627,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-19",
+    "actual": 11.64,
+    "prediction": 11.631113785355629,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-22",
+    "actual": 11.83,
+    "prediction": 11.60659639770386,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-23",
+    "actual": 11.81,
+    "prediction": 11.833846375425257,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-24",
+    "actual": 11.77,
+    "prediction": 11.88453693091762,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-25",
+    "actual": 11.72,
+    "prediction": 11.78724438664184,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-26",
+    "actual": 12.17,
+    "prediction": 11.673770044337443,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-29",
+    "actual": 12.39,
+    "prediction": 12.092652016213243,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-30",
+    "actual": 12.44,
+    "prediction": 12.472662536539142,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2025-12-31",
+    "actual": 11.82,
+    "prediction": 12.481452741899506,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-05",
+    "actual": 12.0,
+    "prediction": 11.65704176541771,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-06",
+    "actual": 11.79,
+    "prediction": 11.87419967789549,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-07",
+    "actual": 11.54,
+    "prediction": 11.673426432905783,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-08",
+    "actual": 11.54,
+    "prediction": 11.51604247489561,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-09",
+    "actual": 11.66,
+    "prediction": 11.52396049466818,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-12",
+    "actual": 11.57,
+    "prediction": 11.604743831643404,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-13",
+    "actual": 11.24,
+    "prediction": 11.5304536355885,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-14",
+    "actual": 11.16,
+    "prediction": 11.285127071454593,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-15",
+    "actual": 11.04,
+    "prediction": 11.148281870494731,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-16",
+    "actual": 11.12,
+    "prediction": 11.114443960731665,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-19",
+    "actual": 11.03,
+    "prediction": 11.132249092376735,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-20",
+    "actual": 10.74,
+    "prediction": 11.102708146421175,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-21",
+    "actual": 10.63,
+    "prediction": 10.757661569237246,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-22",
+    "actual": 10.51,
+    "prediction": 10.737535044492825,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-23",
+    "actual": 10.35,
+    "prediction": 10.769690369505104,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-26",
+    "actual": 10.2,
+    "prediction": 10.385537189592323,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-27",
+    "actual": 10.05,
+    "prediction": 10.105352695637905,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-28",
+    "actual": 10.15,
+    "prediction": 10.053588737194326,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-29",
+    "actual": 10.04,
+    "prediction": 10.0645480811442,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-01-30",
+    "actual": 10.06,
+    "prediction": 10.087518491397804,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-02-02",
+    "actual": 10.02,
+    "prediction": 10.111744202919049,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-02-03",
+    "actual": 10.13,
+    "prediction": 9.997928555743092,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-02-04",
+    "actual": 10.23,
+    "prediction": 10.105305435946834,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-02-05",
+    "actual": 10.12,
+    "prediction": 10.235762895987207,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-02-06",
+    "actual": 10.18,
+    "prediction": 10.126759668850228,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-02-09",
+    "actual": 10.18,
+    "prediction": 10.11751453079868,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-02-10",
+    "actual": 10.17,
+    "prediction": 10.1315320001874,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-02-11",
+    "actual": 9.98,
+    "prediction": 10.123520008311573,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-02-12",
+    "actual": 9.89,
+    "prediction": 10.01053239256739,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-02-13",
+    "actual": 9.9,
+    "prediction": 9.876682790790598,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-02-24",
+    "actual": 9.79,
+    "prediction": 9.889098688394222,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-02-25",
+    "actual": 9.73,
+    "prediction": 9.734618305343618,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-02-26",
+    "actual": 9.72,
+    "prediction": 9.695239833705402,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-02-27",
+    "actual": 9.68,
+    "prediction": 9.695951591493122,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-03-02",
+    "actual": 9.73,
+    "prediction": 9.713197370665512,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-03-03",
+    "actual": 9.6,
+    "prediction": 9.693761414844367,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-03-04",
+    "actual": 9.78,
+    "prediction": 9.532125775294658,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-03-05",
+    "actual": 9.89,
+    "prediction": 9.742890389632716,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-03-06",
+    "actual": 9.85,
+    "prediction": 9.877785717019584,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": "2026-03-09",
+    "actual": 9.96,
+    "prediction": 9.87621512608367,
+    "model": "random_forest"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  },
+  {
+    "trade_date": NaN,
+    "actual": NaN,
+    "prediction": 6.587353214440529,
+    "model": "ARIMA(5,1,0)"
+  }
+]

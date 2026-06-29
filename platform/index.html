@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>量析 · A股数据分析与预测中枢</title>
+  <link rel="stylesheet" href="style.css?v=20260624-1">
+</head>
+<body>
+  <div class="screen-shell">
+    <header class="masthead">
+      <div class="brand-lockup"><span class="brand-mark">◈</span><span>量析 · A股</span><small>BIG DATA INTELLIGENCE</small></div>
+      <div class="title-lockup"><h1>A股大数据分析与预测中枢</h1><p>全市场历史行情 · 风险监测 · 模型回测</p></div>
+      <div class="runtime"><span class="live-dot"></span><span>SPARK 3.5.8 · LOCAL CLUSTER</span><strong id="clock">--:--:--</strong></div>
+    </header>
+
+    <section class="data-strip">
+      <span>数据资产 <b id="dateRange">1990-12-19 至 2026-03-10</b></span>
+      <span>处理引擎 <b>Spark SQL / MLlib</b></span>
+      <span>数据状态 <b class="ready">已完成清洗与建模</b></span>
+      <span>说明：研究与课程演示使用，不构成投资建议</span>
+    </section>
+    <section class="control-deck" aria-label="看板交互控制">
+      <div class="control-group"><span>观察区间</span><button class="filter active" data-range="all">全周期</button><button class="filter" data-range="recent">近 7 年</button><button class="filter" data-range="latest">近 4 年</button></div>
+      <div class="control-group"><span>风险维度</span><button class="filter active" data-risk="volatility">日波动率</button><button class="filter" data-risk="turnover">换手率</button></div>
+      <button id="resetView" class="reset-view">↻ 恢复全局视图</button>
+    </section>
+
+    <main class="dashboard">
+      <section class="kpi-grid">
+        <article class="kpi cyan"><span>有效行情记录</span><strong id="records">17,689,108</strong><em>全量日频样本</em></article>
+        <article class="kpi blue"><span>覆盖股票</span><strong id="stockCount">5,477</strong><em>沪深市场标的</em></article>
+        <article class="kpi amber"><span>交易日覆盖</span><strong id="tradingDays">8,596</strong><em>历史开市日</em></article>
+        <article class="kpi coral"><span>高波动标的</span><strong id="riskCount">10</strong><em>风险观察名单</em></article>
+        <article class="kpi violet"><span>最优模型 R²</span><strong id="modelR2">0.994</strong><em>线性回归回测</em></article>
+      </section>
+
+      <section class="layout-top">
+        <article class="panel rank-panel"><div class="panel-head"><h2>高波动风险排行</h2><span>TOP 8</span></div><canvas id="riskRanking"></canvas></article>
+        <article class="panel hero-panel"><div class="panel-head"><h2>市场规模与覆盖趋势</h2><span>2015—2025</span></div><canvas id="marketScale"></canvas><div class="chart-legend"><i class="bar-key"></i>行情记录（百万）<i class="line-key"></i>覆盖股票（右轴）</div></article>
+        <article class="panel model-panel"><div class="panel-head"><h2>模型效能对比</h2><span>回测结果</span></div><div class="score-ring"><div><b id="scoreValue">99.4</b><small>R² × 100</small></div></div><div class="model-copy"><b>线性回归表现最佳</b><span>MAE <strong id="mae">0.114</strong>　RMSE <strong id="rmse">0.161</strong></span></div><div class="model-bars" id="modelBars"></div></article>
+      </section>
+
+      <section class="layout-bottom">
+        <article class="panel return-panel"><div class="panel-head"><h2>年度平均日收益率</h2><span>正负市场分界</span></div><canvas id="annualReturn"></canvas></article>
+        <article class="panel volatility-panel"><div class="panel-head"><h2>年度市场波动率</h2><span>风险温度</span></div><canvas id="volatility"></canvas></article>
+        <article class="panel flow-panel"><div class="panel-head"><h2>数据处理链路</h2><span>可复现流程</span></div><ol class="pipeline"><li><b>01</b><span>原始行情文件<br><small>5,477 只股票</small></span></li><li><b>02</b><span>Spark 清洗聚合<br><small>17.7M 有效记录</small></span></li><li><b>03</b><span>风险特征工程<br><small>波动率 / 换手率</small></span></li><li><b>04</b><span>MLlib 模型回测<br><small>预测与评估</small></span></li></ol></article>
+      </section>
+      <section class="selection-bar" aria-live="polite"><span class="selection-kicker">当前解读</span><b id="selectionTitle">全市场历史样本总览</b><span id="selectionText">选择时间区间或风险维度，图表与指标会同步更新；点击排行柱体可查看单只标的详情。</span></section>
+    </main>
+    <footer><span>数据最近更新：2026-03-10</span><span>Pipeline: CSV Assets → Spark SQL → Risk Engine → MLlib → Dashboard</span></footer>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>.control-deck{height:52px;display:flex;align-items:center;gap:24px;border-bottom:1px solid #143536}.control-group{display:flex;align-items:center;gap:7px}.control-group>span{color:var(--muted);font-size:11px;margin-right:3px}.filter,.reset-view{border:1px solid #285758;background:#0b2426;color:#8fb4b1;border-radius:3px;padding:5px 10px;font:11px "Microsoft YaHei",sans-serif;cursor:pointer;transition:.2s}.filter:hover,.filter.active{color:#071719;background:var(--cyan);border-color:var(--cyan);box-shadow:0 0 12px #27e6d255}.reset-view{margin-left:auto;color:#c1dfdc}.reset-view:hover{border-color:var(--cyan);color:var(--cyan)}.rank-panel canvas,.hero-panel canvas,.return-panel canvas,.volatility-panel canvas{cursor:pointer}.selection-bar{margin-top:14px;min-height:48px;display:flex;align-items:center;gap:14px;padding:10px 16px;background:linear-gradient(135deg,rgba(14,48,50,.94),rgba(7,29,31,.96));border:1px solid var(--line);color:var(--muted);font-size:11px}.selection-kicker{color:var(--cyan);letter-spacing:1px;font-size:10px}.selection-bar b{color:#e6f8f6;font-size:12px}.selection-bar:before{content:"";width:3px;height:22px;background:var(--cyan);box-shadow:0 0 8px var(--cyan)}@media(max-width:720px){.control-deck{height:auto;gap:8px;flex-wrap:wrap;padding:10px 0}.selection-bar{align-items:flex-start;flex-wrap:wrap}}</style>
+  <script src="app.js?v=20260624-3"></script>
+</body>
+</html>

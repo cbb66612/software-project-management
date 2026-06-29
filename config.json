@@ -1,0 +1,12 @@
+{
+  "project_root": "D:/cbb/研一课程作业/研一下/大数据技术与应用/20260310",
+  "raw_data_mode": "root_csv",
+  "raw_data_dir": "D:/cbb/研一课程作业/研一下/大数据技术与应用/20260310",
+  "cleaned_data_dir": "data/cleaned",
+  "audit_data_dir": "data/audit",
+  "feature_data_dir": "data/feature",
+  "event_data_dir": "data/event",
+  "output_data_dir": "data/output",
+  "platform_data_dir": "platform/data",
+  "reports_dir": "reports"
+}

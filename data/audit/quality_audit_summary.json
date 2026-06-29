@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-06-24T15:46:37+08:00",
+  "csv_count": 5477,
+  "total_records": 17690167,
+  "metrics": {
+    "missing_date": 0,
+    "missing_code": 0,
+    "unparseable_date": 0,
+    "missing_close": 1059,
+    "invalid_close": 1059,
+    "nonpositive_ohlc": 7,
+    "high_lt_low": 0,
+    "close_outside_range": 433,
+    "duplicate_key": 0,
+    "extreme_return": 5216,
+    "negative_turnover": 0,
+    "negative_volume": 0,
+    "negative_amount": 0
+  },
+  "bad_file_count": 0,
+  "bad_file_status_distribution": {}
+}

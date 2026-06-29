@@ -1,0 +1,112 @@
+[
+  {
+    "year": 2015,
+    "records": 679672,
+    "stocks": 2878,
+    "trading_days": 244,
+    "mean_daily_return_pct": 0.3277500813882958,
+    "daily_volatility_pct": 4.696337487914977,
+    "mean_turnover_pct": 4.375390381914145,
+    "total_turnover_amount": 6067647845430112.0
+  },
+  {
+    "year": 2016,
+    "records": 721280,
+    "stocks": 3104,
+    "trading_days": 244,
+    "mean_daily_return_pct": 0.0331512564827748,
+    "daily_volatility_pct": 3.0482322645174738,
+    "mean_turnover_pct": 2.829319097005841,
+    "total_turnover_amount": 2841049457475279.0
+  },
+  {
+    "year": 2017,
+    "records": 815885,
+    "stocks": 3536,
+    "trading_days": 244,
+    "mean_daily_return_pct": 0.0153941637285401,
+    "daily_volatility_pct": 2.5235023765038656,
+    "mean_turnover_pct": 2.5227701219450034,
+    "total_turnover_amount": 2583309118238590.5
+  },
+  {
+    "year": 2018,
+    "records": 873749,
+    "stocks": 3640,
+    "trading_days": 243,
+    "mean_daily_return_pct": -0.1200925639066502,
+    "daily_volatility_pct": 2.755231622070294,
+    "mean_turnover_pct": 2.193908399141519,
+    "total_turnover_amount": 2259594901679406.0
+  },
+  {
+    "year": 2019,
+    "records": 908818,
+    "stocks": 3842,
+    "trading_days": 244,
+    "mean_daily_return_pct": 0.1384851942040499,
+    "daily_volatility_pct": 2.993807137660879,
+    "mean_turnover_pct": 2.6012131710213504,
+    "total_turnover_amount": 3161121369581053.0
+  },
+  {
+    "year": 2020,
+    "records": 973321,
+    "stocks": 4236,
+    "trading_days": 243,
+    "mean_daily_return_pct": 0.1405501004766156,
+    "daily_volatility_pct": 4.830002601231604,
+    "mean_turnover_pct": 3.098207178985785,
+    "total_turnover_amount": 5349666634810560.0
+  },
+  {
+    "year": 2021,
+    "records": 1088627,
+    "stocks": 4719,
+    "trading_days": 243,
+    "mean_daily_return_pct": 0.1708720324475563,
+    "daily_volatility_pct": 6.083509356112301,
+    "mean_turnover_pct": 3.1139732992026823,
+    "total_turnover_amount": 6560114052955416.0
+  },
+  {
+    "year": 2022,
+    "records": 1183090,
+    "stocks": 5064,
+    "trading_days": 242,
+    "mean_daily_return_pct": -0.0222354755010617,
+    "daily_volatility_pct": 3.209034784129446,
+    "mean_turnover_pct": 3.747912148946357,
+    "total_turnover_amount": 5174018411341131.0
+  },
+  {
+    "year": 2023,
+    "records": 1256023,
+    "stocks": 5300,
+    "trading_days": 242,
+    "mean_daily_return_pct": 0.0457239692269817,
+    "daily_volatility_pct": 3.2082566990708137,
+    "mean_turnover_pct": 2.768126858067657,
+    "total_turnover_amount": 4683990707843696.0
+  },
+  {
+    "year": 2024,
+    "records": 1291754,
+    "stocks": 5377,
+    "trading_days": 242,
+    "mean_daily_return_pct": 0.0594353982246581,
+    "daily_volatility_pct": 4.8938040809663725,
+    "mean_turnover_pct": 3.156190122710114,
+    "total_turnover_amount": 5759013374830242.0
+  },
+  {
+    "year": 2025,
+    "records": 1317376,
+    "stocks": 5467,
+    "trading_days": 243,
+    "mean_daily_return_pct": 0.1576827527251159,
+    "daily_volatility_pct": 3.5915048130188407,
+    "mean_turnover_pct": 3.638106297958163,
+    "total_turnover_amount": 9195934025509742.0
+  }
+]

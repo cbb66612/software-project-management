@@ -1,0 +1,39 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+.venv_arima/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Large raw stock datasets at project root
+/sh.*.csv
+/sz.*.csv
+
+# Large generated data
+*.parquet
+*.feather
+*.h5
+*.pkl
+
+# Optional: ignore large intermediate data folders
+data/raw/
+data/cleaned/
+data/output/
+
+# System files
+.DS_Store
+Thumbs.db

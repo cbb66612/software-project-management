@@ -1,0 +1,14 @@
+import fs from 'node:fs/promises';import path from 'node:path';import {FileBlob,PresentationFile} from '@oai/artifact-tool';
+const R=process.cwd(), inP=path.join(R,'期末汇报_A股大数据分析与预测平台.pptx'),outP=path.join(R,'期末汇报_A股大数据分析与预测平台_完整版.pptx');
+const p=await PresentationFile.importPptx(await FileBlob.load(inP));
+function t(s,v,x,y,w,h,z=18,c='#253b5a',b=false){const q=s.shapes.add({geometry:'textbox',position:{left:x,top:y,width:w,height:h},fill:'none',line:{style:'solid',fill:'none',width:0}});q.text=v;q.text.style={fontSize:z,color:c,bold:b};}
+function box(s,x,y,w,h,f='#fff'){return s.shapes.add({geometry:'roundRect',position:{left:x,top:y,width:w,height:h},fill:f,line:{style:'solid',fill:'#dce6f2',width:1},borderRadius:'rounded-xl'});}
+function slide(k,h,items){const s=p.slides.add();s.background.fill='#f6f9fd';t(s,k,70,55,700,24,12,'#16a394',true);t(s,h,70,88,1100,52,31,'#10233f',true);items.forEach((a,i)=>{box(s,75,180+i*95,1125,70,i%2?'#f8fbff':'#fff');t(s,`0${i+1}`,100,200+i*95,45,28,19,'#16a394',true);t(s,a,165,197+i*95,980,36,17,'#38506e');});return s;}
+slide('05  数据资产与治理','数据质量控制：让全市场计算建立在可靠数据上',['原始资产：5,477 个 CSV、17,690,167 条原始记录、2.12GB，覆盖 1990-12-19 至 2026-03-10。','字段统一：日期转 yyyy-MM-dd；价格、成交量、成交额、换手率、涨跌幅统一转为数值类型。','有效性规则：交易日期、股票代码、收盘价不能为空；收盘价必须大于 0；分析时按代码与日期去重并排序。','质量检查结果：文件字段结构一致、空文件为 0、行结构异常为 0；早期低覆盖样本仅用于覆盖说明。']);
+slide('06  Spark 全市场处理','分布式批处理：从 2.12GB 原始数据到四类结果表',['使用 Spark 3.5.8 的 local[4] 并行模式，批量读取全部股票文件，而非逐只手工处理。','清洗后得到 17,689,108 条有效行情记录，并输出全市场概览、年度统计、日度统计和高波动榜单。','年度表用于观察市场长期变化；日度表用于分析横截面收益、波动和成交活跃度。','处理脚本、结果 CSV 与报告均保留在项目目录，保证整个实验过程可复现。']);
+slide('11  三模型实验设计','统一实验：三种模型在同一测试区间公平比较',['研究对象为浦发银行 sh.600000；预测目标为下一交易日收盘价，而非直接给出买卖建议。','样本覆盖 2015-01-12 至 2026-03-09，共 2,677 条；按时间顺序划分 2,141 条训练与 536 条测试。','线性回归和随机森林使用：滞后价格、5 日均线、成交量、成交额、换手率、涨跌幅等特征。','ARIMA 使用同一训练区间的收盘价序列；三模型均以 MAE、RMSE、R² 作为统一评估指标。']);
+slide('15  平台使用说明','面向普通用户：从“看数据”到“理解数据”',['全市场概览：解释覆盖股票数、有效记录数和交易日跨度，帮助用户知道数据从何而来。','市场洞察：同时展示收益与波动，并用小白提示说明“上涨”和“风险”不是同一个概念。','风险监测：将高波动股票按风险等级排序，提示用户进一步了解波动原因，而非提供买卖建议。','价格预测：展示三模型预测和真实价格，强调预测误差与模型适用性。']);
+slide('16  工程亮点','软件工程化成果：数据、算法与界面的闭环',['数据层：字段字典、质量报告、清洗规则与统一实验数据集，保证数据治理过程可追溯。','计算层：Spark 全市场批处理与 Spark ML 特征工程，避免仅做单机单股示例。','算法层：线性回归、ARIMA、随机森林三模型按相同测试集比较，结论由真实指标决定。','展示层：Web 平台读取导出的 JSON 结果，支持概览、洞察、风险和预测四类功能展示。']);
+slide('17  局限与展望','项目边界与下一步工作',['目前预测主要依赖历史行情和技术指标，尚未纳入宏观经济、行业分类、公司公告和新闻情绪。','当前为本地 Spark 单机并行原型；后续可部署到 HDFS/Hive 多节点环境，进一步验证大规模处理能力。','可增加滚动窗口交叉验证、更多预测标的与行业分层分析，减少单一股票结论的局限。','平台定位为课程研究与数据学习工具，所有风险与预测结果均不构成投资建议。']);
+slide('18  核心成果汇总','本项目最终交付的可验证成果',['数据治理成果：5,477 个 CSV 完整盘点，字段字典、质量报告和清洗规则已形成文件化交付。','Spark 全市场成果：17,689,108 条有效行情记录，年度、日度、风险榜等结果表均可复现。','算法成果：三模型在同一测试集回测，线性回归 MAE 0.114、RMSE 0.161，结果与图表均已导出。','软件成果：可运行 Web 平台读取真实 JSON 结果，支持全市场概览、市场洞察、风险监测与价格预测。']);
+const pptx=await PresentationFile.exportPptx(p);await pptx.save(outP);console.log(outP);
